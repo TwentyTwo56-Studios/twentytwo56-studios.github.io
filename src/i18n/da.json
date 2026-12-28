@@ -1,0 +1,120 @@
+{
+  "name": "Dansk",
+  "ui": {
+    "skip": "Gå til indholdet",
+    "apps": "Apps",
+    "contact": "Kontakt",
+    "language": "Sprog",
+    "offer": "Læs denne side på dansk",
+    "privacy": "Privatlivspolitik",
+    "support": "Support",
+    "imprint": "Juridiske oplysninger",
+    "sitePrivacy": "Websitets privatliv",
+    "about": "Om spillet",
+    "soon": "Kommer snart i App Store",
+    "store": "Se i App Store",
+    "updated": "Senest opdateret: {date}",
+    "home": "Forside",
+    "footer": "Sidefod",
+    "lostTitle": "Denne side findes ikke",
+    "lostText": "Måske er adressen stavet forkert, eller siden er flyttet.",
+    "lostLink": "Gå til forsiden"
+  },
+  "home": {
+    "description": "TwentyTwo56 Studios er en uafhængig udvikler af spil og apps til telefoner og tablets.",
+    "lead": "Vi laver spil og apps til telefoner og tablets.",
+    "more": "Oplev spillet",
+    "contactTitle": "Skriv til os",
+    "contactText": "Spørgsmål, problemer eller idéer til en af vores apps: Vi læser alle beskeder."
+  },
+  "support": {
+    "faq": "Ofte stillede spørgsmål",
+    "writeTitle": "Har du stadig brug for hjælp?",
+    "write": "Send os en e-mail, og beskriv kort, hvad der skete. Med disse oplysninger finder vi hurtigere årsagen:"
+  },
+  "imprint": {
+    "description": "Udbyder og kontaktoplysninger for TwentyTwo56 Studios.",
+    "law": "Oplysninger i henhold til § 5 i den tyske lov om digitale tjenester (DDG)",
+    "provider": "Udbyder",
+    "contact": "Kontakt",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "vat": "Momsregistreringsnummer",
+    "bizid": "Økonomisk identifikationsnummer"
+  },
+  "legal": {
+    "controller": {
+      "h": "Hvem der er ansvarlig",
+      "p": [
+        "Dataansvarlig i henhold til databeskyttelsesforordningen (GDPR):",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Når du kontakter os",
+      "p": [
+        "Hvis du sender os en e-mail, behandler vi din adresse og indholdet af din besked for at kunne svare. Retsgrundlaget er vores legitime interesse i at besvare henvendelser (art. 6, stk. 1, litra f, GDPR) eller, hvis din henvendelse vedrører en kontrakt, art. 6, stk. 1, litra b, GDPR. Vi sletter korrespondancen, når sagen er afsluttet, medmindre lovbestemte opbevaringspligter kræver, at vi gemmer den længere.",
+        "Vores postkasse drives af Google (Gmail). Derfor behandler Google også din besked, eventuelt i USA; [Googles privatlivspolitik](google) gælder. Hvis du ringer til os, behandler vi dit telefonnummer og det, du fortæller os, til samme formål."
+      ]
+    },
+    "rights": {
+      "h": "Dine rettigheder",
+      "p": [
+        "I henhold til GDPR har du ret til at:",
+        [
+          "få indsigt i dine data (art. 15)",
+          "få urigtige data berigtiget (art. 16)",
+          "få dine data slettet (art. 17)",
+          "få behandlingen begrænset (art. 18)",
+          "modtage data, du har givet os, i et overførbart format (art. 20)",
+          "trække dit samtykke tilbage når som helst med virkning for fremtiden (art. 7, stk. 3)",
+          "klage til en databeskyttelsesmyndighed, for eksempel dér, hvor du bor eller arbejder, eller hvor den påståede overtrædelse fandt sted (art. 77)"
+        ],
+        "En uformel besked til ovenstående adresse er nok."
+      ]
+    },
+    "object": {
+      "h": "Ret til indsigelse",
+      "p": [
+        "Når behandlingen er baseret på legitime interesser (art. 6, stk. 1, litra f, GDPR), kan du når som helst gøre indsigelse af grunde, der vedrører din særlige situation (art. 21 GDPR). Du kan når som helst og uden begrundelse gøre indsigelse mod behandling til direkte markedsføring."
+      ]
+    },
+    "duty": {
+      "h": "Ingen pligt, ingen automatiske afgørelser",
+      "p": [
+        "Du er hverken ved lov eller kontrakt forpligtet til at give os personoplysninger. Vi træffer ingen automatiske afgørelser som omhandlet i art. 22 GDPR."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Sådan håndterer TwentyTwo56 Studios data på dette website.",
+    "intro": "Denne politik gælder for dette website. Hver app har sin egen privatlivspolitik.",
+    "short": [
+      "Dette website sætter ingen cookies og bruger hverken analyse, reklamer eller indhold fra tredjeparter.",
+      "Skrifttyper og billeder kommer fra samme server som siderne.",
+      "Når en side åbnes, behandler vores hostingudbyder GitHub din IP-adresse."
+    ],
+    "sections": [
+      {
+        "h": "Hosting hos GitHub Pages",
+        "p": [
+          "Dette website ligger hos GitHub Pages, en tjeneste fra GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. I Europa er GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Holland, også et kontaktpunkt.",
+          "For at vise en side sender din enhed teknisk nødvendige data som IP-adresse, den ønskede adresse, tidspunkt og oplysninger om browseren. Ifølge GitHub logges og gemmes besøgendes IP-adresser af sikkerhedshensyn. Vi har ikke adgang til disse logfiler.",
+          "Retsgrundlaget er vores legitime interesse i et sikkert og pålideligt website (art. 6, stk. 1, litra f, GDPR). GitHub bestemmer, hvor længe dataene gemmes. Du finder flere oplysninger i [GitHubs privatlivserklæring](github)."
+        ]
+      },
+      {
+        "h": "Overførsel til USA",
+        "p": [
+          "Dataene kan blive behandlet i USA. GitHub er certificeret under databeskyttelsesrammen mellem EU og USA (Data Privacy Framework), som Europa-Kommissionen har vedtaget en afgørelse om tilstrækkeligt beskyttelsesniveau for (art. 45 GDPR), og anvender desuden Kommissionens standardkontraktbestemmelser (art. 46 GDPR)."
+        ]
+      },
+      {
+        "h": "Valg af sprog",
+        "p": [
+          "Forsiden aflæser din browsers foretrukne sprog for at vise den rigtige version. Det sker kun på din enhed. Hvis du selv vælger et sprog, husker browseren valget i sit lokale lager, indtil du sletter websitets data. Valget sendes ikke til os. Det er nødvendigt for den funktion, du har valgt (§ 25, stk. 2, nr. 2, i den tyske lov TDDDG)."
+        ]
+      }
+    ]
+  }
+}

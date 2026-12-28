@@ -1,0 +1,197 @@
+{
+  "tagline": "Pidä vasemmalta, pidä oikealta, päästä irti.",
+  "teaser": "Loputon tie, joka kannattaa ajaa kylki edellä. Driftario on yhden peukalon driftauspeli.",
+  "description": "Driftario: Endless Drift on yhden peukalon driftauspeli iPhonelle ja iPadille. Siinä on kolmetoista autoa, kuusi maisemaa ja vaihtuva sää.",
+  "features": [
+    {
+      "h": "Yksi peukalo riittää",
+      "p": "Paina näytön vasenta tai oikeaa puolta, niin auto luisuu. Päästä irti, niin se suoristuu. Loput on ajoitusta."
+    },
+    {
+      "h": "Uusi tie joka ajolla",
+      "p": "Mutkat, shikaanit ja hiusneulat seuraavat toisiaan joka kerta eri tavalla. Peräkkäiset puhtaat driftit kasvattavat kerrointasi."
+    },
+    {
+      "h": "Kolmetoista autoa",
+      "p": "Kerää timantteja, avaa autoja ja valitse maali tallissa. Mikään auto ei ole toista nopeampi: vain ajotaitosi ratkaisee."
+    },
+    {
+      "h": "Kuusi maisemaa, päivä, yö ja sade",
+      "p": "Vaalealta rannikolta lumiselle solalle. Valo muuttuu ajon aikana ja asfaltille syntyy lätäköitä."
+    }
+  ],
+  "shots": {
+    "autumn": "Drifti syksyisen laakson läpi rengassavun kanssa",
+    "night": "Yöajo ajovaloilla metsän läpi",
+    "garage": "Talli ja valkoinen ralliauto pyörivällä alustalla",
+    "snow": "Drifti lumisella solalla",
+    "desert": "Mutka aavikolla kaktusten keskellä",
+    "rain": "Märkä tie ja lätäköitä sateessa"
+  },
+  "scene": "Punainen auto driftaa mutkassa, takana rengassavua",
+  "factsTitle": "Hyvä tietää",
+  "facts": [
+    [
+      "Hinta",
+      "Ilmainen, sisältää mainoksia"
+    ],
+    [
+      "Laitteet",
+      "iPhone ja iPad, iOS tai iPadOS 15 tai uudempi"
+    ],
+    [
+      "Pelin kielet",
+      "Englanti ja saksa"
+    ],
+    [
+      "Yhteys",
+      "Pelattavissa ilman yhteyttä; vain mainokset tarvitsevat yhteyden"
+    ],
+    [
+      "Tili",
+      "Ei tarvita"
+    ]
+  ],
+  "support": {
+    "description": "Ohjeita ja yhteystiedot: Driftario: Endless Drift.",
+    "faq": [
+      {
+        "h": "Mihin edistymiseni tallennetaan?",
+        "p": [
+          "Vain laitteellesi. Tiliä ei ole, eikä meillä ole kopiota. Jos poistat apin, myös edistymisesi poistuu. Apple-asetuksistasi riippuu, sisältyykö se laitteen varmuuskopioon."
+        ]
+      },
+      {
+        "h": "Voinko pelata ilman internetyhteyttä?",
+        "p": [
+          "Kyllä. Vain mainokset tarvitsevat yhteyden, myös videot, joita voit katsoa palkintoa vastaan."
+        ]
+      },
+      {
+        "h": "Katsoin videon, mutta palkinto puuttuu.",
+        "p": [
+          "Palkinto lisätään, kun video on katsottu loppuun. Jos peli suljettiin välissä, palkinto lisätään seuraavalla käynnistyskerralla. Jos se puuttuu edelleen, kirjoita meille."
+        ]
+      },
+      {
+        "h": "Miksi videota ei ole saatavilla?",
+        "p": [
+          "Joskus sopivaa mainosta ei ole tai yhteys on liian heikko. Yritä hieman myöhemmin uudelleen. Tämä ei vaikuta timantteihisi eikä avattuihin autoihin."
+        ]
+      },
+      {
+        "h": "Miten muutan mainoksia koskevaa valintaani?",
+        "p": [
+          "Avaa pelissä ”Settings” ja sitten ”Ad privacy options”. Kohta näkyy kaikkialla, missä tällainen valinta vaaditaan. Seurantaluvan voit muuttaa iOS:n asetuksissa kohdassa ”Tietosuoja ja suojaus”, ”Seuranta”."
+        ]
+      },
+      {
+        "h": "Miten poistan tietoni?",
+        "p": [
+          "Poista appi, niin edistyminen ja asetukset poistuvat laitteelta. [Tietosuojaselosteessa](privacy) kerrotaan, miten toimia Googlen käsittelemien tietojen kanssa."
+        ]
+      }
+    ],
+    "details": [
+      "Laitteen malli, esimerkiksi iPhone 14",
+      "iOS- tai iPadOS-versio",
+      "Pelin versio, joka näkyy asetusten alareunassa"
+    ]
+  },
+  "privacy": {
+    "description": "Pelin Driftario: Endless Drift tietosuojaseloste iPhonelle ja iPadille.",
+    "intro": "Tässä selosteessa kerrotaan, mitä tietoja käsitellään, kun käytät Driftario: Endless Drift -peliä iPhonella ja iPadilla.",
+    "short": [
+      "Et tarvitse tiliä etkä rekisteröitymistä.",
+      "Pisteet, edistyminen ja asetukset pysyvät laitteellasi.",
+      "Peli rahoitetaan Google AdMobin mainoksilla. Google käsittelee tietoja tätä varten.",
+      "Jos laki sitä edellyttää, sinulta kysytään ensin, ja voit muuttaa valintaasi milloin tahansa."
+    ],
+    "sections": [
+      {
+        "h": "Laitteellesi tallennetut tiedot",
+        "p": [
+          "Ennätykset, edistyminen, avatut autot ja maalit, timantit, päivätehtävät ja asetukset tallennetaan vain laitteellesi. Niitä ei lähetetä meille, eikä meillä ole pääsyä niihin. Tallentaminen on välttämätöntä pelin tarjoamiseksi (GDPR 6 artiklan 1 kohdan b alakohta, Saksan TDDDG-lain 25 §:n 2 momentin 2 kohta).",
+          "Tiedot säilyvät, kunnes poistat apin. Jos varmuuskopioit laitteesi, varmuuskopiossa voi olla niistä kopio; hallitset varmuuskopioita Applen kautta."
+        ]
+      },
+      {
+        "h": "Google AdMobin mainokset",
+        "p": [
+          "Peli sisältää Google Mobile Ads SDK:n. Mainoksia näytetään ajojen välissä tai, jos niin valitset, videona palkintoa vastaan. Euroopan talousalueen ja Sveitsin käyttäjille palveluntarjoaja on Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlanti; muualla se on Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, Yhdysvallat.",
+          "Kun mainoksia ladataan ja näytetään, Google voi käsitellä seuraavia tietoja:",
+          [
+            "IP-osoite ja siitä päätelty likimääräinen sijainti",
+            "laitteen ja apin tunnisteet; Applen mainostunniste (IDFA) vain, jos olet sallinut seurannan",
+            "näytetyt mainokset ja niiden käyttö",
+            "toiminta apissa, kuten käynnistykset ja katsotut videot",
+            "kaatumis-, suorituskyky- ja muut vianmääritystiedot"
+          ],
+          "Google käyttää näitä tietoja mainosten näyttämiseen ja mittaamiseen, niiden toistuvuuden rajoittamiseen, petosten estämiseen ja palvelujensa parantamiseen. Valintasi mukaan mukana voi olla myös muita suostumusviestissä mainittuja mainoskumppaneita. Me ja Google vastaamme kumpikin itsenäisesti omasta käsittelystämme. Itse näemme AdMobissa vain koostettuja tilastoja, esimerkiksi näytettyjen mainosten määrän ja tulot.",
+          "Lisätietoja: [Miten Google käyttää kumppaniappien tietoja](partner) ja [Googlen tietosuojakäytäntö](google)."
+        ]
+      },
+      {
+        "h": "Suostumus mainoksiin",
+        "p": [
+          "Kun peli käynnistyy, Googlen User Messaging Platform (UMP) tarkistaa, tarvitaanko suostumuksesi. Tällöin muodostetaan yhteys Googleen; valintasi tallennetaan laitteellesi. Tämä on tarpeen lain edellyttämän suostumuksen hankkimiseksi ja noudattamiseksi (GDPR 6 artiklan 1 kohdan c ja f alakohta, TDDDG 25 §:n 2 momentin 2 kohta).",
+          "Kun suostumus tarvitaan, erityisesti Euroopan talousalueella, Yhdistyneessä kuningaskunnassa ja Sveitsissä, viesti näytetään ennen ensimmäisen mainoksen pyytämistä. Valintasi mukaan seuraavat mainokset ovat mahdollisia:",
+          [
+            "Kohdennetut mainokset: perustuvat kiinnostuksen kohteisiisi, vain suostumuksellasi.",
+            "Kohdentamattomat mainokset: eivät perustu aiempaan toimintaasi vaan esimerkiksi appiin ja likimääräiseen sijaintiisi. Tunnisteita voidaan silti käyttää toiston rajoittamiseen, mittaamiseen ja petosten estämiseen. Myös tähän tarvittava tallennus laitteellesi ja pääsy sen tietoihin edellyttävät suostumustasi.",
+            "Rajoitetut mainokset: ilman kohdentamista ja ilman paikallisten tunnisteiden käyttöä. Niitä voidaan näyttää, jos kieltäydyt. On myös mahdollista, ettei mainoksia näytetä lainkaan."
+          ],
+          "Suostumus on kohdennettujen ja kohdentamattomien mainosten oikeusperuste (GDPR 6 artiklan 1 kohdan a alakohta, TDDDG 25 §:n 1 momentti). Rajoitetut mainokset perustuvat oikeutettuun etuumme rahoittaa ilmainen peli ja estää väärinkäyttöä (GDPR 6 artiklan 1 kohdan f alakohta)."
+        ]
+      },
+      {
+        "h": "Applen seurantalupa",
+        "p": [
+          "Jos peli pyytää lupaa seurantaan Applen järjestelmäikkunassa (App Tracking Transparency), sinä päätät, saako mainostunnistetta käyttää. Ilman lupaa peli ei saa sitä. Voit pelata kummassakin tapauksessa."
+        ]
+      },
+      {
+        "h": "Valinnan muuttaminen tai peruuttaminen",
+        "p": [
+          "Voit muuttaa valintaasi milloin tahansa tulevaisuutta koskevin vaikutuksin:",
+          [
+            "Pelissä: ”Settings”, sitten ”Ad privacy options”. Kohta näkyy kaikkialla, missä tällainen valinta vaaditaan.",
+            "Laitteella: iOS:n asetukset, ”Tietosuoja ja suojaus”, ”Seuranta”."
+          ],
+          "Ennen peruuttamista tapahtunut käsittely pysyy lainmukaisena. Peliä voi pelata myös ilman suostumusta."
+        ]
+      },
+      {
+        "h": "Siirto EU:n ulkopuolisiin maihin",
+        "p": [
+          "Google voi käsitellä tietoja myös Euroopan talousalueen ulkopuolella, erityisesti Yhdysvalloissa. Google LLC on sertifioitu EU:n ja Yhdysvaltojen tietosuojakehyksessä (Data Privacy Framework), josta Euroopan komissio on antanut tietosuojan riittävyyttä koskevan päätöksen (GDPR 45 artikla). Muissa siirroissa Google käyttää muun muassa komission vakiosopimuslausekkeita (GDPR 46 artikla)."
+        ]
+      },
+      {
+        "h": "Kuinka kauan tietoja säilytetään",
+        "p": [
+          "Laitteellasi olevat tiedot säilyvät, kunnes poistat apin. Google päättää, kuinka kauan mainostietoja säilytetään; katso [Miten Google säilyttää tietoja](retention). Me emme säilytä mitään pelin käytöstä syntyviä henkilötietoja."
+        ]
+      },
+      {
+        "h": "Lataaminen App Storesta",
+        "p": [
+          "Apple vastaa tietojen käsittelystä, kun lataat pelin; siihen sovelletaan [Applen tietosuojakäytäntöä](apple). Apple antaa meille koostettuja lukuja latauksista ja käytöstä. Jos olet laitteellasi hyväksynyt analytiikkatietojen jakamisen appien kehittäjille, voimme saada myös kaatumisraportteja. Niistä emme voi päätellä, kuka olet."
+        ]
+      },
+      {
+        "h": "Lapset",
+        "p": [
+          "Peliä ei tarjota App Storen lasten kategoriassa. Lasten tulisi päättää mainoksista yhdessä vanhempiensa tai huoltajiensa kanssa."
+        ]
+      }
+    ],
+    "rightsNote": "Meillä ei ole pääsyä laitteellasi oleviin tietoihin, emmekä voi yhdistää Googlen käsittelemiä mainostietoja sinuun. Ota näiden tietojen osalta yhteyttä myös suoraan Googleen.",
+    "changes": {
+      "h": "Muutokset",
+      "p": [
+        "Päivitämme tätä selostetta, kun pelin toiminnot tai lain vaatimukset muuttuvat. Tässä julkaistu versio on voimassa."
+      ]
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "name": "Suomi",
+  "ui": {
+    "skip": "Siirry sisältöön",
+    "apps": "Apit",
+    "contact": "Yhteystiedot",
+    "language": "Kieli",
+    "offer": "Lue tämä sivu suomeksi",
+    "privacy": "Tietosuojaseloste",
+    "support": "Tuki",
+    "imprint": "Oikeudelliset tiedot",
+    "sitePrivacy": "Sivuston tietosuoja",
+    "about": "Tietoa pelistä",
+    "soon": "Tulossa pian App Storeen",
+    "store": "Katso App Storessa",
+    "updated": "Päivitetty viimeksi: {date}",
+    "home": "Etusivu",
+    "footer": "Alatunniste",
+    "lostTitle": "Tätä sivua ei ole",
+    "lostText": "Osoitteessa voi olla kirjoitusvirhe, tai sivu on siirretty.",
+    "lostLink": "Siirry etusivulle"
+  },
+  "home": {
+    "description": "TwentyTwo56 Studios on itsenäinen puhelin- ja tablettipelien ja -appien kehittäjä.",
+    "lead": "Teemme pelejä ja appeja puhelimille ja tableteille.",
+    "more": "Tutustu peliin",
+    "contactTitle": "Kirjoita meille",
+    "contactText": "Kysymyksiä, ongelmia tai ideoita apeistamme: luemme jokaisen viestin."
+  },
+  "support": {
+    "faq": "Usein kysyttyä",
+    "writeTitle": "Tarvitsetko vielä apua?",
+    "write": "Lähetä meille sähköpostia ja kuvaile lyhyesti, mitä tapahtui. Näiden tietojen avulla löydämme syyn nopeammin:"
+  },
+  "imprint": {
+    "description": "TwentyTwo56 Studiosin palveluntarjoaja- ja yhteystiedot.",
+    "law": "Tiedot Saksan digipalvelulain (DDG) 5 §:n mukaisesti",
+    "provider": "Palveluntarjoaja",
+    "contact": "Yhteystiedot",
+    "email": "Sähköposti",
+    "phone": "Puhelin",
+    "vat": "Arvonlisäverotunniste",
+    "bizid": "Taloudellinen tunnistenumero"
+  },
+  "legal": {
+    "controller": {
+      "h": "Kuka on vastuussa",
+      "p": [
+        "Yleisen tietosuoja-asetuksen (GDPR) mukainen rekisterinpitäjä:",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Kun otat meihin yhteyttä",
+      "p": [
+        "Jos lähetät meille sähköpostia, käsittelemme osoitettasi ja viestisi sisältöä vastataksemme siihen. Oikeusperuste on oikeutettu etumme vastata yhteydenottoihin (GDPR 6 artiklan 1 kohdan f alakohta) tai, jos asiasi koskee sopimusta, GDPR 6 artiklan 1 kohdan b alakohta. Poistamme kirjeenvaihdon, kun asia on hoidettu, elleivät lakisääteiset säilytysvelvollisuudet edellytä pidempää säilytystä.",
+        "Postilaatikkomme palveluntarjoaja on Google (Gmail). Siksi myös Google käsittelee viestiäsi, mahdollisesti Yhdysvalloissa; siihen sovelletaan [Googlen tietosuojakäytäntöä](google). Jos soitat meille, käsittelemme puhelinnumeroasi ja kertomiasi tietoja samaan tarkoitukseen."
+      ]
+    },
+    "rights": {
+      "h": "Oikeutesi",
+      "p": [
+        "GDPR:n mukaan sinulla on oikeus:",
+        [
+          "saada pääsy tietoihisi (15 artikla)",
+          "saada virheelliset tiedot oikaistuiksi (16 artikla)",
+          "saada tietosi poistetuiksi (17 artikla)",
+          "saada käsittely rajoitetuksi (18 artikla)",
+          "saada antamasi tiedot siirrettävässä muodossa (20 artikla)",
+          "peruuttaa suostumuksesi milloin tahansa tulevaisuutta koskevin vaikutuksin (7 artiklan 3 kohta)",
+          "tehdä valitus tietosuojaviranomaiselle esimerkiksi asuin- tai työpaikassasi tai väitetyn rikkomuksen tapahtumapaikassa (77 artikla)"
+        ],
+        "Vapaamuotoinen viesti yllä olevaan osoitteeseen riittää."
+      ]
+    },
+    "object": {
+      "h": "Oikeus vastustaa käsittelyä",
+      "p": [
+        "Kun käsittely perustuu oikeutettuihin etuihin (GDPR 6 artiklan 1 kohdan f alakohta), voit milloin tahansa vastustaa sitä erityiseen tilanteeseesi liittyvällä perusteella (GDPR 21 artikla). Suoramarkkinointia varten tapahtuvaa käsittelyä voit vastustaa milloin tahansa ilman perusteluja."
+      ]
+    },
+    "duty": {
+      "h": "Ei velvollisuutta, ei automaattisia päätöksiä",
+      "p": [
+        "Laki tai sopimus ei velvoita sinua antamaan meille henkilötietoja. Emme tee GDPR 22 artiklassa tarkoitettuja automaattisia päätöksiä."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Miten TwentyTwo56 Studios käsittelee tietoja tällä sivustolla.",
+    "intro": "Tämä seloste koskee tätä sivustoa. Jokaisella apilla on oma tietosuojaselosteensa.",
+    "short": [
+      "Sivusto ei aseta evästeitä eikä käytä analytiikkaa, mainoksia tai kolmansien osapuolten sisältöä.",
+      "Fontit ja kuvat tulevat samalta palvelimelta kuin sivut.",
+      "Kun sivu avataan, palvelintarjoajamme GitHub käsittelee IP-osoitettasi."
+    ],
+    "sections": [
+      {
+        "h": "Ylläpito GitHub Pagesissa",
+        "p": [
+          "Sivusto toimii GitHub Pagesissa, jonka tarjoaa GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Yhdysvallat. Euroopassa yhteyspisteenä on myös GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Alankomaat.",
+          "Sivun näyttämiseksi laitteesi lähettää teknisesti välttämättömiä tietoja, kuten IP-osoitteen, pyydetyn osoitteen, kellonajan ja selaintiedot. GitHubin mukaan kävijöiden IP-osoitteet kirjataan ja tallennetaan turvallisuussyistä. Meillä ei ole pääsyä näihin lokeihin.",
+          "Oikeusperuste on oikeutettu etumme turvalliseen ja luotettavaan sivustoon (GDPR 6 artiklan 1 kohdan f alakohta). GitHub päättää, kuinka kauan tietoja säilytetään. Lisätietoja on [GitHubin tietosuojaselosteessa](github)."
+        ]
+      },
+      {
+        "h": "Siirto Yhdysvaltoihin",
+        "p": [
+          "Tietoja voidaan käsitellä Yhdysvalloissa. GitHub on sertifioitu EU:n ja Yhdysvaltojen tietosuojakehyksessä (Data Privacy Framework), josta Euroopan komissio on antanut tietosuojan riittävyyttä koskevan päätöksen (GDPR 45 artikla), ja käyttää lisäksi komission vakiosopimuslausekkeita (GDPR 46 artikla)."
+        ]
+      },
+      {
+        "h": "Kielen valinta",
+        "p": [
+          "Etusivu lukee selaimesi ensisijaisen kielen näyttääkseen oikean version. Tämä tapahtuu vain laitteellasi. Jos valitset kielen itse, selain muistaa valinnan paikallisessa tallennustilassaan, kunnes poistat sivuston tiedot. Valintaa ei lähetetä meille. Tämä on välttämätöntä valitsemaasi toimintoa varten (Saksan TDDDG-lain 25 §:n 2 momentin 2 kohta)."
+        ]
+      }
+    ]
+  }
+}

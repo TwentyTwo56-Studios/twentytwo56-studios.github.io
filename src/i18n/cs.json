@@ -1,0 +1,120 @@
+{
+  "name": "Čeština",
+  "ui": {
+    "skip": "Přejít k obsahu",
+    "apps": "Aplikace",
+    "contact": "Kontakt",
+    "language": "Jazyk",
+    "offer": "Číst tuto stránku česky",
+    "privacy": "Zásady ochrany osobních údajů",
+    "support": "Podpora",
+    "imprint": "Právní informace",
+    "sitePrivacy": "Ochrana údajů na webu",
+    "about": "O hře",
+    "soon": "Již brzy v App Storu",
+    "store": "Zobrazit v App Storu",
+    "updated": "Poslední aktualizace: {date}",
+    "home": "Domů",
+    "footer": "Zápatí",
+    "lostTitle": "Tato stránka neexistuje",
+    "lostText": "Adresa je možná napsaná špatně nebo byla stránka přesunuta.",
+    "lostLink": "Přejít na úvodní stránku"
+  },
+  "home": {
+    "description": "TwentyTwo56 Studios je nezávislý vývojář her a aplikací pro telefony a tablety.",
+    "lead": "Děláme hry a aplikace pro telefony a tablety.",
+    "more": "Objevit hru",
+    "contactTitle": "Napište nám",
+    "contactText": "Dotazy, potíže nebo nápady k některé z našich aplikací: čteme každou zprávu."
+  },
+  "support": {
+    "faq": "Časté dotazy",
+    "writeTitle": "Potřebujete další pomoc?",
+    "write": "Pošlete nám e-mail a stručně popište, co se stalo. S těmito údaji najdeme příčinu rychleji:"
+  },
+  "imprint": {
+    "description": "Poskytovatel a kontaktní údaje TwentyTwo56 Studios.",
+    "law": "Informace podle § 5 německého zákona o digitálních službách (DDG)",
+    "provider": "Poskytovatel",
+    "contact": "Kontakt",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "vat": "Daňové identifikační číslo pro DPH",
+    "bizid": "Hospodářské identifikační číslo"
+  },
+  "legal": {
+    "controller": {
+      "h": "Kdo je správcem",
+      "p": [
+        "Správce údajů ve smyslu obecného nařízení o ochraně osobních údajů (GDPR):",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Když nás kontaktujete",
+      "p": [
+        "Pokud nám pošlete e-mail, zpracujeme vaši adresu a obsah zprávy, abychom mohli odpovědět. Právním základem je náš oprávněný zájem na vyřizování dotazů (čl. 6 odst. 1 písm. f) GDPR), a pokud se dotaz týká smlouvy, čl. 6 odst. 1 písm. b) GDPR. Korespondenci po vyřízení záležitosti smažeme, pokud nám zákonné povinnosti uchovávání neukládají ponechat ji déle.",
+        "Naši poštovní schránku provozuje Google (Gmail). Vaši zprávu proto zpracovává také Google, případně v USA; platí [zásady ochrany soukromí Googlu](google). Pokud nám zavoláte, zpracujeme ke stejnému účelu vaše telefonní číslo a to, co nám sdělíte."
+      ]
+    },
+    "rights": {
+      "h": "Vaše práva",
+      "p": [
+        "Podle GDPR máte právo:",
+        [
+          "na přístup ke svým údajům (čl. 15)",
+          "na opravu nepřesných údajů (čl. 16)",
+          "na výmaz svých údajů (čl. 17)",
+          "na omezení zpracování (čl. 18)",
+          "získat údaje, které jste poskytli, v přenositelném formátu (čl. 20)",
+          "kdykoli odvolat souhlas s účinkem do budoucna (čl. 7 odst. 3)",
+          "podat stížnost u dozorového úřadu pro ochranu údajů, například v místě svého bydliště, pracoviště nebo údajného porušení (čl. 77)"
+        ],
+        "Stačí neformální zpráva na výše uvedenou adresu."
+      ]
+    },
+    "object": {
+      "h": "Právo vznést námitku",
+      "p": [
+        "Pokud je zpracování založeno na oprávněných zájmech (čl. 6 odst. 1 písm. f) GDPR), můžete proti němu kdykoli vznést námitku z důvodů týkajících se vaší konkrétní situace (čl. 21 GDPR). Proti zpracování pro přímý marketing můžete vznést námitku kdykoli a bez udání důvodů."
+      ]
+    },
+    "duty": {
+      "h": "Žádná povinnost, žádná automatizovaná rozhodnutí",
+      "p": [
+        "Poskytnout nám osobní údaje vám neukládá zákon ani smlouva. Nepřijímáme automatizovaná rozhodnutí ve smyslu čl. 22 GDPR."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Jak TwentyTwo56 Studios nakládá s údaji na tomto webu.",
+    "intro": "Tyto zásady platí pro tento web. Každá aplikace má vlastní zásady ochrany osobních údajů.",
+    "short": [
+      "Tento web neukládá cookies a nepoužívá analytické nástroje, reklamu ani obsah třetích stran.",
+      "Písma a obrázky pocházejí ze stejného serveru jako stránky.",
+      "Při otevření stránky zpracovává náš poskytovatel hostingu GitHub vaši IP adresu."
+    ],
+    "sections": [
+      {
+        "h": "Hosting na GitHub Pages",
+        "p": [
+          "Tento web běží na GitHub Pages, službě společnosti GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. V Evropě je kontaktním místem také GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Nizozemsko.",
+          "Aby se stránka zobrazila, odesílá vaše zařízení technicky nezbytné údaje, například IP adresu, požadovanou adresu, čas a údaje o prohlížeči. Podle GitHubu se IP adresy návštěvníků z bezpečnostních důvodů zaznamenávají a ukládají. K těmto záznamům nemáme přístup.",
+          "Právním základem je náš oprávněný zájem na bezpečném a spolehlivém webu (čl. 6 odst. 1 písm. f) GDPR). O délce uložení rozhoduje GitHub. Podrobnosti najdete v [prohlášení o ochraně soukromí GitHubu](github)."
+        ]
+      },
+      {
+        "h": "Předávání do USA",
+        "p": [
+          "Údaje mohou být zpracovávány v USA. GitHub je certifikován podle rámce ochrany údajů mezi EU a USA (Data Privacy Framework), pro který Evropská komise přijala rozhodnutí o odpovídající ochraně (čl. 45 GDPR), a navíc používá standardní smluvní doložky Komise (čl. 46 GDPR)."
+        ]
+      },
+      {
+        "h": "Volba jazyka",
+        "p": [
+          "Úvodní stránka zjistí preferovaný jazyk vašeho prohlížeče, aby zobrazila správnou verzi. Děje se to jen ve vašem zařízení. Pokud si jazyk zvolíte sami, prohlížeč si volbu pamatuje v místním úložišti, dokud nesmažete data webu. Nám se neodesílá. Je to nezbytné pro funkci, kterou jste si zvolili (§ 25 odst. 2 č. 2 německého zákona TDDDG)."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "tagline": "Hold til venstre, hold til høyre, slipp.",
+  "teaser": "En endeløs vei som er best å kjøre sidelengs. Driftario er et driftspill for én tommel.",
+  "description": "Driftario: Endless Drift er et driftspill for én tommel på iPhone og iPad, med tretten biler, seks landskap og skiftende vær.",
+  "features": [
+    {
+      "h": "Én tommel er nok",
+      "p": "Hold på venstre eller høyre halvdel av skjermen, så skrenser bilen. Slipp, så retter den seg opp. Resten er timing."
+    },
+    {
+      "h": "En ny vei hver gang",
+      "p": "Svinger, sjikaner og hårnålssvinger følger hverandre på nye måter hver gang. Rene drifter på rad øker multiplikatoren din."
+    },
+    {
+      "h": "Tretten biler",
+      "p": "Samle diamanter, lås opp biler og velg lakk i garasjen. Ingen bil er raskere enn en annen: Det er bare kjøringen din som teller."
+    },
+    {
+      "h": "Seks landskap, dag, natt og regn",
+      "p": "Fra den lyse kysten til snøpasset. Lyset endrer seg mens du kjører, og det dannes vanndammer på asfalten."
+    }
+  ],
+  "shots": {
+    "autumn": "Drift gjennom en høstdal med dekkrøyk",
+    "night": "Nattkjøring med frontlys gjennom en skog",
+    "garage": "Garasje med en hvit rallybil på dreieskiven",
+    "snow": "Drift på et snødekt pass",
+    "desert": "Sving i ørkenen mellom kaktuser",
+    "rain": "Våt vei med vanndammer i regnet"
+  },
+  "scene": "Rød bil drifter gjennom en sving med dekkrøyk bak seg",
+  "factsTitle": "Greit å vite",
+  "facts": [
+    [
+      "Pris",
+      "Gratis, med reklame"
+    ],
+    [
+      "Enheter",
+      "iPhone og iPad med iOS eller iPadOS 15 eller nyere"
+    ],
+    [
+      "Språk i spillet",
+      "Engelsk og tysk"
+    ],
+    [
+      "Tilkobling",
+      "Kan spilles uten nett; bare reklame krever tilkobling"
+    ],
+    [
+      "Konto",
+      "Ikke nødvendig"
+    ]
+  ],
+  "support": {
+    "description": "Hjelp og kontakt for Driftario: Endless Drift.",
+    "faq": [
+      {
+        "h": "Hvor lagres fremgangen min?",
+        "p": [
+          "Bare på enheten din. Det finnes ingen konto og ingen kopi hos oss. Hvis du sletter appen, slettes også fremgangen. Om den er med i en sikkerhetskopi av enheten, avhenger av Apple-innstillingene dine."
+        ]
+      },
+      {
+        "h": "Kan jeg spille uten internettforbindelse?",
+        "p": [
+          "Ja. Bare reklame krever tilkobling, også videoene du kan se mot en belønning."
+        ]
+      },
+      {
+        "h": "Jeg så en video, men belønningen mangler.",
+        "p": [
+          "Belønningen legges til når videoen er sett til slutt. Hvis spillet ble lukket underveis, legges den til neste gang du starter det. Mangler den fortsatt, skriv til oss."
+        ]
+      },
+      {
+        "h": "Hvorfor er ingen video tilgjengelig?",
+        "p": [
+          "Noen ganger finnes det ingen passende reklame, eller tilkoblingen er for svak. Prøv igjen litt senere. Diamantene og de opplåste bilene dine påvirkes ikke."
+        ]
+      },
+      {
+        "h": "Hvordan endrer jeg valget mitt om reklame?",
+        "p": [
+          "Åpne «Settings» i spillet og deretter «Ad privacy options». Punktet vises overalt der et slikt valg er påkrevd. Sporingstillatelsen endrer du i iOS-innstillingene under «Personvern og sikkerhet», «Sporing»."
+        ]
+      },
+      {
+        "h": "Hvordan sletter jeg opplysningene mine?",
+        "p": [
+          "Slett appen for å fjerne fremgang og innstillinger fra enheten. I [personvernerklæringen](privacy) står det hva du kan gjøre med opplysninger som Google behandler."
+        ]
+      }
+    ],
+    "details": [
+      "Enhetsmodell, for eksempel iPhone 14",
+      "Versjon av iOS eller iPadOS",
+      "Spillets versjon, som står nederst i innstillingene"
+    ]
+  },
+  "privacy": {
+    "description": "Personvernerklæring for spillet Driftario: Endless Drift på iPhone og iPad.",
+    "intro": "Denne erklæringen beskriver hvilke opplysninger som behandles når du bruker Driftario: Endless Drift på iPhone og iPad.",
+    "short": [
+      "Du trenger ingen konto og må ikke registrere deg.",
+      "Poeng, fremgang og innstillinger blir på enheten din.",
+      "Spillet finansieres med reklame fra Google AdMob. Google behandler opplysninger for dette formålet.",
+      "Der loven krever det, blir du spurt først og kan når som helst endre valget ditt."
+    ],
+    "sections": [
+      {
+        "h": "Opplysninger lagret på enheten din",
+        "p": [
+          "Rekorder, fremgang, opplåste biler og lakker, diamanter, daglige oppgaver og innstillinger lagres bare på enheten din. De sendes ikke til oss, og vi har ikke tilgang til dem. Lagringen er nødvendig for å levere spillet (art. 6 nr. 1 bokstav b GDPR, § 25 (2) nr. 2 i den tyske loven TDDDG).",
+          "Opplysningene blir værende til du sletter appen. Hvis du sikkerhetskopierer enheten, kan det ligge en kopi der; sikkerhetskopiene administrerer du via Apple."
+        ]
+      },
+      {
+        "h": "Reklame fra Google AdMob",
+        "p": [
+          "Spillet inneholder Google Mobile Ads SDK. Annonser vises mellom kjøringene eller, hvis du velger det, som en video mot en belønning. For brukere i Det europeiske økonomiske samarbeidsområdet og Sveits er tilbyderen Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland; andre steder er det Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA.",
+          "Når annonser lastes inn og vises, kan Google behandle følgende opplysninger:",
+          [
+            "IP-adresse og den omtrentlige posisjonen som utledes av den",
+            "enhets- og app-ID-er; Apples annonse-ID (IDFA) bare hvis du har tillatt sporing",
+            "viste annonser og hvordan de brukes",
+            "interaksjoner med appen, for eksempel oppstarter og viste videoer",
+            "krasj-, ytelses- og andre diagnosedata"
+          ],
+          "Google bruker disse opplysningene til å levere og måle annonser, begrense hvor ofte de vises, forhindre svindel og forbedre tjenestene sine. Avhengig av valget ditt kan også andre annonsepartnere som er oppført i samtykkemeldingen, være involvert. Vi og Google er hver for oss selvstendig ansvarlige for egen behandling. Selv ser vi bare samlet statistikk i AdMob, for eksempel antall viste annonser og inntektene.",
+          "Mer informasjon: [Slik bruker Google opplysninger fra partnerapper](partner) og [Googles personvernregler](google)."
+        ]
+      },
+      {
+        "h": "Samtykke til reklame",
+        "p": [
+          "Når spillet starter, kontrollerer Googles User Messaging Platform (UMP) om samtykket ditt er påkrevd. Da opprettes det en forbindelse til Google; valget ditt lagres på enheten. Dette er nødvendig for å innhente og respektere samtykket som loven krever (art. 6 nr. 1 bokstav c og f GDPR, § 25 (2) nr. 2 TDDDG).",
+          "Der samtykke er påkrevd, særlig i Det europeiske økonomiske samarbeidsområdet, Storbritannia og Sveits, vises en melding før den første annonsen hentes. Avhengig av valget ditt er følgende annonser mulige:",
+          [
+            "Personlig tilpassede annonser: basert på interessene dine, bare med ditt samtykke.",
+            "Ikke-tilpassede annonser: ikke basert på tidligere atferd, men for eksempel på appen og den omtrentlige posisjonen din. ID-er kan fortsatt brukes til å begrense gjentakelser, måle og forhindre svindel. Lagringen og tilgangen på enheten din som dette krever, forutsetter også ditt samtykke.",
+            "Begrensede annonser: uten tilpasning og uten bruk av lokale ID-er. De kan vises hvis du sier nei. Det kan også hende at ingen annonser vises."
+          ],
+          "Samtykke er rettsgrunnlaget for tilpassede og ikke-tilpassede annonser (art. 6 nr. 1 bokstav a GDPR, § 25 (1) TDDDG). Begrensede annonser bygger på vår berettigede interesse i å finansiere et gratis spill og forhindre misbruk (art. 6 nr. 1 bokstav f GDPR)."
+        ]
+      },
+      {
+        "h": "Apples sporingstillatelse",
+        "p": [
+          "Hvis spillet ber om tillatelse til sporing via Apples systemdialog (App Tracking Transparency), bestemmer du om annonse-ID-en kan brukes. Uten tillatelse mottar ikke spillet den. Du kan spille i begge tilfeller."
+        ]
+      },
+      {
+        "h": "Endre eller trekke tilbake valget",
+        "p": [
+          "Du kan når som helst endre valget ditt med virkning for fremtiden:",
+          [
+            "I spillet: «Settings», deretter «Ad privacy options». Punktet vises overalt der et slikt valg er påkrevd.",
+            "På enheten: iOS-innstillinger, «Personvern og sikkerhet», «Sporing»."
+          ],
+          "Behandling før tilbaketrekkingen er fortsatt lovlig. Spillet kan også spilles uten samtykke."
+        ]
+      },
+      {
+        "h": "Overføring til land utenfor EU",
+        "p": [
+          "Google kan også behandle opplysninger utenfor Det europeiske økonomiske samarbeidsområdet, særlig i USA. Google LLC er sertifisert under rammeverket for personvern mellom EU og USA (Data Privacy Framework), som Europakommisjonen har truffet en beslutning om tilstrekkelig beskyttelsesnivå for (art. 45 GDPR). For andre overføringer bygger Google blant annet på kommisjonens standard personvernbestemmelser (art. 46 GDPR)."
+        ]
+      },
+      {
+        "h": "Hvor lenge opplysninger lagres",
+        "p": [
+          "Opplysningene på enheten din blir værende til du sletter appen. Google bestemmer hvor lenge annonsedata lagres; se [Slik oppbevarer Google opplysninger](retention). Selv lagrer vi ingen personopplysninger fra bruken av spillet."
+        ]
+      },
+      {
+        "h": "Nedlasting via App Store",
+        "p": [
+          "Apple er ansvarlig for behandlingen av opplysninger når du laster ned spillet; [Apples personvernerklæring](apple) gjelder. Apple gir oss samlede tall for nedlastinger og bruk. Hvis du på enheten har godtatt å dele analysedata med apputviklere, kan vi også motta krasjrapporter. De forteller oss ikke hvem du er."
+        ]
+      },
+      {
+        "h": "Barn",
+        "p": [
+          "Spillet tilbys ikke i kategorien Barn i App Store. Barn bør ta stilling til reklame sammen med foreldre eller foresatte."
+        ]
+      }
+    ],
+    "rightsNote": "Vi har ikke tilgang til opplysningene på enheten din og kan ikke knytte annonsedataene som Google behandler, til deg. Ta også direkte kontakt med Google om disse opplysningene.",
+    "changes": {
+      "h": "Endringer",
+      "p": [
+        "Vi oppdaterer denne erklæringen når spillets funksjoner eller lovkravene endres. Versjonen som er publisert her, gjelder."
+      ]
+    }
+  }
+}

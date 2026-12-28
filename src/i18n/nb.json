@@ -1,0 +1,120 @@
+{
+  "name": "Norsk bokmål",
+  "ui": {
+    "skip": "Gå til innholdet",
+    "apps": "Apper",
+    "contact": "Kontakt",
+    "language": "Språk",
+    "offer": "Les denne siden på norsk",
+    "privacy": "Personvernerklæring",
+    "support": "Brukerstøtte",
+    "imprint": "Juridisk informasjon",
+    "sitePrivacy": "Personvern på nettstedet",
+    "about": "Om spillet",
+    "soon": "Kommer snart til App Store",
+    "store": "Se i App Store",
+    "updated": "Sist oppdatert: {date}",
+    "home": "Forside",
+    "footer": "Bunntekst",
+    "lostTitle": "Denne siden finnes ikke",
+    "lostText": "Kanskje er adressen feilstavet, eller siden er flyttet.",
+    "lostLink": "Gå til forsiden"
+  },
+  "home": {
+    "description": "TwentyTwo56 Studios er en uavhengig utvikler av spill og apper for telefoner og nettbrett.",
+    "lead": "Vi lager spill og apper for telefoner og nettbrett.",
+    "more": "Oppdag spillet",
+    "contactTitle": "Skriv til oss",
+    "contactText": "Spørsmål, problemer eller ideer om en av appene våre: Vi leser alle meldinger."
+  },
+  "support": {
+    "faq": "Vanlige spørsmål",
+    "writeTitle": "Trenger du mer hjelp?",
+    "write": "Send oss en e-post og beskriv kort hva som skjedde. Med disse opplysningene finner vi årsaken raskere:"
+  },
+  "imprint": {
+    "description": "Tilbyder og kontaktopplysninger for TwentyTwo56 Studios.",
+    "law": "Opplysninger i henhold til § 5 i den tyske loven om digitale tjenester (DDG)",
+    "provider": "Tilbyder",
+    "contact": "Kontakt",
+    "email": "E-post",
+    "phone": "Telefon",
+    "vat": "Mva-identifikasjonsnummer",
+    "bizid": "Økonomisk identifikasjonsnummer"
+  },
+  "legal": {
+    "controller": {
+      "h": "Hvem som er ansvarlig",
+      "p": [
+        "Behandlingsansvarlig etter personvernforordningen (GDPR):",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Når du kontakter oss",
+      "p": [
+        "Hvis du sender oss en e-post, behandler vi adressen din og innholdet i meldingen for å kunne svare. Rettsgrunnlaget er vår berettigede interesse i å besvare henvendelser (art. 6 nr. 1 bokstav f GDPR) eller, hvis henvendelsen gjelder en avtale, art. 6 nr. 1 bokstav b GDPR. Vi sletter korrespondansen når saken er avsluttet, med mindre lovpålagte oppbevaringsplikter krever at vi beholder den lenger.",
+        "Postkassen vår drives av Google (Gmail). Derfor behandler også Google meldingen din, eventuelt i USA; [Googles personvernregler](google) gjelder. Hvis du ringer oss, behandler vi telefonnummeret ditt og det du forteller oss for samme formål."
+      ]
+    },
+    "rights": {
+      "h": "Dine rettigheter",
+      "p": [
+        "Etter GDPR har du rett til å:",
+        [
+          "få innsyn i opplysningene dine (art. 15)",
+          "få uriktige opplysninger rettet (art. 16)",
+          "få opplysningene dine slettet (art. 17)",
+          "få behandlingen begrenset (art. 18)",
+          "motta opplysninger du har gitt oss, i et overførbart format (art. 20)",
+          "trekke tilbake samtykke når som helst med virkning for fremtiden (art. 7 nr. 3)",
+          "klage til en datatilsynsmyndighet, for eksempel der du bor eller arbeider, eller der det påståtte bruddet skjedde (art. 77)"
+        ],
+        "Det holder med en uformell melding til adressen ovenfor."
+      ]
+    },
+    "object": {
+      "h": "Rett til å protestere",
+      "p": [
+        "Når behandlingen bygger på berettigede interesser (art. 6 nr. 1 bokstav f GDPR), kan du når som helst protestere av grunner knyttet til din særlige situasjon (art. 21 GDPR). Du kan når som helst protestere mot behandling til direkte markedsføring uten å oppgi grunn."
+      ]
+    },
+    "duty": {
+      "h": "Ingen plikt, ingen automatiserte avgjørelser",
+      "p": [
+        "Du er verken etter lov eller avtale forpliktet til å gi oss personopplysninger. Vi treffer ingen automatiserte avgjørelser i henhold til art. 22 GDPR."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Slik håndterer TwentyTwo56 Studios opplysninger på dette nettstedet.",
+    "intro": "Denne erklæringen gjelder for dette nettstedet. Hver app har sin egen personvernerklæring.",
+    "short": [
+      "Nettstedet bruker ingen informasjonskapsler, ingen analyse, ingen reklame og ikke noe innhold fra tredjeparter.",
+      "Skrifttyper og bilder kommer fra samme server som sidene.",
+      "Når en side åpnes, behandler vår vert GitHub IP-adressen din."
+    ],
+    "sections": [
+      {
+        "h": "Drift hos GitHub Pages",
+        "p": [
+          "Nettstedet ligger hos GitHub Pages, en tjeneste fra GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. I Europa er også GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Nederland, et kontaktpunkt.",
+          "For å vise en side sender enheten din teknisk nødvendige opplysninger som IP-adresse, forespurt adresse, tidspunkt og opplysninger om nettleseren. Ifølge GitHub blir besøkendes IP-adresser loggført og lagret av sikkerhetshensyn. Vi har ikke tilgang til disse loggene.",
+          "Rettsgrunnlaget er vår berettigede interesse i et sikkert og pålitelig nettsted (art. 6 nr. 1 bokstav f GDPR). GitHub bestemmer hvor lenge opplysningene lagres. Du finner mer i [GitHubs personvernerklæring](github)."
+        ]
+      },
+      {
+        "h": "Overføring til USA",
+        "p": [
+          "Opplysningene kan bli behandlet i USA. GitHub er sertifisert under rammeverket for personvern mellom EU og USA (Data Privacy Framework), som Europakommisjonen har truffet en beslutning om tilstrekkelig beskyttelsesnivå for (art. 45 GDPR), og bygger i tillegg på kommisjonens standard personvernbestemmelser (art. 46 GDPR)."
+        ]
+      },
+      {
+        "h": "Valg av språk",
+        "p": [
+          "Forsiden leser det foretrukne språket i nettleseren for å vise riktig versjon. Dette skjer bare på enheten din. Hvis du selv velger språk, husker nettleseren valget i sin lokale lagring til du sletter nettstedsdataene. Valget sendes ikke til oss. Dette er nødvendig for funksjonen du har valgt (§ 25 (2) nr. 2 i den tyske loven TDDDG)."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "driftario",
+  "published": true,
+  "name": "Driftario: Endless Drift",
+  "short": "Driftario",
+  "appStoreUrl": null,
+  "minimumOS": "iOS 15",
+  "legalDate": "2026-12-28",
+  "assets": "assets/driftario",
+  "homeScene": "snow",
+  "heroScene": "autumn",
+  "shots": ["autumn", "night", "garage", "snow", "desert", "rain"]
+}

@@ -1,0 +1,120 @@
+{
+  "name": "Polski",
+  "ui": {
+    "skip": "Przejdź do treści",
+    "apps": "Aplikacje",
+    "contact": "Kontakt",
+    "language": "Język",
+    "offer": "Czytaj tę stronę po polsku",
+    "privacy": "Polityka prywatności",
+    "support": "Pomoc",
+    "imprint": "Nota prawna",
+    "sitePrivacy": "Prywatność na stronie",
+    "about": "O grze",
+    "soon": "Wkrótce w App Store",
+    "store": "Zobacz w App Store",
+    "updated": "Ostatnia aktualizacja: {date}",
+    "home": "Strona główna",
+    "footer": "Stopka",
+    "lostTitle": "Ta strona nie istnieje",
+    "lostText": "Być może adres zawiera błąd albo strona została przeniesiona.",
+    "lostLink": "Przejdź do strony głównej"
+  },
+  "home": {
+    "description": "TwentyTwo56 Studios to niezależny twórca gier i aplikacji na telefony i tablety.",
+    "lead": "Tworzymy gry i aplikacje na telefony i tablety.",
+    "more": "Poznaj grę",
+    "contactTitle": "Napisz do nas",
+    "contactText": "Pytania, problemy lub pomysły dotyczące naszych aplikacji: czytamy każdą wiadomość."
+  },
+  "support": {
+    "faq": "Częste pytania",
+    "writeTitle": "Nadal potrzebujesz pomocy?",
+    "write": "Wyślij nam e-mail i krótko opisz, co się stało. Dzięki tym informacjom szybciej znajdziemy przyczynę:"
+  },
+  "imprint": {
+    "description": "Usługodawca i dane kontaktowe TwentyTwo56 Studios.",
+    "law": "Informacje zgodnie z § 5 niemieckiej ustawy o usługach cyfrowych (DDG)",
+    "provider": "Usługodawca",
+    "contact": "Kontakt",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "vat": "Numer identyfikacyjny VAT",
+    "bizid": "Gospodarczy numer identyfikacyjny"
+  },
+  "legal": {
+    "controller": {
+      "h": "Kto jest administratorem",
+      "p": [
+        "Administratorem danych w rozumieniu ogólnego rozporządzenia o ochronie danych (RODO) jest:",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Gdy się z nami kontaktujesz",
+      "p": [
+        "Jeśli wyślesz nam e-mail, przetwarzamy Twój adres i treść wiadomości, aby odpowiedzieć. Podstawą prawną jest nasz prawnie uzasadniony interes polegający na odpowiadaniu na zapytania (art. 6 ust. 1 lit. f RODO), a jeśli zapytanie dotyczy umowy, art. 6 ust. 1 lit. b RODO. Korespondencję usuwamy po załatwieniu sprawy, chyba że ustawowe obowiązki przechowywania wymagają dłuższego okresu.",
+        "Naszą skrzynkę pocztową obsługuje Google (Gmail). Dlatego Google również przetwarza Twoją wiadomość, być może w USA; obowiązuje [polityka prywatności Google](google). Jeśli do nas zadzwonisz, w tym samym celu przetwarzamy Twój numer telefonu i przekazane informacje."
+      ]
+    },
+    "rights": {
+      "h": "Twoje prawa",
+      "p": [
+        "Zgodnie z RODO masz prawo do:",
+        [
+          "dostępu do swoich danych (art. 15)",
+          "sprostowania nieprawidłowych danych (art. 16)",
+          "usunięcia swoich danych (art. 17)",
+          "ograniczenia przetwarzania (art. 18)",
+          "otrzymania dostarczonych przez siebie danych w formacie umożliwiającym przeniesienie (art. 20)",
+          "wycofania zgody w dowolnym momencie ze skutkiem na przyszłość (art. 7 ust. 3)",
+          "wniesienia skargi do organu ochrony danych, na przykład w miejscu zamieszkania, pracy lub domniemanego naruszenia (art. 77)"
+        ],
+        "Wystarczy nieformalna wiadomość na podany wyżej adres."
+      ]
+    },
+    "object": {
+      "h": "Prawo do sprzeciwu",
+      "p": [
+        "Jeśli przetwarzanie opiera się na prawnie uzasadnionych interesach (art. 6 ust. 1 lit. f RODO), możesz w dowolnym momencie wnieść sprzeciw z przyczyn związanych z Twoją szczególną sytuacją (art. 21 RODO). Wobec przetwarzania na potrzeby marketingu bezpośredniego możesz wnieść sprzeciw w dowolnym momencie bez podawania przyczyn."
+      ]
+    },
+    "duty": {
+      "h": "Brak obowiązku i zautomatyzowanych decyzji",
+      "p": [
+        "Ani prawo, ani umowa nie zobowiązują Cię do podania nam danych osobowych. Nie podejmujemy zautomatyzowanych decyzji w rozumieniu art. 22 RODO."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Jak TwentyTwo56 Studios postępuje z danymi na tej stronie.",
+    "intro": "Ta polityka dotyczy tej strony internetowej. Każda aplikacja ma własną politykę prywatności.",
+    "short": [
+      "Ta strona nie zapisuje plików cookie i nie korzysta z analityki, reklam ani treści podmiotów trzecich.",
+      "Czcionki i obrazy pochodzą z tego samego serwera co strony.",
+      "Gdy otwierasz stronę, nasz dostawca hostingu GitHub przetwarza Twój adres IP."
+    ],
+    "sections": [
+      {
+        "h": "Hosting w GitHub Pages",
+        "p": [
+          "Ta strona działa w GitHub Pages, usłudze firmy GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. W Europie punktem kontaktowym jest także GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Holandia.",
+          "Aby wyświetlić stronę, Twoje urządzenie przesyła niezbędne technicznie dane, takie jak adres IP, żądany adres, godzina i informacje o przeglądarce. Według GitHub adresy IP odwiedzających są rejestrowane i przechowywane ze względów bezpieczeństwa. Nie mamy dostępu do tych dzienników.",
+          "Podstawą prawną jest nasz prawnie uzasadniony interes w bezpiecznej i niezawodnej stronie (art. 6 ust. 1 lit. f RODO). O okresie przechowywania danych decyduje GitHub. Szczegóły zawiera [oświadczenie o ochronie prywatności GitHub](github)."
+        ]
+      },
+      {
+        "h": "Przekazywanie danych do USA",
+        "p": [
+          "Dane mogą być przetwarzane w USA. GitHub posiada certyfikat w ramach ochrony danych UE-USA (Data Privacy Framework), dla których Komisja Europejska przyjęła decyzję stwierdzającą odpowiedni stopień ochrony (art. 45 RODO), a dodatkowo stosuje standardowe klauzule umowne Komisji (art. 46 RODO)."
+        ]
+      },
+      {
+        "h": "Wybór języka",
+        "p": [
+          "Strona główna odczytuje preferowany język przeglądarki, aby pokazać właściwą wersję. Dzieje się to wyłącznie na Twoim urządzeniu. Jeśli samodzielnie wybierzesz język, przeglądarka zapamięta ten wybór w pamięci lokalnej do czasu usunięcia danych witryny. Nie jest on nam przesyłany. Jest to niezbędne dla wybranej przez Ciebie funkcji (§ 25 ust. 2 pkt 2 niemieckiej ustawy TDDDG)."
+        ]
+      }
+    ]
+  }
+}

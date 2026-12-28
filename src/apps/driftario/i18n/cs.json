@@ -1,0 +1,197 @@
+{
+  "tagline": "Držte vlevo, držte vpravo, pusťte.",
+  "teaser": "Nekonečná silnice, po které se nejlépe jezdí bokem. Driftario je driftovací hra pro jeden palec.",
+  "description": "Driftario: Endless Drift je driftovací hra pro jeden palec na iPhone a iPad s třinácti auty, šesti krajinami a proměnlivým počasím.",
+  "features": [
+    {
+      "h": "Stačí jeden palec",
+      "p": "Podržte levou nebo pravou polovinu displeje a auto se dostane do smyku. Pusťte a srovná se. Zbytek je načasování."
+    },
+    {
+      "h": "Pokaždé nová silnice",
+      "p": "Zatáčky, šikany a vracečky na sebe pokaždé navazují jinak. Čisté drifty za sebou zvyšují násobitel."
+    },
+    {
+      "h": "Třináct aut",
+      "p": "Sbírejte diamanty, odemykejte auta a v garáži vybírejte lak. Žádné auto není rychlejší než jiné: rozhoduje jen vaše jízda."
+    },
+    {
+      "h": "Šest krajin, den, noc a déšť",
+      "p": "Od světlého pobřeží po zasněžený průsmyk. Světlo se během jízdy mění a na asfaltu se tvoří kaluže."
+    }
+  ],
+  "shots": {
+    "autumn": "Drift podzimním údolím s kouřem od pneumatik",
+    "night": "Noční jízda se světlomety lesem",
+    "garage": "Garáž s bílým rallye autem na točně",
+    "snow": "Drift v zasněženém průsmyku",
+    "desert": "Zatáčka v poušti mezi kaktusy",
+    "rain": "Mokrá silnice s kalužemi v dešti"
+  },
+  "scene": "Červené auto driftuje zatáčkou, za ním kouř od pneumatik",
+  "factsTitle": "Dobré vědět",
+  "facts": [
+    [
+      "Cena",
+      "Zdarma, s reklamami"
+    ],
+    [
+      "Zařízení",
+      "iPhone a iPad se systémem iOS nebo iPadOS 15 či novějším"
+    ],
+    [
+      "Jazyky hry",
+      "Angličtina a němčina"
+    ],
+    [
+      "Připojení",
+      "Lze hrát offline; připojení vyžadují jen reklamy"
+    ],
+    [
+      "Účet",
+      "Není potřeba"
+    ]
+  ],
+  "support": {
+    "description": "Nápověda a kontakt ke hře Driftario: Endless Drift.",
+    "faq": [
+      {
+        "h": "Kam se ukládá můj postup?",
+        "p": [
+          "Jen do vašeho zařízení. Neexistuje účet ani kopie u nás. Pokud aplikaci smažete, smaže se i váš postup. Zda ho obsahuje záloha zařízení, závisí na vašem nastavení Apple."
+        ]
+      },
+      {
+        "h": "Mohu hrát bez připojení k internetu?",
+        "p": [
+          "Ano. Připojení vyžadují jen reklamy, včetně videí, která můžete zhlédnout za odměnu."
+        ]
+      },
+      {
+        "h": "Video bylo zhlédnuto, ale odměna chybí.",
+        "p": [
+          "Odměna se připíše po zhlédnutí videa až do konce. Pokud byla hra mezitím ukončena, připíše se při dalším spuštění. Pokud stále chybí, napište nám."
+        ]
+      },
+      {
+        "h": "Proč není k dispozici žádné video?",
+        "p": [
+          "Někdy není k dispozici vhodná reklama nebo je připojení příliš slabé. Zkuste to o něco později. Vašich diamantů a odemčených aut se to netýká."
+        ]
+      },
+      {
+        "h": "Jak změním svou volbu ohledně reklam?",
+        "p": [
+          "Ve hře otevřete „Settings“ a potom „Ad privacy options“. Položka se zobrazuje všude, kde je taková volba povinná. Povolení ke sledování změníte v nastavení iOS v části „Soukromí a zabezpečení“, „Sledování“."
+        ]
+      },
+      {
+        "h": "Jak smažu své údaje?",
+        "p": [
+          "Smazáním aplikace odstraníte ze zařízení postup i nastavení. [Zásady ochrany osobních údajů](privacy) vysvětlují, jak postupovat u údajů, které zpracovává Google."
+        ]
+      }
+    ],
+    "details": [
+      "Model zařízení, například iPhone 14",
+      "Verze systému iOS nebo iPadOS",
+      "Verze hry, uvedená dole v nastavení"
+    ]
+  },
+  "privacy": {
+    "description": "Zásady ochrany osobních údajů pro hru Driftario: Endless Drift na iPhonu a iPadu.",
+    "intro": "Tyto zásady popisují, jaké údaje se zpracovávají, když používáte Driftario: Endless Drift na iPhonu a iPadu.",
+    "short": [
+      "Nepotřebujete účet ani registraci.",
+      "Skóre, postup a nastavení zůstávají ve vašem zařízení.",
+      "Hra je financována reklamami Google AdMob. Google za tímto účelem zpracovává údaje.",
+      "Tam, kde to vyžaduje zákon, se vás nejprve zeptáme a svou volbu můžete kdykoli změnit."
+    ],
+    "sections": [
+      {
+        "h": "Údaje uložené ve vašem zařízení",
+        "p": [
+          "Rekordy, postup, odemčená auta a laky, diamanty, denní úkoly a nastavení se ukládají jen do vašeho zařízení. Neodesílají se nám a nemáme k nim přístup. Uložení je nezbytné pro poskytování hry (čl. 6 odst. 1 písm. b) GDPR, § 25 odst. 2 č. 2 německého zákona TDDDG).",
+          "Údaje zůstávají uloženy, dokud aplikaci nesmažete. Pokud zařízení zálohujete, může záloha obsahovat jejich kopii; tyto zálohy spravujete prostřednictvím Applu."
+        ]
+      },
+      {
+        "h": "Reklamy Google AdMob",
+        "p": [
+          "Hra obsahuje sadu Google Mobile Ads SDK. Reklamy se zobrazují mezi jízdami nebo, pokud si to zvolíte, jako video za odměnu. Pro uživatele v Evropském hospodářském prostoru a ve Švýcarsku je poskytovatelem Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irsko; jinde je to Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA.",
+          "Při načítání a zobrazování reklam může Google zpracovávat tyto údaje:",
+          [
+            "IP adresu a z ní odvozenou přibližnou polohu",
+            "identifikátory zařízení a aplikace; reklamní identifikátor Applu (IDFA) jen tehdy, když jste povolili sledování",
+            "zobrazené reklamy a způsob jejich využití",
+            "interakce s aplikací, například spuštění a zhlédnutá videa",
+            "údaje o pádech, výkonu a další diagnostické údaje"
+          ],
+          "Google tyto údaje používá k zobrazování a měření reklam, omezení jejich četnosti, předcházení podvodům a zlepšování svých služeb. Podle vaší volby se mohou zapojit i další reklamní partneři uvedení ve zprávě o souhlasu. My i Google odpovídáme každý samostatně za vlastní zpracování. Sami vidíme v AdMobu jen souhrnné statistiky, například počet zobrazených reklam a příjmy.",
+          "Další informace: [Jak Google používá údaje z partnerských aplikací](partner) a [zásady ochrany soukromí Googlu](google)."
+        ]
+      },
+      {
+        "h": "Souhlas s reklamami",
+        "p": [
+          "Při spuštění hry zjišťuje platforma User Messaging Platform (UMP) od Googlu, zda je nutný váš souhlas. Přitom se naváže spojení s Googlem; vaše volba se uloží ve vašem zařízení. Je to nezbytné k získání a dodržení souhlasu, který vyžaduje zákon (čl. 6 odst. 1 písm. c) a f) GDPR, § 25 odst. 2 č. 2 TDDDG).",
+          "Tam, kde je souhlas nutný, zejména v Evropském hospodářském prostoru, ve Spojeném království a ve Švýcarsku, se před vyžádáním první reklamy zobrazí zpráva. Podle vaší volby jsou možné tyto reklamy:",
+          [
+            "Personalizované reklamy: vycházejí z vašich zájmů, jen s vaším souhlasem.",
+            "Nepersonalizované reklamy: nevycházejí z vašeho předchozího chování, ale například z aplikace a vaší přibližné polohy. Identifikátory se i tak mohou používat k omezení opakování, měření a předcházení podvodům. Také ukládání a čtení údajů ve vašem zařízení, které je k tomu potřeba, vyžaduje váš souhlas.",
+            "Omezené reklamy: bez personalizace a bez použití místních identifikátorů. Mohou se zobrazit, pokud odmítnete. Je také možné, že se žádné reklamy nezobrazí."
+          ],
+          "Souhlas je právním základem personalizovaných a nepersonalizovaných reklam (čl. 6 odst. 1 písm. a) GDPR, § 25 odst. 1 TDDDG). Omezené reklamy jsou založeny na našem oprávněném zájmu financovat bezplatnou hru a předcházet zneužití (čl. 6 odst. 1 písm. f) GDPR)."
+        ]
+      },
+      {
+        "h": "Povolení Applu ke sledování",
+        "p": [
+          "Pokud hra požádá o povolení ke sledování v systémovém okně Applu (App Tracking Transparency), rozhodujete vy, zda smí být reklamní identifikátor použit. Bez povolení ho hra nezíská. Hrát můžete v obou případech."
+        ]
+      },
+      {
+        "h": "Změna nebo odvolání volby",
+        "p": [
+          "Svou volbu můžete kdykoli změnit s účinkem do budoucna:",
+          [
+            "Ve hře: „Settings“, potom „Ad privacy options“. Položka se zobrazuje všude, kde je taková volba povinná.",
+            "V zařízení: nastavení iOS, „Soukromí a zabezpečení“, „Sledování“."
+          ],
+          "Zpracování před odvoláním zůstává zákonné. Hru lze hrát i bez souhlasu."
+        ]
+      },
+      {
+        "h": "Předávání do zemí mimo EU",
+        "p": [
+          "Google může údaje zpracovávat i mimo Evropský hospodářský prostor, zejména v USA. Google LLC je certifikována podle rámce ochrany údajů mezi EU a USA (Data Privacy Framework), pro který Evropská komise přijala rozhodnutí o odpovídající ochraně (čl. 45 GDPR). U ostatních předání používá Google mimo jiné standardní smluvní doložky Komise (čl. 46 GDPR)."
+        ]
+      },
+      {
+        "h": "Jak dlouho se údaje uchovávají",
+        "p": [
+          "Údaje ve vašem zařízení zůstávají, dokud aplikaci nesmažete. O délce uložení reklamních údajů rozhoduje Google; viz [Jak Google uchovává údaje](retention). My sami žádné osobní údaje z používání hry neuchováváme."
+        ]
+      },
+      {
+        "h": "Stažení z App Storu",
+        "p": [
+          "Za zpracování údajů při stahování odpovídá Apple; platí [zásady ochrany soukromí Applu](apple). Apple nám poskytuje souhrnné údaje o stažení a používání. Pokud jste ve svém zařízení souhlasili se sdílením analytických údajů s vývojáři aplikací, můžeme dostávat také hlášení o pádech. Vaši totožnost nám neprozradí."
+        ]
+      },
+      {
+        "h": "Děti",
+        "p": [
+          "Hra se nenabízí v kategorii Děti v App Storu. Děti by měly o reklamách rozhodovat společně s rodiči nebo zákonnými zástupci."
+        ]
+      }
+    ],
+    "rightsNote": "K údajům ve vašem zařízení nemáme přístup a reklamní údaje zpracovávané Googlem s vámi nedokážeme spojit. Ohledně těchto údajů se prosím obraťte také přímo na Google.",
+    "changes": {
+      "h": "Změny",
+      "p": [
+        "Tyto zásady upravujeme, když se změní funkce hry nebo právní požadavky. Platí zde zveřejněná verze."
+      ]
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "name": "Nederlands",
+  "ui": {
+    "skip": "Naar de inhoud",
+    "apps": "Apps",
+    "contact": "Contact",
+    "language": "Taal",
+    "offer": "Lees deze pagina in het Nederlands",
+    "privacy": "Privacyverklaring",
+    "support": "Ondersteuning",
+    "imprint": "Juridische informatie",
+    "sitePrivacy": "Privacy van de website",
+    "about": "Over het spel",
+    "soon": "Binnenkort in de App Store",
+    "store": "Bekijk in de App Store",
+    "updated": "Laatst bijgewerkt: {date}",
+    "home": "Startpagina",
+    "footer": "Voettekst",
+    "lostTitle": "Deze pagina bestaat niet",
+    "lostText": "Misschien is het adres verkeerd gespeld of is de pagina verplaatst.",
+    "lostLink": "Naar de startpagina"
+  },
+  "home": {
+    "description": "TwentyTwo56 Studios is een onafhankelijke ontwikkelaar van spellen en apps voor telefoons en tablets.",
+    "lead": "Wij maken spellen en apps voor telefoons en tablets.",
+    "more": "Ontdek het spel",
+    "contactTitle": "Schrijf ons",
+    "contactText": "Vragen, problemen of ideeën over een van onze apps: we lezen elk bericht."
+  },
+  "support": {
+    "faq": "Veelgestelde vragen",
+    "writeTitle": "Nog hulp nodig?",
+    "write": "Stuur ons een e-mail en beschrijf kort wat er is gebeurd. Met deze gegevens vinden we de oorzaak sneller:"
+  },
+  "imprint": {
+    "description": "Aanbieder en contactgegevens van TwentyTwo56 Studios.",
+    "law": "Informatie volgens artikel 5 van de Duitse wet inzake digitale diensten (DDG)",
+    "provider": "Aanbieder",
+    "contact": "Contact",
+    "email": "E-mail",
+    "phone": "Telefoon",
+    "vat": "Btw-identificatienummer",
+    "bizid": "Economisch identificatienummer"
+  },
+  "legal": {
+    "controller": {
+      "h": "Wie verantwoordelijk is",
+      "p": [
+        "Verantwoordelijk voor de gegevensverwerking in de zin van de Algemene verordening gegevensbescherming (AVG):",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Als je contact met ons opneemt",
+      "p": [
+        "Als je ons een e-mail stuurt, verwerken we je adres en de inhoud van je bericht om te kunnen antwoorden. De rechtsgrond is ons gerechtvaardigd belang bij het beantwoorden van vragen (art. 6, lid 1, onder f, AVG) of, als je vraag over een overeenkomst gaat, art. 6, lid 1, onder b, AVG. We verwijderen de correspondentie zodra de zaak is afgehandeld, tenzij wettelijke bewaarplichten ons verplichten ze langer te bewaren.",
+        "Onze mailbox wordt beheerd door Google (Gmail). Daarom verwerkt ook Google je bericht, mogelijk in de VS; het [privacybeleid van Google](google) is van toepassing. Als je ons belt, verwerken we je telefoonnummer en wat je ons vertelt voor hetzelfde doel."
+      ]
+    },
+    "rights": {
+      "h": "Je rechten",
+      "p": [
+        "Volgens de AVG heb je het recht om:",
+        [
+          "inzage in je gegevens te krijgen (art. 15)",
+          "onjuiste gegevens te laten corrigeren (art. 16)",
+          "je gegevens te laten wissen (art. 17)",
+          "de verwerking te laten beperken (art. 18)",
+          "gegevens die je hebt verstrekt in een overdraagbaar formaat te ontvangen (art. 20)",
+          "toestemming op elk moment in te trekken met gevolgen voor de toekomst (art. 7, lid 3)",
+          "een klacht in te dienen bij een gegevensbeschermingsautoriteit, bijvoorbeeld waar je woont of werkt of waar de vermeende inbreuk plaatsvond (art. 77)"
+        ],
+        "Een vormvrij bericht naar het bovenstaande adres is voldoende."
+      ]
+    },
+    "object": {
+      "h": "Recht van bezwaar",
+      "p": [
+        "Voor zover de verwerking berust op gerechtvaardigde belangen (art. 6, lid 1, onder f, AVG), kun je op elk moment bezwaar maken om redenen die verband houden met je specifieke situatie (art. 21 AVG). Tegen verwerking voor direct marketing kun je op elk moment zonder opgave van redenen bezwaar maken."
+      ]
+    },
+    "duty": {
+      "h": "Geen verplichting, geen geautomatiseerde besluiten",
+      "p": [
+        "Je bent noch wettelijk noch contractueel verplicht ons persoonsgegevens te verstrekken. Wij nemen geen geautomatiseerde besluiten in de zin van art. 22 AVG."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Hoe TwentyTwo56 Studios op deze website met gegevens omgaat.",
+    "intro": "Deze verklaring geldt voor deze website. Elke app heeft een eigen privacyverklaring.",
+    "short": [
+      "Deze website plaatst geen cookies en gebruikt geen analyse, geen reclame en geen inhoud van derden.",
+      "Lettertypen en afbeeldingen komen van dezelfde server als de pagina’s.",
+      "Als je een pagina opent, verwerkt onze host GitHub je IP-adres."
+    ],
+    "sections": [
+      {
+        "h": "Hosting bij GitHub Pages",
+        "p": [
+          "Deze website wordt gehost op GitHub Pages, een dienst van GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, VS. In Europa is ook GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Nederland, een aanspreekpunt.",
+          "Om een pagina te tonen, verzendt je apparaat technisch noodzakelijke gegevens zoals je IP-adres, het opgevraagde adres, het tijdstip en browsergegevens. Volgens GitHub worden de IP-adressen van bezoekers om veiligheidsredenen vastgelegd en bewaard. Wij hebben geen toegang tot deze logbestanden.",
+          "De rechtsgrond is ons gerechtvaardigd belang bij een veilige en betrouwbare website (art. 6, lid 1, onder f, AVG). GitHub bepaalt hoelang de gegevens worden bewaard. Meer hierover staat in de [privacyverklaring van GitHub](github)."
+        ]
+      },
+      {
+        "h": "Doorgifte aan de VS",
+        "p": [
+          "De gegevens kunnen in de VS worden verwerkt. GitHub is gecertificeerd onder het EU-VS-gegevensbeschermingskader (Data Privacy Framework), waarvoor de Europese Commissie een adequaatheidsbesluit heeft vastgesteld (art. 45 AVG), en baseert zich daarnaast op de modelcontractbepalingen van de Commissie (art. 46 AVG)."
+        ]
+      },
+      {
+        "h": "Taalkeuze",
+        "p": [
+          "De startpagina leest de voorkeurstaal van je browser om de juiste versie te tonen. Dat gebeurt alleen op je apparaat. Kies je zelf een taal, dan onthoudt je browser die keuze in de lokale opslag totdat je de websitegegevens wist. De keuze wordt niet naar ons verzonden. Dit is nodig voor de functie die je hebt gekozen (artikel 25, lid 2, nr. 2, van de Duitse wet TDDDG)."
+        ]
+      }
+    ]
+  }
+}
