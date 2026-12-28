@@ -1,0 +1,122 @@
+{
+  "name": "Deutsch",
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "apps": "Apps",
+    "contact": "Kontakt",
+    "language": "Sprache",
+    "offer": "Diese Seite auf Deutsch lesen",
+    "privacy": "Datenschutzerklärung",
+    "support": "Support",
+    "imprint": "Impressum",
+    "sitePrivacy": "Datenschutz der Website",
+    "about": "Über das Spiel",
+    "soon": "Demnächst im App Store",
+    "store": "Im App Store ansehen",
+    "updated": "Stand: {date}",
+    "home": "Startseite",
+    "footer": "Fußzeile",
+    "lostTitle": "Diese Seite gibt es nicht",
+    "lostText": "Vielleicht ist die Adresse falsch geschrieben oder die Seite ist umgezogen.",
+    "lostLink": "Zur Startseite",
+    "pause": "Video anhalten",
+    "play": "Video abspielen"
+  },
+  "home": {
+    "description": "TwentyTwo56 Studios entwickelt unabhängig Spiele und Apps für Smartphones und Tablets.",
+    "lead": "Wir machen Spiele und Apps für Smartphones und Tablets.",
+    "more": "Das Spiel entdecken",
+    "contactTitle": "Schreib uns",
+    "contactText": "Fragen, Probleme oder Ideen zu einer unserer Apps: Wir lesen jede Nachricht."
+  },
+  "support": {
+    "faq": "Häufige Fragen",
+    "writeTitle": "Noch Hilfe nötig?",
+    "write": "Schick uns eine E-Mail und beschreibe kurz, was passiert ist. Mit diesen Angaben finden wir die Ursache schneller:"
+  },
+  "imprint": {
+    "description": "Anbieter und Kontaktdaten von TwentyTwo56 Studios.",
+    "law": "Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)",
+    "provider": "Anbieter",
+    "contact": "Kontakt",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "vat": "Umsatzsteuer-Identifikationsnummer",
+    "bizid": "Wirtschafts-Identifikationsnummer"
+  },
+  "legal": {
+    "controller": {
+      "h": "Wer verantwortlich ist",
+      "p": [
+        "Verantwortlich für die Datenverarbeitung im Sinne der Datenschutz-Grundverordnung (DSGVO):",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Wenn du uns kontaktierst",
+      "p": [
+        "Wenn du uns eine E-Mail schickst, verarbeiten wir deine Adresse und den Inhalt deiner Nachricht, um zu antworten. Rechtsgrundlage ist unser berechtigtes Interesse an der Beantwortung von Anfragen (Art. 6 Abs. 1 Buchst. f DSGVO) oder, wenn es um einen Vertrag geht, Art. 6 Abs. 1 Buchst. b DSGVO. Wir löschen den Schriftwechsel, sobald das Anliegen erledigt ist, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen.",
+        "Unser Postfach wird von Google betrieben (Gmail). Deshalb verarbeitet auch Google deine Nachricht, möglicherweise in den USA; es gilt die [Datenschutzerklärung von Google](google). Wenn du uns anrufst, verarbeiten wir deine Telefonnummer und deine Angaben zum selben Zweck."
+      ]
+    },
+    "rights": {
+      "h": "Deine Rechte",
+      "p": [
+        "Nach der DSGVO hast du das Recht:",
+        [
+          "Auskunft über deine Daten zu erhalten (Art. 15)",
+          "unrichtige Daten berichtigen zu lassen (Art. 16)",
+          "deine Daten löschen zu lassen (Art. 17)",
+          "die Verarbeitung einschränken zu lassen (Art. 18)",
+          "Daten, die du bereitgestellt hast, in einem übertragbaren Format zu erhalten (Art. 20)",
+          "eine Einwilligung jederzeit mit Wirkung für die Zukunft zu widerrufen (Art. 7 Abs. 3)",
+          "dich bei einer Datenschutzaufsichtsbehörde zu beschweren, zum Beispiel an deinem Wohn- oder Arbeitsort oder am Ort des mutmaßlichen Verstoßes (Art. 77)"
+        ],
+        "Dafür genügt eine formlose Nachricht an die oben genannte Adresse."
+      ]
+    },
+    "object": {
+      "h": "Widerspruchsrecht",
+      "p": [
+        "Soweit die Verarbeitung auf berechtigten Interessen beruht (Art. 6 Abs. 1 Buchst. f DSGVO), kannst du ihr aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit widersprechen (Art. 21 DSGVO). Einer Verarbeitung zur Direktwerbung kannst du jederzeit ohne Angabe von Gründen widersprechen."
+      ]
+    },
+    "duty": {
+      "h": "Keine Pflicht, keine automatisierten Entscheidungen",
+      "p": [
+        "Du bist weder gesetzlich noch vertraglich verpflichtet, uns personenbezogene Daten bereitzustellen. Wir treffen keine automatisierten Entscheidungen im Sinne von Art. 22 DSGVO."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Wie TwentyTwo56 Studios auf dieser Website mit Daten umgeht.",
+    "intro": "Diese Erklärung gilt für diese Website. Jede App hat ihre eigene Datenschutzerklärung.",
+    "short": [
+      "Diese Website setzt keine Cookies und verwendet weder Analyse noch Werbung noch Inhalte von Dritten.",
+      "Schriften und Bilder kommen vom selben Server wie die Seiten.",
+      "Beim Aufruf einer Seite verarbeitet unser Hoster GitHub deine IP-Adresse."
+    ],
+    "sections": [
+      {
+        "h": "Hosting bei GitHub Pages",
+        "p": [
+          "Diese Website liegt bei GitHub Pages, einem Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. In Europa ist auch die GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande, Ansprechpartnerin.",
+          "Um eine Seite auszuliefern, übermittelt dein Gerät technisch notwendige Daten wie IP-Adresse, aufgerufene Adresse, Uhrzeit und Angaben zum Browser. Nach Angaben von GitHub werden die IP-Adressen der Besucher zu Sicherheitszwecken protokolliert und gespeichert. Wir haben keinen Zugriff auf diese Protokolle.",
+          "Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren und zuverlässigen Website (Art. 6 Abs. 1 Buchst. f DSGVO). Über die Speicherdauer entscheidet GitHub. Einzelheiten stehen in der [Datenschutzerklärung von GitHub](github)."
+        ]
+      },
+      {
+        "h": "Übermittlung in die USA",
+        "p": [
+          "Die Daten können in den USA verarbeitet werden. GitHub ist nach dem EU-U.S. Data Privacy Framework zertifiziert, für das die Europäische Kommission einen Angemessenheitsbeschluss erlassen hat (Art. 45 DSGVO), und stützt sich zusätzlich auf die Standardvertragsklauseln der Kommission (Art. 46 DSGVO)."
+        ]
+      },
+      {
+        "h": "Sprachauswahl",
+        "p": [
+          "Die Startseite liest die bevorzugte Sprache deines Browsers, um die passende Fassung zu zeigen. Das geschieht nur auf deinem Gerät. Wenn du selbst eine Sprache wählst, merkt sich dein Browser diese Wahl in seinem lokalen Speicher, bis du die Websitedaten löschst. An uns wird sie nicht übermittelt. Das ist für die von dir gewählte Funktion erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG)."
+        ]
+      }
+    ]
+  }
+}

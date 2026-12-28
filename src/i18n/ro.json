@@ -1,0 +1,122 @@
+{
+  "name": "Română",
+  "ui": {
+    "skip": "Salt la conținut",
+    "apps": "Aplicații",
+    "contact": "Contact",
+    "language": "Limbă",
+    "offer": "Citește această pagină în română",
+    "privacy": "Politica de confidențialitate",
+    "support": "Asistență",
+    "imprint": "Informații legale",
+    "sitePrivacy": "Confidențialitatea site-ului",
+    "about": "Despre joc",
+    "soon": "În curând în App Store",
+    "store": "Vezi în App Store",
+    "updated": "Ultima actualizare: {date}",
+    "home": "Pagina principală",
+    "footer": "Subsol",
+    "lostTitle": "Această pagină nu există",
+    "lostText": "Poate că adresa este scrisă greșit sau pagina a fost mutată.",
+    "lostLink": "Mergi la pagina principală",
+    "pause": "Întrerupe videoclipul",
+    "play": "Redă videoclipul"
+  },
+  "home": {
+    "description": "TwentyTwo56 Studios este un dezvoltator independent de jocuri și aplicații pentru telefoane și tablete.",
+    "lead": "Facem jocuri și aplicații pentru telefoane și tablete.",
+    "more": "Descoperă jocul",
+    "contactTitle": "Scrie-ne",
+    "contactText": "Întrebări, probleme sau idei despre una dintre aplicațiile noastre: citim fiecare mesaj."
+  },
+  "support": {
+    "faq": "Întrebări frecvente",
+    "writeTitle": "Mai ai nevoie de ajutor?",
+    "write": "Trimite-ne un e-mail și descrie pe scurt ce s-a întâmplat. Cu aceste detalii găsim mai repede cauza:"
+  },
+  "imprint": {
+    "description": "Furnizorul și datele de contact ale TwentyTwo56 Studios.",
+    "law": "Informații conform articolului 5 din legea germană privind serviciile digitale (DDG)",
+    "provider": "Furnizor",
+    "contact": "Contact",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "vat": "Cod de înregistrare în scopuri de TVA",
+    "bizid": "Număr de identificare economică"
+  },
+  "legal": {
+    "controller": {
+      "h": "Cine este responsabil",
+      "p": [
+        "Operator de date în sensul Regulamentului general privind protecția datelor (RGPD):",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Când ne contactezi",
+      "p": [
+        "Dacă ne trimiți un e-mail, prelucrăm adresa ta și conținutul mesajului pentru a răspunde. Temeiul juridic este interesul nostru legitim de a răspunde solicitărilor (art. 6 alin. (1) lit. f) RGPD) sau, dacă solicitarea privește un contract, art. 6 alin. (1) lit. b) RGPD. Ștergem corespondența după rezolvarea solicitării, cu excepția cazului în care obligațiile legale de păstrare ne cer să o păstrăm mai mult timp.",
+        "Căsuța noastră poștală este administrată de Google (Gmail). De aceea și Google prelucrează mesajul tău, posibil în SUA; se aplică [politica de confidențialitate Google](google). Dacă ne suni, prelucrăm numărul tău de telefon și ceea ce ne comunici în același scop."
+      ]
+    },
+    "rights": {
+      "h": "Drepturile tale",
+      "p": [
+        "Conform RGPD ai dreptul:",
+        [
+          "de acces la datele tale (art. 15)",
+          "la rectificarea datelor inexacte (art. 16)",
+          "la ștergerea datelor tale (art. 17)",
+          "la restricționarea prelucrării (art. 18)",
+          "de a primi într-un format portabil datele pe care le-ai furnizat (art. 20)",
+          "de a-ți retrage oricând consimțământul, cu efect pentru viitor (art. 7 alin. (3))",
+          "de a depune o plângere la o autoritate de protecție a datelor, de exemplu în locul în care locuiești sau lucrezi ori în care a avut loc presupusa încălcare (art. 77)"
+        ],
+        "Este suficient un mesaj simplu la adresa de mai sus."
+      ]
+    },
+    "object": {
+      "h": "Dreptul la opoziție",
+      "p": [
+        "Dacă prelucrarea se bazează pe interese legitime (art. 6 alin. (1) lit. f) RGPD), te poți opune oricând din motive legate de situația ta particulară (art. 21 RGPD). Te poți opune oricând, fără a indica motive, prelucrării în scop de marketing direct."
+      ]
+    },
+    "duty": {
+      "h": "Nicio obligație, nicio decizie automată",
+      "p": [
+        "Nici legea, nici un contract nu te obligă să ne furnizezi date cu caracter personal. Nu luăm decizii automate în sensul art. 22 RGPD."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Cum gestionează TwentyTwo56 Studios datele pe acest site.",
+    "intro": "Această politică se aplică acestui site. Fiecare aplicație are propria politică de confidențialitate.",
+    "short": [
+      "Acest site nu plasează cookie-uri și nu folosește instrumente de analiză, reclame sau conținut de la terți.",
+      "Fonturile și imaginile provin de pe același server ca paginile.",
+      "Când deschizi o pagină, furnizorul nostru de găzduire GitHub prelucrează adresa ta IP."
+    ],
+    "sections": [
+      {
+        "h": "Găzduire pe GitHub Pages",
+        "p": [
+          "Acest site este găzduit pe GitHub Pages, un serviciu al GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, SUA. În Europa, un punct de contact este și GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Țările de Jos.",
+          "Pentru a afișa o pagină, dispozitivul tău transmite date necesare din punct de vedere tehnic, precum adresa IP, adresa solicitată, ora și informații despre browser. Potrivit GitHub, adresele IP ale vizitatorilor sunt înregistrate și stocate din motive de securitate. Nu avem acces la aceste jurnale.",
+          "Temeiul juridic este interesul nostru legitim pentru un site sigur și fiabil (art. 6 alin. (1) lit. f) RGPD). GitHub decide cât timp sunt stocate datele. Detalii găsești în [declarația de confidențialitate GitHub](github)."
+        ]
+      },
+      {
+        "h": "Transferul în SUA",
+        "p": [
+          "Datele pot fi prelucrate în SUA. GitHub este certificat în temeiul Cadrului UE-SUA privind confidențialitatea datelor (Data Privacy Framework), pentru care Comisia Europeană a adoptat o decizie privind caracterul adecvat (art. 45 RGPD), și se bazează în plus pe clauzele contractuale standard ale Comisiei (art. 46 RGPD)."
+        ]
+      },
+      {
+        "h": "Alegerea limbii",
+        "p": [
+          "Pagina principală citește limba preferată a browserului pentru a afișa versiunea potrivită. Acest lucru se întâmplă numai pe dispozitivul tău. Dacă alegi tu o limbă, browserul reține alegerea în stocarea locală până când ștergi datele site-ului. Ea nu ne este transmisă. Acest lucru este necesar pentru funcția aleasă de tine (articolul 25 alin. (2) nr. 2 din legea germană TDDDG)."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "tagline": "Links vasthouden, rechts vasthouden, loslaten.",
+  "teaser": "Een eindeloze weg die je het best dwars rijdt. Driftario is een driftspel voor één duim.",
+  "description": "Driftario: Endless Drift is een driftspel voor één duim op iPhone en iPad, met dertien auto’s, zes landschappen en wisselend weer.",
+  "features": [
+    {
+      "h": "Eén duim is genoeg",
+      "p": "Houd de linker- of rechterhelft van het scherm vast en de auto glijdt. Laat los en hij trekt recht. De rest is timing."
+    },
+    {
+      "h": "Elke rit een nieuwe weg",
+      "p": "Bochten, chicanes en haarspeldbochten volgen elkaar telkens anders op. Zuivere drifts achter elkaar verhogen je vermenigvuldiger."
+    },
+    {
+      "h": "Dertien auto’s",
+      "p": "Verzamel diamanten, speel auto’s vrij en kies je lak in de garage. Geen auto is sneller dan een andere: alleen jouw rijden telt."
+    },
+    {
+      "h": "Zes landschappen, dag, nacht en regen",
+      "p": "Van de lichte kust tot de besneeuwde pas. Het licht verandert terwijl je rijdt en op het asfalt ontstaan plassen."
+    }
+  ],
+  "shots": {
+    "autumn": "Drift door een herfstdal met bandenrook",
+    "night": "Nachtrit met koplampen door een bos",
+    "garage": "Garage met een witte rallyauto op het draaiplateau",
+    "snow": "Drift op een besneeuwde pas",
+    "desert": "Bocht in de woestijn tussen cactussen",
+    "rain": "Natte weg met plassen in de regen"
+  },
+  "scene": "Rode auto drift door een bocht, met bandenrook erachter",
+  "factsTitle": "Goed om te weten",
+  "facts": [
+    [
+      "Prijs",
+      "Gratis, met reclame"
+    ],
+    [
+      "Apparaten",
+      "iPhone en iPad met iOS of iPadOS 15 of nieuwer"
+    ],
+    [
+      "Talen in het spel",
+      "Engels en Duits"
+    ],
+    [
+      "Verbinding",
+      "Offline speelbaar; alleen reclame heeft een verbinding nodig"
+    ],
+    [
+      "Account",
+      "Niet nodig"
+    ]
+  ],
+  "support": {
+    "description": "Hulp en contact voor Driftario: Endless Drift.",
+    "faq": [
+      {
+        "h": "Waar wordt mijn voortgang opgeslagen?",
+        "p": [
+          "Alleen op je apparaat. Er is geen account en geen kopie bij ons. Als je de app verwijdert, is ook je voortgang verwijderd. Of een reservekopie van het apparaat die bevat, hangt af van je Apple-instellingen."
+        ]
+      },
+      {
+        "h": "Kan ik zonder internetverbinding spelen?",
+        "p": [
+          "Ja. Alleen reclame heeft een verbinding nodig, ook de video’s die je voor een beloning kunt bekijken."
+        ]
+      },
+      {
+        "h": "Ik heb een video bekeken, maar de beloning ontbreekt.",
+        "p": [
+          "De beloning wordt toegevoegd zodra de video tot het einde is bekeken. Is het spel tussendoor afgesloten, dan wordt ze bij de volgende start toegevoegd. Ontbreekt ze dan nog, schrijf ons."
+        ]
+      },
+      {
+        "h": "Waarom is er geen video beschikbaar?",
+        "p": [
+          "Soms is er geen geschikte reclame of is de verbinding te zwak. Probeer het later nog eens. Je diamanten en vrijgespeelde auto’s blijven ongewijzigd."
+        ]
+      },
+      {
+        "h": "Hoe wijzig ik mijn keuze voor reclame?",
+        "p": [
+          "Open in het spel “Settings” en daarna “Ad privacy options”. De optie verschijnt overal waar zo’n keuze verplicht is. De trackingtoestemming wijzig je in de iOS-instellingen onder “Privacy en beveiliging”, “Tracking”."
+        ]
+      },
+      {
+        "h": "Hoe verwijder ik mijn gegevens?",
+        "p": [
+          "Verwijder de app om je voortgang en instellingen van het apparaat te wissen. In de [privacyverklaring](privacy) staat wat je kunt doen met gegevens die Google verwerkt."
+        ]
+      }
+    ],
+    "details": [
+      "Apparaatmodel, bijvoorbeeld iPhone 14",
+      "Versie van iOS of iPadOS",
+      "Versie van het spel, onderaan in de instellingen"
+    ]
+  },
+  "privacy": {
+    "description": "Privacyverklaring voor het spel Driftario: Endless Drift op iPhone en iPad.",
+    "intro": "Deze verklaring beschrijft welke gegevens worden verwerkt als je Driftario: Endless Drift op iPhone en iPad gebruikt.",
+    "short": [
+      "Je hebt geen account nodig en hoeft je niet te registreren.",
+      "Scores, voortgang en instellingen blijven op je apparaat.",
+      "Het spel wordt gefinancierd met reclame van Google AdMob. Google verwerkt daarvoor gegevens.",
+      "Waar de wet dat vereist, wordt het je vooraf gevraagd en kun je je keuze op elk moment wijzigen."
+    ],
+    "sections": [
+      {
+        "h": "Gegevens op je apparaat",
+        "p": [
+          "Records, voortgang, vrijgespeelde auto’s en lakken, diamanten, dagelijkse taken en instellingen worden alleen op je apparaat opgeslagen. Ze worden niet naar ons verzonden en wij hebben er geen toegang toe. De opslag is nodig om het spel aan te bieden (art. 6, lid 1, onder b, AVG, artikel 25, lid 2, nr. 2, van de Duitse wet TDDDG).",
+          "De gegevens blijven bewaard totdat je de app verwijdert. Als je reservekopieën van je apparaat maakt, kan daarin een kopie zitten; die reservekopieën beheer je via Apple."
+        ]
+      },
+      {
+        "h": "Reclame via Google AdMob",
+        "p": [
+          "Het spel bevat de Google Mobile Ads SDK. Advertenties verschijnen tussen de ritten of, als je daarvoor kiest, als video in ruil voor een beloning. Voor gebruikers in de Europese Economische Ruimte en Zwitserland is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ierland, de aanbieder; elders is dat Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, VS.",
+          "Bij het laden en tonen van advertenties kan Google de volgende gegevens verwerken:",
+          [
+            "IP-adres en de daaruit afgeleide globale locatie",
+            "apparaat- en app-ID’s; Apples reclame-ID (IDFA) alleen als je tracking hebt toegestaan",
+            "getoonde advertenties en hoe ze worden gebruikt",
+            "interacties met de app, zoals starts en bekeken video’s",
+            "crash-, prestatie- en andere diagnosegegevens"
+          ],
+          "Google gebruikt deze gegevens om advertenties te leveren en te meten, hun frequentie te beperken, fraude te voorkomen en zijn diensten te verbeteren. Afhankelijk van je keuze kunnen ook andere reclamepartners betrokken zijn die in het toestemmingsbericht staan. Wij en Google zijn elk zelfstandig verantwoordelijk voor de eigen verwerking. Zelf zien we in AdMob alleen samengevoegde statistieken, bijvoorbeeld het aantal getoonde advertenties en de inkomsten.",
+          "Meer informatie: [Hoe Google gegevens van partnerapps gebruikt](partner) en [privacybeleid van Google](google)."
+        ]
+      },
+      {
+        "h": "Toestemming voor reclame",
+        "p": [
+          "Bij het starten van het spel controleert het User Messaging Platform (UMP) van Google of je toestemming nodig is. Daarbij wordt verbinding met Google gemaakt; je keuze wordt op je apparaat opgeslagen. Dit is nodig om de wettelijk vereiste toestemming te vragen en te respecteren (art. 6, lid 1, onder c en f, AVG, artikel 25, lid 2, nr. 2, TDDDG).",
+          "Waar toestemming nodig is, met name in de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitserland, verschijnt een bericht voordat de eerste advertentie wordt opgevraagd. Afhankelijk van je keuze zijn deze advertenties mogelijk:",
+          [
+            "Gepersonaliseerde advertenties: gebaseerd op je interesses, alleen met je toestemming.",
+            "Niet-gepersonaliseerde advertenties: niet gebaseerd op je eerdere gedrag, maar bijvoorbeeld op de app en je globale locatie. Er kunnen nog wel ID’s worden gebruikt om herhaling te beperken, te meten en fraude te voorkomen. Ook voor de daarvoor nodige opslag en toegang op je apparaat is je toestemming vereist.",
+            "Beperkte advertenties: zonder personalisatie en zonder gebruik van lokale ID’s. Ze kunnen verschijnen als je weigert. Het is ook mogelijk dat er dan geen advertenties worden getoond."
+          ],
+          "Toestemming is de rechtsgrond voor gepersonaliseerde en niet-gepersonaliseerde advertenties (art. 6, lid 1, onder a, AVG, artikel 25, lid 1, TDDDG). Beperkte advertenties berusten op ons gerechtvaardigd belang om een gratis spel te financieren en misbruik te voorkomen (art. 6, lid 1, onder f, AVG)."
+        ]
+      },
+      {
+        "h": "Trackingtoestemming van Apple",
+        "p": [
+          "Als het spel via het systeemvenster van Apple (App Tracking Transparency) om toestemming voor tracking vraagt, bepaal jij of de reclame-ID mag worden gebruikt. Zonder toestemming ontvangt het spel die niet. Je kunt in beide gevallen spelen."
+        ]
+      },
+      {
+        "h": "Je keuze wijzigen of intrekken",
+        "p": [
+          "Je kunt je keuze op elk moment wijzigen met gevolgen voor de toekomst:",
+          [
+            "In het spel: “Settings”, daarna “Ad privacy options”. De optie verschijnt overal waar zo’n keuze verplicht is.",
+            "Op het apparaat: iOS-instellingen, “Privacy en beveiliging”, “Tracking”."
+          ],
+          "Verwerking van vóór de intrekking blijft rechtmatig. Het spel blijft ook zonder toestemming speelbaar."
+        ]
+      },
+      {
+        "h": "Doorgifte aan landen buiten de EU",
+        "p": [
+          "Google kan gegevens ook buiten de Europese Economische Ruimte verwerken, met name in de VS. Google LLC is gecertificeerd onder het EU-VS-gegevensbeschermingskader (Data Privacy Framework), waarvoor de Europese Commissie een adequaatheidsbesluit heeft vastgesteld (art. 45 AVG). Voor andere doorgiften baseert Google zich onder meer op de modelcontractbepalingen van de Commissie (art. 46 AVG)."
+        ]
+      },
+      {
+        "h": "Hoelang gegevens worden bewaard",
+        "p": [
+          "Gegevens op je apparaat blijven bewaard totdat je de app verwijdert. Google bepaalt hoelang reclamegegevens worden bewaard; zie [Hoe Google gegevens bewaart](retention). Zelf bewaren we geen persoonsgegevens uit het gebruik van het spel."
+        ]
+      },
+      {
+        "h": "Download via de App Store",
+        "p": [
+          "Apple is verantwoordelijk voor de gegevensverwerking bij het downloaden; het [privacybeleid van Apple](apple) is van toepassing. Apple geeft ons samengevoegde cijfers over downloads en gebruik. Als je op je apparaat hebt ingestemd met het delen van analysegegevens met app-ontwikkelaars, kunnen we ook crashrapporten ontvangen. Daaruit kunnen wij niet afleiden wie je bent."
+        ]
+      },
+      {
+        "h": "Kinderen",
+        "p": [
+          "Het spel wordt niet aangeboden in de categorie Kinderen van de App Store. Kinderen zouden samen met hun ouders of voogden over reclame moeten beslissen."
+        ]
+      }
+    ],
+    "rightsNote": "Wij hebben geen toegang tot de gegevens op je apparaat en kunnen de door Google verwerkte reclamegegevens niet aan jou koppelen. Neem voor die gegevens ook rechtstreeks contact op met Google.",
+    "changes": {
+      "h": "Wijzigingen",
+      "p": [
+        "We passen deze verklaring aan als de functies van het spel of de wettelijke eisen veranderen. De hier gepubliceerde versie geldt."
+      ]
+    }
+  }
+}

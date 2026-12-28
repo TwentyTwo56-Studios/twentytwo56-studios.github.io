@@ -1,0 +1,122 @@
+{
+  "name": "Português",
+  "ui": {
+    "skip": "Ir para o conteúdo",
+    "apps": "Apps",
+    "contact": "Contacto",
+    "language": "Idioma",
+    "offer": "Ler esta página em português",
+    "privacy": "Política de privacidade",
+    "support": "Suporte",
+    "imprint": "Aviso legal",
+    "sitePrivacy": "Privacidade do site",
+    "about": "Sobre o jogo",
+    "soon": "Em breve na App Store",
+    "store": "Ver na App Store",
+    "updated": "Última atualização: {date}",
+    "home": "Página inicial",
+    "footer": "Rodapé",
+    "lostTitle": "Esta página não existe",
+    "lostText": "Talvez o endereço esteja mal escrito ou a página tenha mudado de lugar.",
+    "lostLink": "Ir para a página inicial",
+    "pause": "Pausar o vídeo",
+    "play": "Reproduzir o vídeo"
+  },
+  "home": {
+    "description": "A TwentyTwo56 Studios desenvolve de forma independente jogos e apps para telemóveis e tablets.",
+    "lead": "Criamos jogos e apps para telemóveis e tablets.",
+    "more": "Descobrir o jogo",
+    "contactTitle": "Escreva-nos",
+    "contactText": "Perguntas, problemas ou ideias sobre uma das nossas apps: lemos todas as mensagens."
+  },
+  "support": {
+    "faq": "Perguntas frequentes",
+    "writeTitle": "Ainda precisa de ajuda?",
+    "write": "Envie-nos um e-mail e descreva brevemente o que aconteceu. Com estes dados encontramos a causa mais depressa:"
+  },
+  "imprint": {
+    "description": "Prestador e contactos da TwentyTwo56 Studios.",
+    "law": "Informações nos termos do artigo 5.º da Lei alemã dos Serviços Digitais (DDG)",
+    "provider": "Prestador",
+    "contact": "Contacto",
+    "email": "E-mail",
+    "phone": "Telefone",
+    "vat": "Número de identificação para efeitos de IVA",
+    "bizid": "Número de identificação económica"
+  },
+  "legal": {
+    "controller": {
+      "h": "Quem é o responsável",
+      "p": [
+        "Responsável pelo tratamento de dados na aceção do Regulamento Geral sobre a Proteção de Dados (RGPD):",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Quando nos contacta",
+      "p": [
+        "Se nos enviar um e-mail, tratamos o seu endereço e o conteúdo da mensagem para responder. O fundamento jurídico é o nosso interesse legítimo em responder a pedidos (art. 6.º, n.º 1, alínea f), do RGPD) ou, se o pedido disser respeito a um contrato, o art. 6.º, n.º 1, alínea b), do RGPD. Apagamos a correspondência quando o assunto estiver resolvido, salvo se obrigações legais de conservação exigirem que a guardemos por mais tempo.",
+        "A nossa caixa de correio é gerida pela Google (Gmail). Por isso, a Google também trata a sua mensagem, possivelmente nos EUA; aplica-se a [política de privacidade da Google](google). Se nos telefonar, tratamos o seu número de telefone e o que nos comunicar para o mesmo fim."
+      ]
+    },
+    "rights": {
+      "h": "Os seus direitos",
+      "p": [
+        "Nos termos do RGPD, tem o direito de:",
+        [
+          "aceder aos seus dados (art. 15.º)",
+          "obter a retificação de dados inexatos (art. 16.º)",
+          "obter o apagamento dos seus dados (art. 17.º)",
+          "obter a limitação do tratamento (art. 18.º)",
+          "receber num formato portátil os dados que forneceu (art. 20.º)",
+          "retirar o consentimento a qualquer momento com efeitos para o futuro (art. 7.º, n.º 3)",
+          "apresentar reclamação a uma autoridade de proteção de dados, por exemplo no local onde vive ou trabalha ou onde terá ocorrido a alegada infração (art. 77.º)"
+        ],
+        "Basta uma mensagem informal para o endereço acima indicado."
+      ]
+    },
+    "object": {
+      "h": "Direito de oposição",
+      "p": [
+        "Quando o tratamento se basear em interesses legítimos (art. 6.º, n.º 1, alínea f), do RGPD), pode opor-se a qualquer momento por motivos relacionados com a sua situação particular (art. 21.º do RGPD). Pode opor-se a qualquer momento, sem indicar motivos, ao tratamento para efeitos de comercialização direta."
+      ]
+    },
+    "duty": {
+      "h": "Sem obrigação, sem decisões automatizadas",
+      "p": [
+        "Nem a lei nem um contrato o obrigam a fornecer-nos dados pessoais. Não tomamos decisões automatizadas na aceção do art. 22.º do RGPD."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Como a TwentyTwo56 Studios trata os dados neste site.",
+    "intro": "Esta política aplica-se a este site. Cada app tem a sua própria política de privacidade.",
+    "short": [
+      "Este site não instala cookies e não utiliza ferramentas de análise, publicidade ou conteúdos de terceiros.",
+      "Os tipos de letra e as imagens vêm do mesmo servidor que as páginas.",
+      "Ao abrir uma página, o nosso fornecedor de alojamento GitHub trata o seu endereço IP."
+    ],
+    "sections": [
+      {
+        "h": "Alojamento no GitHub Pages",
+        "p": [
+          "Este site está alojado no GitHub Pages, um serviço da GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, EUA. Na Europa, a GitHub B.V., Prins Bernhardplein 200, 1097 JB Amesterdão, Países Baixos, é também um ponto de contacto.",
+          "Para apresentar uma página, o seu dispositivo transmite dados tecnicamente necessários, como o endereço IP, o endereço pedido, a hora e informações sobre o navegador. Segundo a GitHub, os endereços IP dos visitantes são registados e guardados por motivos de segurança. Não temos acesso a esses registos.",
+          "O fundamento jurídico é o nosso interesse legítimo num site seguro e fiável (art. 6.º, n.º 1, alínea f), do RGPD). É a GitHub que decide por quanto tempo os dados são guardados. Mais pormenores na [declaração de privacidade da GitHub](github)."
+        ]
+      },
+      {
+        "h": "Transferência para os EUA",
+        "p": [
+          "Os dados podem ser tratados nos EUA. A GitHub está certificada ao abrigo do Quadro de Privacidade de Dados UE-EUA (Data Privacy Framework), para o qual a Comissão Europeia adotou uma decisão de adequação (art. 45.º do RGPD), e recorre também às cláusulas contratuais-tipo da Comissão (art. 46.º do RGPD)."
+        ]
+      },
+      {
+        "h": "Seleção do idioma",
+        "p": [
+          "A página inicial lê o idioma preferido do seu navegador para mostrar a versão adequada. Isto acontece apenas no seu dispositivo. Se escolher um idioma, o navegador guarda essa escolha no armazenamento local até apagar os dados do site. Não nos é transmitida. É necessário para a função que escolheu (artigo 25.º, n.º 2, ponto 2, da lei alemã TDDDG)."
+        ]
+      }
+    ]
+  }
+}

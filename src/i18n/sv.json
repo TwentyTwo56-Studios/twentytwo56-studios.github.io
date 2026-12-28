@@ -1,0 +1,122 @@
+{
+  "name": "Svenska",
+  "ui": {
+    "skip": "Gå till innehållet",
+    "apps": "Appar",
+    "contact": "Kontakt",
+    "language": "Språk",
+    "offer": "Läs den här sidan på svenska",
+    "privacy": "Integritetspolicy",
+    "support": "Support",
+    "imprint": "Juridisk information",
+    "sitePrivacy": "Webbplatsens integritet",
+    "about": "Om spelet",
+    "soon": "Kommer snart till App Store",
+    "store": "Visa i App Store",
+    "updated": "Senast uppdaterad: {date}",
+    "home": "Startsida",
+    "footer": "Sidfot",
+    "lostTitle": "Den här sidan finns inte",
+    "lostText": "Adressen kan vara felstavad eller så har sidan flyttats.",
+    "lostLink": "Gå till startsidan",
+    "pause": "Pausa videon",
+    "play": "Spela upp videon"
+  },
+  "home": {
+    "description": "TwentyTwo56 Studios är en oberoende utvecklare av spel och appar för mobiler och surfplattor.",
+    "lead": "Vi gör spel och appar för mobiler och surfplattor.",
+    "more": "Upptäck spelet",
+    "contactTitle": "Skriv till oss",
+    "contactText": "Frågor, problem eller idéer om någon av våra appar: vi läser alla meddelanden."
+  },
+  "support": {
+    "faq": "Vanliga frågor",
+    "writeTitle": "Behöver du mer hjälp?",
+    "write": "Skicka ett mejl och beskriv kort vad som hände. Med de här uppgifterna hittar vi orsaken snabbare:"
+  },
+  "imprint": {
+    "description": "Leverantör och kontaktuppgifter för TwentyTwo56 Studios.",
+    "law": "Uppgifter enligt 5 § i den tyska lagen om digitala tjänster (DDG)",
+    "provider": "Leverantör",
+    "contact": "Kontakt",
+    "email": "E-post",
+    "phone": "Telefon",
+    "vat": "Momsregistreringsnummer",
+    "bizid": "Ekonomiskt identifikationsnummer"
+  },
+  "legal": {
+    "controller": {
+      "h": "Vem som är ansvarig",
+      "p": [
+        "Personuppgiftsansvarig enligt dataskyddsförordningen (GDPR):",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "När du kontaktar oss",
+      "p": [
+        "Om du skickar ett mejl behandlar vi din adress och innehållet i meddelandet för att kunna svara. Den rättsliga grunden är vårt berättigade intresse av att besvara förfrågningar (art. 6.1 f GDPR) eller, om din fråga gäller ett avtal, art. 6.1 b GDPR. Vi raderar korrespondensen när ärendet är avslutat, om inte lagstadgade lagringsskyldigheter kräver att vi sparar den längre.",
+        "Vår brevlåda drivs av Google (Gmail). Därför behandlar även Google ditt meddelande, eventuellt i USA; [Googles integritetspolicy](google) gäller. Om du ringer oss behandlar vi ditt telefonnummer och det du berättar för samma ändamål."
+      ]
+    },
+    "rights": {
+      "h": "Dina rättigheter",
+      "p": [
+        "Enligt GDPR har du rätt att:",
+        [
+          "få tillgång till dina uppgifter (art. 15)",
+          "få felaktiga uppgifter rättade (art. 16)",
+          "få dina uppgifter raderade (art. 17)",
+          "få behandlingen begränsad (art. 18)",
+          "få uppgifter du har lämnat i ett överförbart format (art. 20)",
+          "när som helst återkalla ditt samtycke med verkan för framtiden (art. 7.3)",
+          "lämna klagomål till en dataskyddsmyndighet, till exempel där du bor eller arbetar eller där den påstådda överträdelsen skedde (art. 77)"
+        ],
+        "Det räcker med ett informellt meddelande till adressen ovan."
+      ]
+    },
+    "object": {
+      "h": "Rätt att göra invändningar",
+      "p": [
+        "När behandlingen grundas på berättigade intressen (art. 6.1 f GDPR) kan du när som helst invända av skäl som hänför sig till din specifika situation (art. 21 GDPR). Mot behandling för direkt marknadsföring kan du när som helst invända utan att ange skäl."
+      ]
+    },
+    "duty": {
+      "h": "Ingen skyldighet, inga automatiserade beslut",
+      "p": [
+        "Du är varken enligt lag eller avtal skyldig att lämna personuppgifter till oss. Vi fattar inga automatiserade beslut i den mening som avses i art. 22 GDPR."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Hur TwentyTwo56 Studios hanterar uppgifter på den här webbplatsen.",
+    "intro": "Den här policyn gäller för den här webbplatsen. Varje app har sin egen integritetspolicy.",
+    "short": [
+      "Webbplatsen använder inga kakor, ingen analys, ingen reklam och inget innehåll från tredje part.",
+      "Typsnitt och bilder kommer från samma server som sidorna.",
+      "När en sida öppnas behandlar vår värd GitHub din IP-adress."
+    ],
+    "sections": [
+      {
+        "h": "Drift hos GitHub Pages",
+        "p": [
+          "Webbplatsen ligger hos GitHub Pages, en tjänst från GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. I Europa är även GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Nederländerna, en kontaktpunkt.",
+          "För att en sida ska kunna visas skickar din enhet tekniskt nödvändiga uppgifter som IP-adress, begärd adress, tidpunkt och uppgifter om webbläsaren. Enligt GitHub loggas och lagras besökarnas IP-adresser av säkerhetsskäl. Vi har ingen tillgång till dessa loggar.",
+          "Den rättsliga grunden är vårt berättigade intresse av en säker och tillförlitlig webbplats (art. 6.1 f GDPR). GitHub avgör hur länge uppgifterna lagras. Mer information finns i [GitHubs integritetsmeddelande](github)."
+        ]
+      },
+      {
+        "h": "Överföring till USA",
+        "p": [
+          "Uppgifterna kan behandlas i USA. GitHub är certifierat enligt ramen för dataskydd mellan EU och USA (Data Privacy Framework), för vilken EU-kommissionen har antagit ett beslut om adekvat skyddsnivå (art. 45 GDPR), och stöder sig dessutom på kommissionens standardavtalsklausuler (art. 46 GDPR)."
+        ]
+      },
+      {
+        "h": "Språkval",
+        "p": [
+          "Startsidan läser webbläsarens föredragna språk för att visa rätt version. Det sker bara på din enhet. Om du själv väljer språk kommer webbläsaren ihåg valet i sin lokala lagring tills du raderar webbplatsdata. Valet skickas inte till oss. Detta är nödvändigt för den funktion du har valt (25 § (2) nr 2 i den tyska lagen TDDDG)."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "tagline": "Tieni premuto a sinistra, a destra, poi lascia.",
+  "teaser": "Una strada infinita da guidare soprattutto di traverso. Driftario è un gioco di drift per un solo pollice.",
+  "description": "Driftario: Endless Drift è un gioco di drift per un solo pollice su iPhone e iPad, con tredici auto, sei paesaggi e meteo variabile.",
+  "features": [
+    {
+      "h": "Basta un pollice",
+      "p": "Tieni premuta la metà sinistra o destra dello schermo e l’auto scivola. Lascia e si raddrizza. Il resto è tempismo."
+    },
+    {
+      "h": "Una strada nuova a ogni corsa",
+      "p": "Curve, chicane e tornanti si susseguono ogni volta in modo diverso. Una serie di drift puliti aumenta il moltiplicatore."
+    },
+    {
+      "h": "Tredici auto",
+      "p": "Raccogli diamanti, sblocca auto e scegli la vernice nel garage. Nessuna auto è più veloce di un’altra: conta solo come guidi."
+    },
+    {
+      "h": "Sei paesaggi, giorno, notte e pioggia",
+      "p": "Dalla costa chiara al passo innevato. La luce cambia mentre guidi e sull’asfalto si formano pozzanghere."
+    }
+  ],
+  "shots": {
+    "autumn": "Drift in una valle autunnale con fumo degli pneumatici",
+    "night": "Corsa notturna con i fari in un bosco",
+    "garage": "Garage con un’auto da rally bianca sulla piattaforma girevole",
+    "snow": "Drift su un passo innevato",
+    "desert": "Curva nel deserto tra i cactus",
+    "rain": "Strada bagnata con pozzanghere sotto la pioggia"
+  },
+  "scene": "Auto rossa in drift in una curva, dietro di lei fumo degli pneumatici",
+  "factsTitle": "Buono a sapersi",
+  "facts": [
+    [
+      "Prezzo",
+      "Gratuito, con pubblicità"
+    ],
+    [
+      "Dispositivi",
+      "iPhone e iPad con iOS o iPadOS 15 o versioni successive"
+    ],
+    [
+      "Lingue del gioco",
+      "Inglese e tedesco"
+    ],
+    [
+      "Connessione",
+      "Si gioca anche offline; solo la pubblicità richiede una connessione"
+    ],
+    [
+      "Account",
+      "Non necessario"
+    ]
+  ],
+  "support": {
+    "description": "Aiuto e contatti per Driftario: Endless Drift.",
+    "faq": [
+      {
+        "h": "Dove vengono salvati i miei progressi?",
+        "p": [
+          "Solo sul tuo dispositivo. Non esistono account né copie presso di noi. Se elimini l’app, vengono eliminati anche i progressi. La loro presenza in un backup del dispositivo dipende dalle tue impostazioni Apple."
+        ]
+      },
+      {
+        "h": "Posso giocare senza connessione a internet?",
+        "p": [
+          "Sì. Solo la pubblicità richiede una connessione, compresi i video che puoi guardare in cambio di una ricompensa."
+        ]
+      },
+      {
+        "h": "Ho guardato un video, ma manca la ricompensa.",
+        "p": [
+          "La ricompensa viene aggiunta quando il video è stato guardato fino alla fine. Se nel frattempo il gioco è stato chiuso, viene aggiunta all’avvio successivo. Se manca ancora, scrivici."
+        ]
+      },
+      {
+        "h": "Perché non è disponibile nessun video?",
+        "p": [
+          "A volte non c’è pubblicità adatta o la connessione è troppo debole. Riprova un po’ più tardi. I tuoi diamanti e le auto sbloccate restano invariati."
+        ]
+      },
+      {
+        "h": "Come cambio la mia scelta sulla pubblicità?",
+        "p": [
+          "Nel gioco apri “Settings” e poi “Ad privacy options”. La voce compare ovunque questa scelta sia obbligatoria. Il permesso di tracciamento si modifica nelle impostazioni di iOS in “Privacy e sicurezza”, “Tracciamento”."
+        ]
+      },
+      {
+        "h": "Come elimino i miei dati?",
+        "p": [
+          "Elimina l’app per rimuovere progressi e impostazioni dal dispositivo. L’[informativa sulla privacy](privacy) spiega come procedere per i dati trattati da Google."
+        ]
+      }
+    ],
+    "details": [
+      "Modello del dispositivo, per esempio iPhone 14",
+      "Versione di iOS o iPadOS",
+      "Versione del gioco, indicata in fondo alle impostazioni"
+    ]
+  },
+  "privacy": {
+    "description": "Informativa sulla privacy del gioco Driftario: Endless Drift su iPhone e iPad.",
+    "intro": "Questa informativa spiega quali dati vengono trattati quando usi Driftario: Endless Drift su iPhone e iPad.",
+    "short": [
+      "Non ti serve un account e non devi registrarti.",
+      "Punteggi, progressi e impostazioni restano sul tuo dispositivo.",
+      "Il gioco si finanzia con la pubblicità di Google AdMob. A questo scopo Google tratta dei dati.",
+      "Dove la legge lo richiede, ti viene chiesto prima e puoi cambiare la tua scelta in qualsiasi momento."
+    ],
+    "sections": [
+      {
+        "h": "Dati salvati sul tuo dispositivo",
+        "p": [
+          "Record, progressi, auto e vernici sbloccate, diamanti, sfide giornaliere e impostazioni vengono salvati solo sul tuo dispositivo. Non ci vengono trasmessi e non possiamo accedervi. Il salvataggio è necessario per fornire il gioco (art. 6, par. 1, lett. b, GDPR, articolo 25, par. 2, n. 2, della legge tedesca TDDDG).",
+          "I dati restano finché non elimini l’app. Se usi i backup del dispositivo, possono contenerne una copia; questi backup li gestisci tramite Apple."
+        ]
+      },
+      {
+        "h": "Pubblicità di Google AdMob",
+        "p": [
+          "Il gioco contiene l’SDK Google Mobile Ads. Gli annunci compaiono tra una corsa e l’altra oppure, se lo scegli, come video in cambio di una ricompensa. Per gli utenti nello Spazio economico europeo e in Svizzera il fornitore è Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlanda; altrove è Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, Stati Uniti.",
+          "Quando gli annunci vengono caricati e mostrati, Google può trattare i seguenti dati:",
+          [
+            "indirizzo IP e la posizione approssimativa che ne deriva",
+            "identificatori del dispositivo e dell’app; l’identificatore pubblicitario di Apple (IDFA) solo se hai consentito il tracciamento",
+            "annunci mostrati e modo in cui vengono usati",
+            "interazioni con l’app, come avvii e video guardati",
+            "dati su arresti anomali, prestazioni e altri dati diagnostici"
+          ],
+          "Google usa questi dati per pubblicare e misurare gli annunci, limitarne la frequenza, prevenire le frodi e migliorare i propri servizi. A seconda della tua scelta possono essere coinvolti anche altri partner pubblicitari elencati nel messaggio di consenso. Noi e Google siamo ciascuno titolari autonomi del proprio trattamento. In AdMob vediamo solo statistiche aggregate, per esempio il numero di annunci mostrati e i ricavi.",
+          "Per saperne di più: [Come Google utilizza i dati delle app partner](partner) e [norme sulla privacy di Google](google)."
+        ]
+      },
+      {
+        "h": "Consenso alla pubblicità",
+        "p": [
+          "All’avvio del gioco la User Messaging Platform (UMP) di Google verifica se è necessario il tuo consenso. Viene stabilita una connessione con Google; la tua scelta viene salvata sul tuo dispositivo. Questo è necessario per ottenere e rispettare il consenso richiesto dalla legge (art. 6, par. 1, lett. c ed f, GDPR, articolo 25, par. 2, n. 2, TDDDG).",
+          "Dove il consenso è necessario, in particolare nello Spazio economico europeo, nel Regno Unito e in Svizzera, compare un messaggio prima che venga richiesto il primo annuncio. A seconda della tua scelta sono possibili i seguenti annunci:",
+          [
+            "Annunci personalizzati: basati sui tuoi interessi, solo con il tuo consenso.",
+            "Annunci non personalizzati: non basati sul tuo comportamento passato, ma per esempio sull’app e sulla tua posizione approssimativa. Possono comunque essere usati identificatori per limitare le ripetizioni, misurare e prevenire le frodi. Anche l’archiviazione e l’accesso necessari sul tuo dispositivo richiedono il tuo consenso.",
+            "Annunci limitati: senza personalizzazione e senza l’uso di identificatori locali. Possono comparire se rifiuti. È anche possibile che non venga mostrato alcun annuncio."
+          ],
+          "Il consenso è la base giuridica per gli annunci personalizzati e non personalizzati (art. 6, par. 1, lett. a, GDPR, articolo 25, par. 1, TDDDG). Gli annunci limitati si basano sul nostro legittimo interesse a finanziare un gioco gratuito e a prevenire gli abusi (art. 6, par. 1, lett. f, GDPR)."
+        ]
+      },
+      {
+        "h": "Permesso di tracciamento di Apple",
+        "p": [
+          "Se il gioco chiede il permesso di tracciamento tramite la finestra di sistema di Apple (App Tracking Transparency), decidi tu se l’identificatore pubblicitario può essere usato. Senza permesso il gioco non lo riceve. Puoi giocare in entrambi i casi."
+        ]
+      },
+      {
+        "h": "Cambiare o revocare la scelta",
+        "p": [
+          "Puoi cambiare la tua scelta in qualsiasi momento con effetto per il futuro:",
+          [
+            "Nel gioco: “Settings”, poi “Ad privacy options”. La voce compare ovunque questa scelta sia obbligatoria.",
+            "Sul dispositivo: impostazioni di iOS, “Privacy e sicurezza”, “Tracciamento”."
+          ],
+          "Il trattamento effettuato prima della revoca resta lecito. Si può giocare anche senza consenso."
+        ]
+      },
+      {
+        "h": "Trasferimento in paesi fuori dall’UE",
+        "p": [
+          "Google può trattare dati anche fuori dallo Spazio economico europeo, in particolare negli Stati Uniti. Google LLC è certificata nell’ambito del Data Privacy Framework UE-USA, per il quale la Commissione europea ha adottato una decisione di adeguatezza (art. 45 GDPR). Per gli altri trasferimenti Google si basa, tra l’altro, sulle clausole contrattuali tipo della Commissione (art. 46 GDPR)."
+        ]
+      },
+      {
+        "h": "Per quanto tempo vengono conservati i dati",
+        "p": [
+          "I dati sul tuo dispositivo restano finché non elimini l’app. Google stabilisce per quanto tempo conservare i dati pubblicitari; vedi [Come Google conserva i dati](retention). Noi non conserviamo alcun dato personale derivante dall’uso del gioco."
+        ]
+      },
+      {
+        "h": "Download tramite l’App Store",
+        "p": [
+          "Apple è responsabile del trattamento dei dati durante il download; si applica l’[informativa sulla privacy di Apple](apple). Apple ci fornisce dati aggregati su download e utilizzo. Se sul tuo dispositivo hai accettato di condividere i dati di analisi con gli sviluppatori di app, possiamo ricevere anche rapporti sugli arresti anomali. Non ci permettono di identificarti."
+        ]
+      },
+      {
+        "h": "Minori",
+        "p": [
+          "Il gioco non è offerto nella categoria Bambini dell’App Store. I minori dovrebbero decidere sulla pubblicità insieme ai genitori o a chi ne ha la tutela."
+        ]
+      }
+    ],
+    "rightsNote": "Non possiamo accedere ai dati sul tuo dispositivo né ricondurre a te i dati pubblicitari trattati da Google. Per questi dati rivolgiti anche direttamente a Google.",
+    "changes": {
+      "h": "Modifiche",
+      "p": [
+        "Aggiorniamo questa informativa quando cambiano le funzioni del gioco o i requisiti di legge. Vale la versione pubblicata qui."
+      ]
+    }
+  }
+}

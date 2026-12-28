@@ -1,0 +1,122 @@
+{
+  "name": "Français",
+  "ui": {
+    "skip": "Aller au contenu",
+    "apps": "Apps",
+    "contact": "Contact",
+    "language": "Langue",
+    "offer": "Lire cette page en français",
+    "privacy": "Politique de confidentialité",
+    "support": "Assistance",
+    "imprint": "Mentions légales",
+    "sitePrivacy": "Confidentialité du site",
+    "about": "À propos du jeu",
+    "soon": "Bientôt dans l’App Store",
+    "store": "Voir dans l’App Store",
+    "updated": "Dernière mise à jour : {date}",
+    "home": "Accueil",
+    "footer": "Pied de page",
+    "lostTitle": "Cette page n’existe pas",
+    "lostText": "L’adresse est peut-être mal orthographiée ou la page a été déplacée.",
+    "lostLink": "Aller à la page d’accueil",
+    "pause": "Mettre la vidéo en pause",
+    "play": "Lire la vidéo"
+  },
+  "home": {
+    "description": "TwentyTwo56 Studios est un développeur indépendant de jeux et d’apps pour smartphones et tablettes.",
+    "lead": "Nous créons des jeux et des apps pour smartphones et tablettes.",
+    "more": "Découvrir le jeu",
+    "contactTitle": "Écrivez-nous",
+    "contactText": "Questions, problèmes ou idées à propos d’une de nos apps : nous lisons chaque message."
+  },
+  "support": {
+    "faq": "Questions fréquentes",
+    "writeTitle": "Besoin d’aide supplémentaire ?",
+    "write": "Envoyez-nous un e-mail en décrivant brièvement ce qui s’est passé. Ces informations nous aident à trouver la cause plus vite :"
+  },
+  "imprint": {
+    "description": "Éditeur et coordonnées de TwentyTwo56 Studios.",
+    "law": "Informations conformément à l’article 5 de la loi allemande sur les services numériques (DDG)",
+    "provider": "Éditeur",
+    "contact": "Contact",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "vat": "Numéro d’identification TVA",
+    "bizid": "Numéro d’identification économique"
+  },
+  "legal": {
+    "controller": {
+      "h": "Qui est responsable",
+      "p": [
+        "Responsable du traitement des données au sens du règlement général sur la protection des données (RGPD) :",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Lorsque vous nous contactez",
+      "p": [
+        "Si vous nous envoyez un e-mail, nous traitons votre adresse et le contenu de votre message afin d’y répondre. La base juridique est notre intérêt légitime à répondre aux demandes (art. 6, par. 1, point f, du RGPD) ou, si votre demande concerne un contrat, l’art. 6, par. 1, point b, du RGPD. Nous supprimons la correspondance une fois la demande réglée, sauf si des obligations légales de conservation nous imposent de la garder plus longtemps.",
+        "Notre boîte de réception est exploitée par Google (Gmail). Google traite donc également votre message, éventuellement aux États-Unis ; les [règles de confidentialité de Google](google) s’appliquent. Si vous nous appelez, nous traitons votre numéro de téléphone et vos indications aux mêmes fins."
+      ]
+    },
+    "rights": {
+      "h": "Vos droits",
+      "p": [
+        "Le RGPD vous donne le droit :",
+        [
+          "d’accéder à vos données (art. 15)",
+          "de faire rectifier des données inexactes (art. 16)",
+          "de faire effacer vos données (art. 17)",
+          "de faire limiter le traitement (art. 18)",
+          "de recevoir dans un format portable les données que vous avez fournies (art. 20)",
+          "de retirer votre consentement à tout moment avec effet pour l’avenir (art. 7, par. 3)",
+          "d’introduire une réclamation auprès d’une autorité de protection des données, par exemple celle de votre lieu de résidence ou de travail ou du lieu de la violation présumée (art. 77)"
+        ],
+        "Un message sans forme particulière à l’adresse ci-dessus suffit."
+      ]
+    },
+    "object": {
+      "h": "Droit d’opposition",
+      "p": [
+        "Lorsque le traitement repose sur des intérêts légitimes (art. 6, par. 1, point f, du RGPD), vous pouvez vous y opposer à tout moment pour des raisons tenant à votre situation particulière (art. 21 du RGPD). Vous pouvez vous opposer à tout moment, sans donner de motif, à un traitement à des fins de prospection."
+      ]
+    },
+    "duty": {
+      "h": "Aucune obligation, aucune décision automatisée",
+      "p": [
+        "Ni la loi ni un contrat ne vous oblige à nous fournir des données personnelles. Nous ne prenons aucune décision automatisée au sens de l’art. 22 du RGPD."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Comment TwentyTwo56 Studios traite les données sur ce site.",
+    "intro": "Cette politique s’applique à ce site web. Chaque app a sa propre politique de confidentialité.",
+    "short": [
+      "Ce site ne dépose aucun cookie et n’utilise ni outil d’analyse, ni publicité, ni contenu de tiers.",
+      "Les polices et les images proviennent du même serveur que les pages.",
+      "Lorsqu’une page est consultée, notre hébergeur GitHub traite votre adresse IP."
+    ],
+    "sections": [
+      {
+        "h": "Hébergement par GitHub Pages",
+        "p": [
+          "Ce site est hébergé par GitHub Pages, un service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. En Europe, GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Pays-Bas, est également un point de contact.",
+          "Pour afficher une page, votre appareil transmet des données techniquement nécessaires telles que votre adresse IP, l’adresse demandée, l’heure et des informations sur le navigateur. Selon GitHub, les adresses IP des visiteurs sont enregistrées et conservées à des fins de sécurité. Nous n’avons pas accès à ces journaux.",
+          "La base juridique est notre intérêt légitime à disposer d’un site sûr et fiable (art. 6, par. 1, point f, du RGPD). GitHub décide de la durée de conservation. Vous trouverez les détails dans la [déclaration de confidentialité de GitHub](github)."
+        ]
+      },
+      {
+        "h": "Transfert vers les États-Unis",
+        "p": [
+          "Les données peuvent être traitées aux États-Unis. GitHub est certifié au titre du cadre de protection des données UE-États-Unis (Data Privacy Framework), pour lequel la Commission européenne a adopté une décision d’adéquation (art. 45 du RGPD), et s’appuie en outre sur les clauses contractuelles types de la Commission (art. 46 du RGPD)."
+        ]
+      },
+      {
+        "h": "Choix de la langue",
+        "p": [
+          "La page d’accueil lit la langue préférée de votre navigateur afin d’afficher la bonne version. Cela se passe uniquement sur votre appareil. Si vous choisissez vous-même une langue, votre navigateur garde ce choix dans son stockage local jusqu’à ce que vous supprimiez les données du site. Il ne nous est pas transmis. Cela est nécessaire à la fonction que vous avez choisie (article 25, par. 2, n° 2, de la loi allemande TDDDG)."
+        ]
+      }
+    ]
+  }
+}
