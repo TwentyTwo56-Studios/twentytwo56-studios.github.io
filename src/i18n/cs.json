@@ -18,7 +18,9 @@
     "footer": "Zápatí",
     "lostTitle": "Tato stránka neexistuje",
     "lostText": "Adresa je možná napsaná špatně nebo byla stránka přesunuta.",
-    "lostLink": "Přejít na úvodní stránku"
+    "lostLink": "Přejít na úvodní stránku",
+    "pause": "Pozastavit video",
+    "play": "Přehrát video"
   },
   "home": {
     "description": "TwentyTwo56 Studios je nezávislý vývojář her a aplikací pro telefony a tablety.",

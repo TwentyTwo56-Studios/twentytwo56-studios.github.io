@@ -18,7 +18,9 @@
     "footer": "Voettekst",
     "lostTitle": "Deze pagina bestaat niet",
     "lostText": "Misschien is het adres verkeerd gespeld of is de pagina verplaatst.",
-    "lostLink": "Naar de startpagina"
+    "lostLink": "Naar de startpagina",
+    "pause": "Video pauzeren",
+    "play": "Video afspelen"
   },
   "home": {
     "description": "TwentyTwo56 Studios is een onafhankelijke ontwikkelaar van spellen en apps voor telefoons en tablets.",

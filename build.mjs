@@ -29,7 +29,7 @@ function page(l, path, { title, description, body, cls = '', image, extra = '', 
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; media-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 ${index ? `<link rel="canonical" href="${url(l, path)}">
@@ -77,6 +77,8 @@ const reach = (l) => { const t = T[l].imprint; return `<dl class="reach"><div><d
 const paras = (l, list, links) => list.map((p) => (Array.isArray(p) ? `<ul>${p.map((x) => `<li>${rich(x, links)}</li>`).join('')}</ul>` : p === '{controller}' ? address(l) + reach(l) : `<p>${rich(p, links)}</p>`)).join('\n');
 const section = (l, s, links, cls = '') => `<section${cls ? ` class="${cls}"` : ''}><h2>${esc(s.h)}</h2>\n${paras(l, s.p, links)}</section>`;
 const scene = (up, a, name, alt, eager) => `<picture><source media="(max-width:700px)" srcset="${up}${a.assets}/scene-${name}-tall.webp" width="900" height="1000"><img src="${up}${a.assets}/scene-${name}-2000.webp" srcset="${up}${a.assets}/scene-${name}-1000.webp 1000w, ${up}${a.assets}/scene-${name}-2000.webp 2000w" sizes="100vw" width="2000" height="1125" alt="${esc(alt)}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'}></picture>`;
+// The film lies over the picture. With reduced motion no source matches: nothing is loaded and the picture stays.
+const film = (l, up, a) => { if (!a.heroVideo) return ''; const src = (cut, media) => { const f = `${a.assets}/${a.heroVideo}-${cut}.mp4`; return `<source src="${up}${f}?v=${hash(f)}" type="video/mp4" media="(prefers-reduced-motion:no-preference) and ${media}">`; }; return `<video class="film" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1">${src('tall', '(max-width:700px)')}${src('wide', '(min-width:700.02px)')}</video><button class="hold" type="button" hidden data-pause="${esc(T[l].ui.pause)}" data-play="${esc(T[l].ui.play)}"></button>`; };
 const status = (l, a) => (a.appStoreUrl ? `<a class="store" href="${a.appStoreUrl}">${T[l].ui.store}</a>` : `<p class="soon">${T[l].ui.soon}</p>`);
 const appNav = (l, a, to, here) => `<nav class="appnav" aria-label="${a.short}"><a href="${to(`${a.slug}/index.html`)}"${here === 'index' ? ' aria-current="page"' : ''}><img src="${to('', 'en')}${a.assets}/icon.webp" width="40" height="40" alt="">${a.short}</a><a href="${to(`${a.slug}/support.html`)}"${here === 'support' ? ' aria-current="page"' : ''}>${T[l].ui.support}</a><a href="${to(`${a.slug}/privacy.html`)}"${here === 'privacy' ? ' aria-current="page"' : ''}>${T[l].ui.privacy}</a></nav>`;
 const policy = (l, { title, date: d, intro, short, sections }) => `<article class="doc"><h1>${esc(title)}</h1><p class="date">${T[l].ui.updated.replace('{date}', date(l, d))}</p>
@@ -106,7 +108,7 @@ ${S.vatId ? `<section><h2>${t.imprint.vat}</h2><p>${S.vatId}</p></section>` : ''
   for (const a of apps) {
     const x = a.t[l], p = `${a.slug}/`, share = `${a.assets}/share.jpg`;
     page(l, p + 'index.html', { title: `${a.name} | ${S.name}`, description: x.description, cls: 'product', image: share, body: ({ to, up }) => `${appNav(l, a, to, 'index')}
-<section class="stage on-${a.heroScene}">${scene(up, a, a.heroScene, x.scene, true)}<div class="over"><h1>${esc(a.name)}</h1><p>${x.tagline}</p>${status(l, a)}</div></section>
+<section class="stage on-${a.heroScene}">${scene(up, a, a.heroScene, x.scene, true)}${film(l, up, a)}<div class="over"><h1>${esc(a.name)}</h1><p>${x.tagline}</p>${status(l, a)}</div></section>
 <section class="shots" tabindex="0" role="region" aria-label="${esc(a.name)}">${a.shots.map((s) => `<img src="${up}${a.assets}/play-${s}.webp" width="560" height="1212" alt="${esc(x.shots[s])}" loading="lazy">`).join('')}</section>
 <section class="features">${x.features.map((f) => `<div><h2>${f.h}</h2><p>${f.p}</p></div>`).join('')}</section>
 <section class="facts"><h2>${x.factsTitle}</h2><dl>${x.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></section>`,

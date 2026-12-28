@@ -18,7 +18,9 @@
     "footer": "Piè di pagina",
     "lostTitle": "Questa pagina non esiste",
     "lostText": "Forse l’indirizzo è scritto male o la pagina è stata spostata.",
-    "lostLink": "Vai alla pagina iniziale"
+    "lostLink": "Vai alla pagina iniziale",
+    "pause": "Metti in pausa il video",
+    "play": "Riproduci il video"
   },
   "home": {
     "description": "TwentyTwo56 Studios sviluppa in modo indipendente giochi e app per smartphone e tablet.",

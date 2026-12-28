@@ -18,7 +18,9 @@
     "footer": "Footer",
     "lostTitle": "This page does not exist",
     "lostText": "The address may be misspelt, or the page has moved.",
-    "lostLink": "Go to the home page"
+    "lostLink": "Go to the home page",
+    "pause": "Pause video",
+    "play": "Play video"
   },
   "home": {
     "description": "TwentyTwo56 Studios is an independent developer of games and apps for phones and tablets.",

@@ -27,6 +27,8 @@ Never edit the generated pages (`*.html`, `sitemap.xml`, `robots.txt`, `app-ads.
 
 **Privacy policy changed:** change the text in every language and update `legalDate`.
 
+**Film behind an app's title:** set `heroVideo` in `app.json` and add `<name>-wide.mp4` (16:8.4) and `<name>-tall.mp4` (9:10) without sound to the app's pictures. The still picture stays as fallback.
+
 **New language:** add its code to `languages` in `src/config.json` and to `LANGS` in `assets/site.js`, then add one file in each `i18n` folder.
 
 **New app:** create `src/apps/<app>/` like the existing one, put its pictures in `assets/<app>/` and add it to `apps` in `src/config.json`. Everything in this repository is public, so add an app only once it may be announced. `"published": false` keeps it off the site, not out of the repository.

@@ -18,7 +18,9 @@
     "footer": "Stopka",
     "lostTitle": "Ta strona nie istnieje",
     "lostText": "Być może adres zawiera błąd albo strona została przeniesiona.",
-    "lostLink": "Przejdź do strony głównej"
+    "lostLink": "Przejdź do strony głównej",
+    "pause": "Wstrzymaj film",
+    "play": "Odtwórz film"
   },
   "home": {
     "description": "TwentyTwo56 Studios to niezależny twórca gier i aplikacji na telefony i tablety.",

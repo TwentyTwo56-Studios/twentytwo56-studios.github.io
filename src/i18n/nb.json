@@ -18,7 +18,9 @@
     "footer": "Bunntekst",
     "lostTitle": "Denne siden finnes ikke",
     "lostText": "Kanskje er adressen feilstavet, eller siden er flyttet.",
-    "lostLink": "Gå til forsiden"
+    "lostLink": "Gå til forsiden",
+    "pause": "Sett videoen på pause",
+    "play": "Spill av videoen"
   },
   "home": {
     "description": "TwentyTwo56 Studios er en uavhengig utvikler av spill og apper for telefoner og nettbrett.",

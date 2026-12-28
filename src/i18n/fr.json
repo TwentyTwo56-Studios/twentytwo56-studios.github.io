@@ -18,7 +18,9 @@
     "footer": "Pied de page",
     "lostTitle": "Cette page n’existe pas",
     "lostText": "L’adresse est peut-être mal orthographiée ou la page a été déplacée.",
-    "lostLink": "Aller à la page d’accueil"
+    "lostLink": "Aller à la page d’accueil",
+    "pause": "Mettre la vidéo en pause",
+    "play": "Lire la vidéo"
   },
   "home": {
     "description": "TwentyTwo56 Studios est un développeur indépendant de jeux et d’apps pour smartphones et tablettes.",

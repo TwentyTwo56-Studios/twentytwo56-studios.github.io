@@ -9,5 +9,6 @@
   "assets": "assets/driftario",
   "homeScene": "snow",
   "heroScene": "autumn",
+  "heroVideo": "drive",
   "shots": ["autumn", "night", "garage", "snow", "desert", "rain"]
 }

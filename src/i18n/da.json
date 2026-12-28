@@ -18,7 +18,9 @@
     "footer": "Sidefod",
     "lostTitle": "Denne side findes ikke",
     "lostText": "Måske er adressen stavet forkert, eller siden er flyttet.",
-    "lostLink": "Gå til forsiden"
+    "lostLink": "Gå til forsiden",
+    "pause": "Sæt videoen på pause",
+    "play": "Afspil videoen"
   },
   "home": {
     "description": "TwentyTwo56 Studios er en uafhængig udvikler af spil og apps til telefoner og tablets.",

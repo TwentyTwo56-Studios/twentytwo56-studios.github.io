@@ -18,7 +18,9 @@
     "footer": "Sidfot",
     "lostTitle": "Den här sidan finns inte",
     "lostText": "Adressen kan vara felstavad eller så har sidan flyttats.",
-    "lostLink": "Gå till startsidan"
+    "lostLink": "Gå till startsidan",
+    "pause": "Pausa videon",
+    "play": "Spela upp videon"
   },
   "home": {
     "description": "TwentyTwo56 Studios är en oberoende utvecklare av spel och appar för mobiler och surfplattor.",

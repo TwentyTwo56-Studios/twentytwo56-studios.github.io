@@ -18,7 +18,9 @@
     "footer": "Rodapé",
     "lostTitle": "Esta página não existe",
     "lostText": "Talvez o endereço esteja mal escrito ou a página tenha mudado de lugar.",
-    "lostLink": "Ir para a página inicial"
+    "lostLink": "Ir para a página inicial",
+    "pause": "Pausar o vídeo",
+    "play": "Reproduzir o vídeo"
   },
   "home": {
     "description": "A TwentyTwo56 Studios desenvolve de forma independente jogos e apps para telemóveis e tablets.",

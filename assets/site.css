@@ -63,6 +63,16 @@ address{font-style:normal}
 /* The road of a scene goes on below its picture on small screens. */
 .on-snow{background:#515d68}.on-autumn{background:#625d58}
 
+/* A film over a picture: the picture shows until the first frame plays, and for good where nothing may move or play. */
+.film{position:absolute;left:0;top:0;width:100%;aspect-ratio:16/8.4;max-height:920px;object-fit:cover;object-position:50% 0;pointer-events:none;transition:opacity .5s}
+.film.wait{opacity:0}
+.film::-webkit-media-controls{display:none!important}
+.hold{position:absolute;right:calc(var(--side) - 12px);bottom:clamp(12px,3vw,44px);z-index:2;width:44px;height:44px;border:0;padding:0;background:none;cursor:pointer;display:grid;place-items:center;opacity:.75}
+.stage .over>:not(.soon,.store){text-shadow:0 0 .45em rgb(45 43 41/.6)}
+.hold[hidden]{display:none}.hold:hover,.hold:focus-visible{opacity:1}
+.hold::before{content:"";width:5px;height:16px;border:solid var(--ink);border-width:0 4px}
+.hold.off::before{border-width:8px 0 8px 14px;border-color:transparent transparent transparent var(--ink);width:0;height:0}
+
 /* App pages */
 .appnav{display:flex;align-items:center;flex-wrap:wrap;gap:0 clamp(16px,2.6vw,32px);padding:6px var(--side);width:100%;max-width:calc(var(--wide) + 2*var(--side));margin:0 auto}
 .appnav a:first-child{gap:12px;font-weight:600;margin-right:auto}
@@ -105,6 +115,7 @@ dt{color:var(--soft);font-size:.95rem}dd{margin:0;font-weight:450}
  .top{gap:16px;padding-block:10px}.brand span{display:none}
  .app picture img,.stage picture img{aspect-ratio:auto;height:auto;max-height:none;object-fit:initial}
  .app picture,.stage picture{display:block;overflow:hidden}
+ .film{aspect-ratio:9/10;max-height:none;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
  .app .over,.stage .over{position:relative;padding-top:0;margin-top:-22vw;padding-bottom:40px}
  .langs .code{display:inline}.langs .long{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
  .contact,.features{grid-template-columns:1fr}

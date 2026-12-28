@@ -18,7 +18,9 @@
     "footer": "Subsol",
     "lostTitle": "Această pagină nu există",
     "lostText": "Poate că adresa este scrisă greșit sau pagina a fost mutată.",
-    "lostLink": "Mergi la pagina principală"
+    "lostLink": "Mergi la pagina principală",
+    "pause": "Întrerupe videoclipul",
+    "play": "Redă videoclipul"
   },
   "home": {
     "description": "TwentyTwo56 Studios este un dezvoltator independent de jocuri și aplicații pentru telefoane și tablete.",

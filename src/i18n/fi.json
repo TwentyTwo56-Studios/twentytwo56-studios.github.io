@@ -18,7 +18,9 @@
     "footer": "Alatunniste",
     "lostTitle": "Tätä sivua ei ole",
     "lostText": "Osoitteessa voi olla kirjoitusvirhe, tai sivu on siirretty.",
-    "lostLink": "Siirry etusivulle"
+    "lostLink": "Siirry etusivulle",
+    "pause": "Keskeytä video",
+    "play": "Toista video"
   },
   "home": {
     "description": "TwentyTwo56 Studios on itsenäinen puhelin- ja tablettipelien ja -appien kehittäjä.",
