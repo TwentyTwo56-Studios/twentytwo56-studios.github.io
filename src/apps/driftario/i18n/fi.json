@@ -155,7 +155,7 @@
       {
         "h": "Mainokset Unityn kautta",
         "p": [
-          "Mainokset ovat videoita, jotka käynnistät itse palkintoa vastaan. Peli käyttää Unity LevelPlayta (ironSource) niiden valintaan ja Unity Adsia niiden toimittamiseen. Jotta video on valmiina, se ladataan etukäteen. Palveluntarjoaja on Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, Yhdysvallat. Yhteystaho EU:ssa on Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kööpenhamina, Tanska.",
+          "Mainokset ovat videoita, jotka käynnistät itse palkintoa vastaan. Peli käyttää Unity LevelPlayta (ironSource, Unity Ad Quality) niiden valintaan ja Unity Adsia niiden toimittamiseen. Jotta video on valmiina, se ladataan etukäteen. Palveluntarjoaja on Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, Yhdysvallat. Yhteystaho EU:ssa on Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kööpenhamina, Tanska.",
           "Kun mainoksia ladataan ja näytetään, Unity voi käsitellä seuraavia tietoja:",
           [
             "IP-osoite ja siitä päätelty likimääräinen sijainti",
