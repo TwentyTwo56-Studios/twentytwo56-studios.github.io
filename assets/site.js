@@ -4,8 +4,18 @@
   const read = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
   const wanted = () => {
     const own = read(); if (own) return own;
-    for (const x of navigator.languages || [navigator.language]) { const c = (x || '').toLowerCase().split('-')[0]; if (c === 'no' || c === 'nn') return 'nb'; if (LANGS.includes(c)) return c; }
+    for (const x of navigator.languages || [navigator.language]) { const c = match(x || ''); if (c) return c; }
     return 'en';
+  };
+  // The same rules as in the game: older codes, two kinds of Portuguese, Spanish and Chinese.
+  const OLD = { no: 'nb', nn: 'nb', iw: 'he', in: 'id', tl: 'fil', mo: 'ro', sh: 'sr', prs: 'fa' };
+  const match = (tag) => {
+    const [first, ...rest] = tag.toLowerCase().split(/[-_]/), c = OLD[first] || first;
+    const region = (rest.find((x) => /^([a-z]{2}|\d{3})$/.test(x)) || '').toUpperCase(), has = (list) => list.split(' ').includes(region);
+    if (c === 'zh' || c === 'yue') return rest.includes('hant') || (!rest.includes('hans') && (has('TW HK MO') || (c === 'yue' && region !== 'CN'))) ? 'zh-Hant' : 'zh-Hans';
+    if (c === 'pt') return has('PT AO MZ CV GW ST TL CH LU MO') ? 'pt' : 'pt-BR';
+    if (c === 'es') return !region || has('ES EA IC GQ PH') ? 'es' : 'es-419';
+    return LANGS.includes(c) ? c : '';
   };
   // The film on an app page: shown once it really plays, paused by the button and while out of sight.
   const film = () => {
@@ -18,7 +28,7 @@
     b.addEventListener('click', () => { off = !off; label(); go(); }); label(); calm.addEventListener('change', go);
     new IntersectionObserver(([e]) => { seen = e.isIntersecting; go(); }).observe(v);
   };
-  const LANGS = ['en', 'de', 'fr', 'es', 'it', 'pt', 'nl', 'pl', 'sv', 'da', 'nb', 'fi', 'cs', 'el', 'ro'];
+  const LANGS = ['en', 'de', 'fr', 'es', 'es-419', 'it', 'pt', 'pt-BR', 'nl', 'pl', 'cs', 'sk', 'hu', 'ro', 'bg', 'hr', 'sr', 'sl', 'el', 'da', 'sv', 'nb', 'fi', 'et', 'lv', 'lt', 'tr', 'uk', 'ru', 'ar', 'he', 'fa', 'hi', 'bn', 'ur', 'th', 'vi', 'id', 'ms', 'fil', 'ja', 'ko', 'zh-Hans', 'zh-Hant'];
   const inside = document.referrer.startsWith(location.origin + '/');
   const want = wanted();
   // Only the start page forwards, and only for visitors who arrive from outside. Every other address stays where it is.

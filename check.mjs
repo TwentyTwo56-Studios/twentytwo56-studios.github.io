@@ -28,8 +28,12 @@ for (const dir of folders) {
     for (const k of own.keys()) if (!base.has(k)) fail(file, `unknown key ${k}`);
   }
 }
-const script = read('assets/site.js').match(/LANGS = \[([^\]]*)\]/)[1].match(/\w+/g);
+const script = read('assets/site.js').match(/LANGS = \[([^\]]*)\]/)[1].match(/[\w-]+/g);
 if (script.join() !== L.join()) fail('assets/site.js', 'LANGS differs from src/config.json');
+for (const a of C.apps) {
+  const file = `src/apps/${a}/labels.json`, labels = json(file), keys = Object.keys(labels.en).join();
+  for (const l of L) if (Object.keys(labels[l] || {}).join() !== keys || Object.values(labels[l]).some((x) => !x.trim())) fail(file, `labels incomplete: ${l}`);
+}
 
 /* Pages */
 const apps = C.apps.map((a) => json(`src/apps/${a}/app.json`)).filter((a) => a.published);
@@ -40,7 +44,7 @@ let links = 0; const outside = new Set(), titles = new Map();
 for (const [l, p] of pages) {
   if (!existsSync(p)) { fail(p, 'missing'); continue; }
   const h = html(p);
-  if (!h.includes(`<html lang="${l}">`)) fail(p, 'wrong lang');
+  if (!h.includes(`<html lang="${l}"${['ar', 'he', 'fa', 'ur'].includes(l) ? ' dir="rtl"' : ''}>`)) fail(p, 'wrong lang or direction');
   if (/\bundefined\b|\bnull\b|\[object|\{\w+\}/.test(h.replace(/<script type.*?<\/script>/gs, ''))) fail(p, 'unfilled value');
   if ((h.match(/<h1[ >]/g) || []).length !== 1) fail(p, 'needs exactly one h1');
   if (/<img(?![^>]*\balt=)/.test(h)) fail(p, 'image without alt');
@@ -66,7 +70,7 @@ for (const a of apps) if (a.appStoreUrl && !/^https:\/\/apps\.apple\.com\/.+\/id
 
 /* Files for crawlers */
 if (read('app-ads.txt') !== C.appAds.join('\n') + '\n') fail('app-ads.txt', 'differs from src/config.json');
-for (const x of C.appAds) if (!/^[\w.]+, pub-\d{16}, (DIRECT|RESELLER), [0-9a-f]{16}$/.test(x)) fail('app-ads.txt', `malformed: ${x}`);
+for (const x of C.appAds) if (!/^[\w.-]+, [\w.-]+, (DIRECT|RESELLER)(, [0-9a-zA-Z]+)?$|^(OWNER|MANAGER)DOMAIN=[\w.-]+$/i.test(x)) fail('app-ads.txt', `malformed: ${x}`);
 if ((read('sitemap.xml').match(/<loc>/g) || []).length !== L.length * paths.length) fail('sitemap.xml', 'incomplete');
 for (const p of readdirSync('.', { recursive: true })) if (!p.startsWith('.git') && p.endsWith('.html') && !pages.some(([, x]) => x === p)) fail(p, 'left over from an earlier build');
 

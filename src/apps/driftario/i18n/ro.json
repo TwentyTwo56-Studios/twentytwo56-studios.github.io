@@ -1,7 +1,7 @@
 {
   "tagline": "Ține în stânga, ține în dreapta, eliberează.",
   "teaser": "Un drum fără sfârșit, făcut să fie parcurs din lateral. Driftario este un joc de drift pentru un singur deget mare.",
-  "description": "Driftario: Endless Drift este un joc de drift pentru un singur deget mare pe iPhone și iPad, cu treisprezece mașini, șase peisaje și vreme schimbătoare.",
+  "description": "Driftario: Endless Drift este un joc de drift cu un singur deget pentru iPhone și iPad, cu douăsprezece mașini, șase peisaje și vreme schimbătoare.",
   "features": [
     {
       "h": "Un deget mare este de ajuns",
@@ -12,8 +12,8 @@
       "p": "Virajele, șicanele și acele de păr se succed de fiecare dată altfel. Drifturile curate la rând îți cresc multiplicatorul."
     },
     {
-      "h": "Treisprezece mașini",
-      "p": "Strânge diamante, deblochează mașini și alege vopseaua în garaj. Nicio mașină nu este mai rapidă decât alta: contează doar cum conduci."
+      "h": "Douăsprezece mașini",
+      "p": "Strânge diamante sau atinge scorul necesar, deblochează mașini și alege vopseaua în garaj. Nicio mașină nu este mai rapidă decât alta: contează doar cum conduci."
     },
     {
       "h": "Șase peisaje, zi, noapte și ploaie",
@@ -23,7 +23,7 @@
   "shots": {
     "autumn": "Drift printr-o vale de toamnă, cu fum de anvelope",
     "night": "Cursă de noapte cu farurile aprinse printr-o pădure",
-    "garage": "Garaj cu o mașină albă de raliu pe platforma rotativă",
+    "garage": "Garaj cu toate cele douăsprezece mașini, una roșie pe platforma rotativă",
     "snow": "Drift într-o trecătoare înzăpezită",
     "desert": "Viraj în deșert printre cactuși",
     "rain": "Drum ud cu băltoace în ploaie"
@@ -33,7 +33,7 @@
   "facts": [
     [
       "Preț",
-      "Gratuit, cu reclame"
+      "Gratuit, cu reclame video voluntare"
     ],
     [
       "Dispozitive",
@@ -41,11 +41,15 @@
     ],
     [
       "Limbile jocului",
-      "Engleză și germană"
+      "44, toate disponibile offline"
+    ],
+    [
+      "Achiziție în aplicație",
+      "„{adFree}”: achiziție unică, fără abonament"
     ],
     [
       "Conexiune",
-      "Se poate juca offline; doar reclamele au nevoie de conexiune"
+      "Se poate juca offline; videoclipurile și achizițiile au nevoie de conexiune"
     ],
     [
       "Cont",
@@ -64,7 +68,7 @@
       {
         "h": "Pot juca fără conexiune la internet?",
         "p": [
-          "Da. Doar reclamele au nevoie de conexiune, inclusiv videoclipurile pe care le poți urmări în schimbul unei recompense."
+          "Da. Doar videoclipurile cu recompensă, achiziția „{adFree}” și restaurarea ei au nevoie de conexiune."
         ]
       },
       {
@@ -80,15 +84,39 @@
         ]
       },
       {
+        "h": "Trebuie să mă uit la reclame?",
+        "p": [
+          "Nu. O reclamă rulează doar dacă o alegi tu, de exemplu pentru a continua o cursă după un accident sau pentru a debloca anumite mașini și vopsele."
+        ]
+      },
+      {
+        "h": "Ce primesc cu „{adFree}”?",
+        "p": [
+          "Plătești o singură dată, fără abonament. După aceea nu mai ai nevoie de videoclipuri pentru mașinile Ronin, Scoops și Interceptor și nici pentru vopselele auriu și obsidian, iar reclamele automate nu le-ai vedea dacă ar fi introduse vreodată. Scorurile necesare și prețurile în diamante rămân aceleași. După un accident poți alege în continuare un videoclip pentru a continua cursa."
+        ]
+      },
+      {
+        "h": "Cum îmi restaurez achiziția?",
+        "p": [
+          "În joc, deschide „{settings}” și atinge „{restore}”. Folosește contul Apple cu care ai cumpărat. Plata și rambursările sunt gestionate de Apple."
+        ]
+      },
+      {
+        "h": "De ce îmi cere jocul vârsta?",
+        "p": [
+          "Pentru ca reclamele să se potrivească vârstei tale. Numărul rămâne pe dispozitivul tău. Vârsta nu poate fi schimbată în joc; o poți introduce din nou doar dacă ștergi aplicația, ceea ce îți șterge și progresul."
+        ]
+      },
+      {
         "h": "Cum îmi schimb alegerea privind reclamele?",
         "p": [
-          "În joc, deschide „Settings”, apoi „Ad privacy options”. Opțiunea apare oriunde o astfel de alegere este obligatorie. Permisiunea de urmărire se schimbă în configurările iOS, la „Intimitate și securitate”, „Urmărire”."
+          "În joc, deschide „{settings}”, apoi „{adPrivacy}”. Opțiunea apare oriunde o astfel de alegere este obligatorie. Permisiunea de urmărire se schimbă în configurările iOS, la „{iosPrivacy}”, „{iosTracking}”."
         ]
       },
       {
         "h": "Cum îmi șterg datele?",
         "p": [
-          "Șterge aplicația pentru a elimina progresul și configurările de pe dispozitiv. [Politica de confidențialitate](privacy) explică ce poți face cu datele prelucrate de Google."
+          "Șterge aplicația pentru a elimina progresul și setările de pe dispozitiv. [Politica de confidențialitate](privacy) explică ce poți face cu datele prelucrate de Unity, Google, RevenueCat și Apple."
         ]
       }
     ],
@@ -103,23 +131,32 @@
     "intro": "Această politică explică ce date sunt prelucrate când folosești Driftario: Endless Drift pe iPhone și iPad.",
     "short": [
       "Nu ai nevoie de cont și nu trebuie să te înregistrezi.",
-      "Scorurile, progresul și configurările rămân pe dispozitivul tău.",
-      "Jocul este finanțat prin reclame Google AdMob. Google prelucrează date în acest scop.",
-      "Unde legea o cere, ești întrebat mai întâi și îți poți schimba alegerea oricând."
+      "Scorurile, progresul, setările și vârsta introdusă rămân pe dispozitivul tău.",
+      "Reclamele provin de la Unity și rulează doar când le alegi. Unity prelucrează date în acest scop, inclusiv când o reclamă este încărcată în avans.",
+      "Apple se ocupă de achiziția opțională. RevenueCat o verifică folosind un identificator aleatoriu.",
+      "Acolo unde legea o cere, ești întrebat mai întâi și îți poți schimba alegerea oricând. Sub 16 ani nu există reclame personalizate."
     ],
     "sections": [
       {
         "h": "Date stocate pe dispozitivul tău",
         "p": [
-          "Recordurile, progresul, mașinile și vopselele deblocate, diamantele, sarcinile zilnice și configurările sunt stocate numai pe dispozitivul tău. Nu ne sunt transmise și nu avem acces la ele. Stocarea este necesară pentru a oferi jocul (art. 6 alin. (1) lit. b) RGPD, articolul 25 alin. (2) nr. 2 din legea germană TDDDG).",
+          "Recordurile, progresul, mașinile și vopselele deblocate, diamantele, sarcinile zilnice, setările și vârsta introdusă sunt stocate doar pe dispozitivul tău. Nu ne sunt transmise și nu avem acces la ele. Stocarea lor este necesară pentru a oferi jocul (art. 6 alin. (1) lit. b) RGPD, articolul 25 alin. (2) nr. 2 din legea germană TDDDG).",
           "Datele rămân până când ștergi aplicația. Dacă faci copii de rezervă ale dispozitivului, acestea pot conține o copie; le administrezi prin Apple."
         ]
       },
       {
-        "h": "Reclame prin Google AdMob",
+        "h": "Vârsta ta",
         "p": [
-          "Jocul conține Google Mobile Ads SDK. Reclamele apar între curse sau, dacă alegi acest lucru, ca videoclip în schimbul unei recompense. Pentru utilizatorii din Spațiul Economic European și Elveția, furnizorul este Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlanda; în alte locuri este Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, SUA.",
-          "La încărcarea și afișarea reclamelor, Google poate prelucra următoarele date:",
+          "La prima pornire, jocul te întreabă o singură dată ce vârstă ai, pentru ca reclamele să i se potrivească. Numărul rămâne pe dispozitivul tău. Serviciul de publicitate află doar dacă reclamele trebuie să fie potrivite pentru copii.",
+          "Dacă ai sub 16 ani, jocul nu afișează nici mesajul de consimțământ, nici întrebarea Apple despre urmărire. În Spațiul Economic European, Regatul Unit și Elveția nu primești atunci nicio reclamă. În alte locuri, reclamele sunt marcate ca potrivite pentru copii și nu sunt personalizate, iar vânzarea datelor tale este refuzată. Temeiul juridic este interesul nostru legitim de a proteja minorii (art. 6 alin. (1) lit. f) RGPD).",
+          "Acolo unde o lege o cere, ca în unele state din SUA, jocul cere de la Apple și intervalul tău de vârstă, începând cu iOS 26.2. Acesta te poate încadra doar într-o grupă mai tânără. Nu îl stocăm și nu îl transmitem mai departe."
+        ]
+      },
+      {
+        "h": "Reclame prin Unity",
+        "p": [
+          "Reclamele sunt videoclipuri pe care le pornești tu în schimbul unei recompense. Jocul folosește Unity LevelPlay (ironSource) pentru a le selecta și Unity Ads pentru a le livra. Pentru ca un videoclip să fie pregătit, acesta este încărcat în avans. Furnizorul este Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, SUA. Contactul în UE este Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhaga, Danemarca.",
+          "La încărcarea și afișarea reclamelor, Unity poate prelucra următoarele date:",
           [
             "adresa IP și locația aproximativă dedusă din aceasta",
             "identificatori ai dispozitivului și ai aplicației; identificatorul de publicitate Apple (IDFA) numai dacă ai permis urmărirea",
@@ -127,21 +164,19 @@
             "interacțiuni cu aplicația, cum ar fi pornirile și videoclipurile urmărite",
             "date privind blocările, performanța și alte date de diagnosticare"
           ],
-          "Google folosește aceste date pentru a difuza și măsura reclamele, a limita frecvența lor, a preveni frauda și a-și îmbunătăți serviciile. În funcție de alegerea ta, pot fi implicați și alți parteneri de publicitate enumerați în mesajul de consimțământ. Noi și Google suntem fiecare responsabili în mod independent pentru propria prelucrare. Noi vedem în AdMob doar statistici agregate, de exemplu numărul de reclame afișate și veniturile.",
-          "Mai multe informații: [Cum folosește Google datele din aplicațiile partenere](partner) și [politica de confidențialitate Google](google)."
+          "Unity folosește aceste date pentru a selecta, livra și măsura reclamele, a limita frecvența lor, a preveni frauda și a-și îmbunătăți serviciile. Unity este ea însăși responsabilă pentru această prelucrare. Noi vedem doar statistici agregate, de exemplu numărul reclamelor afișate și veniturile.",
+          "Jocul conține și software al rețelelor de publicitate Google AdMob, Liftoff Monetize și Moloco. Acesta este dezactivat și nu livrează reclame. Vom actualiza această politică înainte ca acest lucru să se schimbe.",
+          "Mai multe informații: [politica de confidențialitate Unity](unity)."
         ]
       },
       {
         "h": "Consimțământul pentru reclame",
         "p": [
           "La pornirea jocului, User Messaging Platform (UMP) de la Google verifică dacă este necesar consimțământul tău. Se stabilește astfel o conexiune cu Google; alegerea ta este salvată pe dispozitiv. Acest lucru este necesar pentru a obține și respecta consimțământul cerut de lege (art. 6 alin. (1) lit. c) și f) RGPD, articolul 25 alin. (2) nr. 2 TDDDG).",
-          "Unde este necesar consimțământul, în special în Spațiul Economic European, Regatul Unit și Elveția, apare un mesaj înainte de solicitarea primei reclame. În funcție de alegerea ta, sunt posibile următoarele reclame:",
-          [
-            "Reclame personalizate: bazate pe interesele tale, numai cu consimțământul tău.",
-            "Reclame nepersonalizate: nu se bazează pe comportamentul tău anterior, ci de exemplu pe aplicație și pe locația ta aproximativă. Pot fi folosiți în continuare identificatori pentru a limita repetările, a măsura și a preveni frauda. Stocarea și accesul necesare pe dispozitivul tău cer și ele consimțământul tău.",
-            "Reclame limitate: fără personalizare și fără folosirea identificatorilor locali. Pot apărea dacă refuzi. Este posibil și să nu se afișeze nicio reclamă."
-          ],
-          "Consimțământul este temeiul juridic pentru reclamele personalizate și nepersonalizate (art. 6 alin. (1) lit. a) RGPD, articolul 25 alin. (1) TDDDG). Reclamele limitate se bazează pe interesul nostru legitim de a finanța un joc gratuit și de a preveni abuzurile (art. 6 alin. (1) lit. f) RGPD)."
+          "Acolo unde este necesar consimțământul, în special în Spațiul Economic European, Regatul Unit și Elveția, apare un mesaj de la Google înainte de solicitarea primei reclame. Acesta indică scopurile și companiile implicate. Alegerea ta este transmisă către Unity. Fără consimțământul tău sau după retragerea lui, acolo nu se încarcă reclame. Jocul poate fi jucat în continuare.",
+          "În aceste țări, consimțământul tău este temeiul juridic pentru toate reclamele și pentru accesul la dispozitivul tău (art. 6 alin. (1) lit. a) RGPD, articolul 25 alin. (1) TDDDG). În alte locuri ne bazăm pe interesul nostru legitim de a finanța un joc gratuit și de a preveni abuzurile (art. 6 alin. (1) lit. f) RGPD).",
+          "În statele din SUA care prevăd acest drept, te poți opune, în același loc din joc, vânzării sau partajării datelor tale și publicității direcționate. Opoziția ta este transmisă către Unity.",
+          "Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlanda, furnizează mesajul de consimțământ. În acest scop, Google poate prelucra adresa ta IP și informații despre dispozitiv; se aplică [politica de confidențialitate Google](google)."
         ]
       },
       {
@@ -155,22 +190,38 @@
         "p": [
           "Îți poți schimba alegerea oricând, cu efect pentru viitor:",
           [
-            "În joc: „Settings”, apoi „Ad privacy options”. Opțiunea apare oriunde o astfel de alegere este obligatorie.",
-            "Pe dispozitiv: configurările iOS, „Intimitate și securitate”, „Urmărire”."
+            "În joc: „{settings}”, apoi „{adPrivacy}”. Opțiunea apare oriunde o astfel de alegere este obligatorie.",
+            "Pe dispozitiv: configurările iOS, „{iosPrivacy}”, „{iosTracking}”.",
+            "Într-o reclamă de la Unity: prin pictograma de confidențialitate din reclamă."
           ],
           "Prelucrarea efectuată înainte de retragere rămâne legală. Jocul poate fi jucat și fără consimțământ."
         ]
       },
       {
+        "h": "Achiziția „{adFree}”",
+        "p": [
+          "Achiziția este voluntară. Apple se ocupă de plată; nu primim nici numele, nici adresa ta de e-mail, nici datele de plată.",
+          "Pentru a recunoaște și restaura achiziția, jocul folosește RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, SUA. RevenueCat prelucrează datele în numele nostru (art. 28 RGPD). Jocul contactează RevenueCat la fiecare pornire, chiar dacă nu ai cumpărat nimic. Sunt prelucrate următoarele date:",
+          [
+            "un identificator aleatoriu care nu conține nici numele, nici adresa ta de e-mail",
+            "chitanța de achiziție de la Apple și istoricul achizițiilor din acest joc",
+            "adresa IP, tipul dispozitivului, sistemul de operare și versiunea jocului",
+            "momentul ultimului contact"
+          ],
+          "Temeiul juridic este executarea contractului de achiziție și furnizarea funcției de achiziție (art. 6 alin. (1) lit. b) RGPD, articolul 25 alin. (2) nr. 2 TDDDG). Mai multe informații: [politica de confidențialitate RevenueCat](revenuecat)."
+        ]
+      },
+      {
         "h": "Transferul în țări din afara UE",
         "p": [
-          "Google poate prelucra date și în afara Spațiului Economic European, în special în SUA. Google LLC este certificată în temeiul Cadrului UE-SUA privind confidențialitatea datelor (Data Privacy Framework), pentru care Comisia Europeană a adoptat o decizie privind caracterul adecvat (art. 45 RGPD). Pentru alte transferuri, Google se bazează, printre altele, pe clauzele contractuale standard ale Comisiei (art. 46 RGPD)."
+          "Unity și RevenueCat prelucrează date și în afara Spațiului Economic European, în special în SUA, iar Unity și în Israel. Ambele se bazează pe clauzele contractuale standard ale Comisiei Europene (art. 46 RGPD). Pentru Israel există o decizie a Comisiei privind caracterul adecvat (art. 45 RGPD).",
+          "Și Google poate prelucra date în SUA. Google LLC este certificată în cadrul EU-U.S. Data Privacy Framework, pentru care Comisia a adoptat o decizie privind caracterul adecvat."
         ]
       },
       {
         "h": "Cât timp sunt stocate datele",
         "p": [
-          "Datele de pe dispozitivul tău rămân până când ștergi aplicația. Google stabilește cât timp păstrează datele publicitare; vezi [Cum păstrează Google datele](retention). Noi nu păstrăm date cu caracter personal din folosirea jocului."
+          "Datele de pe dispozitivul tău rămân până când ștergi aplicația. Unity stabilește cât timp păstrează datele publicitare; potrivit Unity, identificatorii dispozitivului și adresele IP pot fi păstrați până la 24 de luni pentru facturare și prevenirea fraudei. Pentru Google, vezi [cum păstrează Google datele](retention). RevenueCat păstrează datele achizițiilor atât timp cât sunt necesare pentru recunoașterea și restaurarea achizițiilor."
         ]
       },
       {
@@ -182,11 +233,11 @@
       {
         "h": "Copii",
         "p": [
-          "Jocul nu este oferit în categoria Copii din App Store. Copiii ar trebui să decidă despre reclame împreună cu părinții sau tutorii lor."
+          "Jocul nu este oferit în categoria Copii din App Store. Pentru jucătorii sub 16 ani se aplică protecția descrisă la „Vârsta ta”. Părinții și tutorii ne pot scrie oricând."
         ]
       }
     ],
-    "rightsNote": "Nu avem acces la datele de pe dispozitivul tău și nu putem asocia cu tine datele publicitare prelucrate de Google. Pentru aceste date, adresează-te și direct companiei Google.",
+    "rightsNote": "Nu avem acces la datele de pe dispozitivul tău și nu putem asocia cu tine datele publicitare prelucrate de Unity și Google. Pentru aceste date, contactează și direct aceste companii; Unity poate fi contactată la DPO@unity3d.com.",
     "changes": {
       "h": "Modificări",
       "p": [

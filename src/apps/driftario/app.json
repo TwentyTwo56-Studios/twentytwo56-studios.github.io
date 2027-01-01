@@ -5,10 +5,34 @@
   "short": "Driftario",
   "appStoreUrl": null,
   "minimumOS": "iOS 15",
-  "legalDate": "2026-12-28",
+  "legalDate": "2027-01-01",
   "assets": "assets/driftario",
   "homeScene": "snow",
   "heroScene": "autumn",
   "heroVideo": "drive",
-  "shots": ["autumn", "night", "garage", "snow", "desert", "rain"]
+  "shots": [
+    "autumn",
+    "night",
+    "garage",
+    "snow",
+    "desert",
+    "rain"
+  ],
+  "cars": {
+    "feature": 2,
+    "names": [
+      "Pippin",
+      "Badlander",
+      "Marlena GT",
+      "Mason V8",
+      "Volant S",
+      "Boreal R",
+      "Astrale",
+      "Bandit",
+      "Phantom",
+      "Ronin",
+      "Scoops",
+      "Interceptor"
+    ]
+  }
 }

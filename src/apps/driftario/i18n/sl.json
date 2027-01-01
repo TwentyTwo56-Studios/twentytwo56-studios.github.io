@@ -1,0 +1,248 @@
+{
+  "tagline": "Drži levo, drži desno, spusti.",
+  "teaser": "Neskončna cesta, po kateri je najbolje voziti bočno. Driftario je igra driftanja za en palec.",
+  "description": "Driftario: Endless Drift je igra driftanja za en palec za iPhone in iPad z dvanajstimi avtomobili, šestimi pokrajinami in spremenljivim vremenom.",
+  "features": [
+    {
+      "h": "En palec je dovolj",
+      "p": "Držite levo ali desno polovico zaslona in avto zdrsne. Spustite in zravna se. Ostalo je pravi trenutek."
+    },
+    {
+      "h": "Nova cesta pri vsaki vožnji",
+      "p": "Ovinki, šikane in serpentine se vsakič zvrstijo drugače. Čisti drifti zapored povečujejo vaš množitelj."
+    },
+    {
+      "h": "Dvanajst avtomobilov",
+      "p": "Zbirajte diamante ali dosezite zahtevani rezultat, odklepajte avtomobile in v garaži izbirajte lak. Noben avto ni hitrejši od drugega: šteje samo vaša vožnja."
+    },
+    {
+      "h": "Šest pokrajin, dan, noč in dež",
+      "p": "Od svetle obale do zasneženega prelaza. Svetloba se med vožnjo spreminja, na asfaltu pa nastajajo luže."
+    }
+  ],
+  "shots": {
+    "autumn": "Drift skozi jesensko dolino z dimom pnevmatik",
+    "night": "Nočna vožnja z žarometi skozi gozd",
+    "garage": "Garaža z vsemi dvanajstimi avtomobili, rdeč stoji na vrtljivi ploščadi",
+    "snow": "Drift na zasneženem prelazu",
+    "desert": "Ovinek v puščavi med kaktusi",
+    "rain": "Mokra cesta z lužami v dežju"
+  },
+  "scene": "Rdeč avto drifta skozi ovinek, za njim dim pnevmatik",
+  "factsTitle": "Dobro je vedeti",
+  "facts": [
+    [
+      "Cena",
+      "Brezplačno, s prostovoljnimi videooglasi"
+    ],
+    [
+      "Naprave",
+      "iPhone in iPad z iOS ali iPadOS 15 ali novejšim"
+    ],
+    [
+      "Jeziki v igri",
+      "44, vsi na voljo brez povezave"
+    ],
+    [
+      "Nakup v aplikaciji",
+      "»{adFree}«: enkraten nakup, brez naročnine"
+    ],
+    [
+      "Povezava",
+      "Mogoče igrati brez povezave; videoposnetki in nakupi potrebujejo povezavo"
+    ],
+    [
+      "Račun",
+      "Ni potreben"
+    ]
+  ],
+  "support": {
+    "description": "Pomoč in stik za Driftario: Endless Drift.",
+    "faq": [
+      {
+        "h": "Kje se shrani moj napredek?",
+        "p": [
+          "Samo v vaši napravi. Ni računa in pri nas ni kopije. Če aplikacijo izbrišete, se izbriše tudi vaš napredek. Ali ga vsebuje varnostna kopija naprave, je odvisno od vaših nastavitev Apple."
+        ]
+      },
+      {
+        "h": "Ali lahko igram brez internetne povezave?",
+        "p": [
+          "Da. Povezavo potrebujejo samo videoposnetki za nagrado, nakup »{adFree}« in njegova obnovitev."
+        ]
+      },
+      {
+        "h": "Ogledal sem si videoposnetek, nagrade pa ni.",
+        "p": [
+          "Nagrada se doda, ko je videoposnetek predvajan do konca. Če se je igra vmes zaprla, se doda ob naslednjem zagonu. Če je še vedno ni, nam pišite."
+        ]
+      },
+      {
+        "h": "Zakaj ni na voljo noben videoposnetek?",
+        "p": [
+          "Včasih ni ustreznega oglasa ali pa je povezava prešibka. Poskusite znova nekoliko pozneje. To ne vpliva na vaše diamante in odklenjene avtomobile."
+        ]
+      },
+      {
+        "h": "Ali moram gledati oglase?",
+        "p": [
+          "Ne. Oglas se predvaja samo, ko ga izberete sami, na primer da po trku nadaljujete vožnjo ali odklenete določene avtomobile in lake."
+        ]
+      },
+      {
+        "h": "Kaj dobim z nakupom »{adFree}«?",
+        "p": [
+          "Plačate enkrat, brez naročnine. Potem ne potrebujete več videoposnetkov za avtomobile Ronin, Scoops in Interceptor ter za laka zlata in obsidian, samodejnih oglasov pa ne bi videli, če bi jih kdaj uvedli. Zahtevani rezultati in cene v diamantih ostanejo enaki. Po trku lahko še vedno izberete videoposnetek in nadaljujete vožnjo."
+        ]
+      },
+      {
+        "h": "Kako obnovim svoj nakup?",
+        "p": [
+          "V igri odprite »{settings}« in se dotaknite »{restore}«. Uporabite račun Apple, s katerim ste kupili. Plačilo in vračila ureja Apple."
+        ]
+      },
+      {
+        "h": "Zakaj igra vpraša po moji starosti?",
+        "p": [
+          "Da oglasi ustrezajo vaši starosti. Številka ostane v vaši napravi. Starosti v igri ni mogoče spremeniti; znova jo lahko vnesete le, če izbrišete aplikacijo, s tem pa se izbriše tudi vaš napredek."
+        ]
+      },
+      {
+        "h": "Kako spremenim svojo izbiro glede oglasov?",
+        "p": [
+          "V igri odprite »{settings}« in nato »{adPrivacy}«. Možnost se prikaže povsod, kjer je taka izbira obvezna. Dovoljenje za sledenje spremenite v nastavitvah iOS pod »{iosPrivacy}«, »{iosTracking}«."
+        ]
+      },
+      {
+        "h": "Kako izbrišem svoje podatke?",
+        "p": [
+          "Izbrišite aplikacijo, da iz naprave odstranite napredek in nastavitve. [Pravilnik o zasebnosti](privacy) pojasnjuje, kaj lahko storite s podatki, ki jih obdelujejo Unity, Google, RevenueCat in Apple."
+        ]
+      }
+    ],
+    "details": [
+      "Model naprave, na primer iPhone 14",
+      "Različica sistema iOS ali iPadOS",
+      "Različica igre, prikazana na dnu nastavitev"
+    ]
+  },
+  "privacy": {
+    "description": "Pravilnik o zasebnosti za igro Driftario: Endless Drift v napravah iPhone in iPad.",
+    "intro": "Ta pravilnik pojasnjuje, kateri podatki se obdelujejo, ko igrate Driftario: Endless Drift v napravi iPhone ali iPad.",
+    "short": [
+      "Ne potrebujete računa in se ne registrirate.",
+      "Rezultati, napredek, nastavitve in vnesena starost ostanejo v vaši napravi.",
+      "Oglasi prihajajo od družbe Unity in se predvajajo samo, ko jih izberete. Unity za to obdeluje podatke, tudi ko se oglas naloži vnaprej.",
+      "Prostovoljni nakup izvede Apple. RevenueCat ga preveri pod naključnim identifikatorjem.",
+      "Kjer zakon to zahteva, vas najprej vprašamo, izbiro pa lahko kadar koli spremenite. Mlajšim od 16 let se ne prikazujejo prilagojeni oglasi."
+    ],
+    "sections": [
+      {
+        "h": "Podatki, shranjeni v vaši napravi",
+        "p": [
+          "Rekordi, napredek, odklenjeni avtomobili in laki, diamanti, dnevne naloge, nastavitve in vnesena starost se shranijo samo v vaši napravi. Ne posredujejo se nam in do njih nimamo dostopa. Shranjevanje je potrebno za zagotavljanje igre (člen 6(1)(b) GDPR, § 25(2) št. 2 nemškega zakona TDDDG).",
+          "Podatki ostanejo, dokler aplikacije ne izbrišete. Če uporabljate varnostne kopije naprave, je v njih lahko kopija; te kopije upravljate pri družbi Apple."
+        ]
+      },
+      {
+        "h": "Vaša starost",
+        "p": [
+          "Ob prvem zagonu igra enkrat vpraša po vaši starosti, da so oglasi primerni zanjo. Številka ostane v vaši napravi. Oglasna storitev izve samo, ali morajo biti oglasi primerni za otroke.",
+          "Če ste mlajši od 16 let, igra ne prikaže niti sporočila o privolitvi niti Applovega vprašanja o sledenju. V Evropskem gospodarskem prostoru, Združenem kraljestvu in Švici takrat sploh ne prejemate oglasov. Drugod so oglasi označeni kot primerni za otroke in niso prilagojeni, prodaja vaših podatkov pa se zavrne. Pravna podlaga je naš zakoniti interes za zaščito mladoletnikov (člen 6(1)(f) GDPR).",
+          "Kjer zakon to zahteva, na primer v nekaterih zveznih državah ZDA, igra od iOS 26.2 pri družbi Apple preveri tudi vaš starostni razpon. Ta vas lahko uvrsti samo v mlajšo skupino. Ne shranimo ga in ga ne posredujemo naprej."
+        ]
+      },
+      {
+        "h": "Oglasi prek družbe Unity",
+        "p": [
+          "Oglasi so videoposnetki, ki jih sami zaženete v zameno za nagrado. Igra uporablja Unity LevelPlay (ironSource) za njihovo izbiro in Unity Ads za dostavo. Da je videoposnetek pripravljen, se naloži vnaprej. Ponudnik je Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, ZDA. Stik v EU je Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 København, Danska.",
+          "Ko se oglasi nalagajo in prikazujejo, lahko Unity obdeluje naslednje podatke:",
+          [
+            "naslov IP in iz njega izpeljano približno lokacijo",
+            "identifikatorje naprave in aplikacije; Applov oglaševalski identifikator (IDFA) samo, če ste dovolili sledenje",
+            "prikazane oglase in način njihove uporabe",
+            "interakcije z aplikacijo, kot so zagoni in ogledi videoposnetkov",
+            "podatke o zrušitvah, delovanju in druge diagnostične podatke"
+          ],
+          "Unity te podatke uporablja za izbiro, dostavo in merjenje oglasov, omejevanje njihove pogostosti, preprečevanje goljufij in izboljševanje svojih storitev. Za to obdelavo je odgovoren Unity sam. Mi vidimo samo združeno statistiko, na primer število prikazanih oglasov in prihodke.",
+          "Igra vsebuje tudi programsko opremo oglaševalskih omrežij Google AdMob, Liftoff Monetize in Moloco. Ta je izklopljena in ne dostavlja oglasov. Preden se to spremeni, bomo posodobili ta pravilnik.",
+          "Več informacij: [pravilnik o zasebnosti družbe Unity](unity)."
+        ]
+      },
+      {
+        "h": "Privolitev v oglase",
+        "p": [
+          "Ob zagonu igre Googlova platforma User Messaging Platform (UMP) preveri, ali je potrebna vaša privolitev. Pri tem se vzpostavi povezava z Googlom; vaša izbira se shrani v vaši napravi. To je potrebno za pridobitev in upoštevanje zakonsko zahtevane privolitve (člen 6(1)(c) in (f) GDPR, § 25(2) št. 2 TDDDG).",
+          "Kjer je privolitev potrebna, zlasti v Evropskem gospodarskem prostoru, Združenem kraljestvu in Švici, se pred zahtevo za prvi oglas prikaže Googlovo sporočilo. V njem so navedeni nameni in sodelujoča podjetja. Vaša izbira se posreduje družbi Unity. Brez vaše privolitve ali po njenem preklicu se tam oglasi ne nalagajo. Igro je še naprej mogoče igrati.",
+          "V teh državah je vaša privolitev pravna podlaga za vse oglase in za dostop do vaše naprave (člen 6(1)(a) GDPR, § 25(1) TDDDG). Drugod se opiramo na naš zakoniti interes za financiranje brezplačne igre in preprečevanje zlorab (člen 6(1)(f) GDPR).",
+          "V zveznih državah ZDA, ki dajejo to pravico, lahko na istem mestu v igri ugovarjate prodaji ali deljenju svojih podatkov in ciljnemu oglaševanju. Vaš ugovor se posreduje družbi Unity.",
+          "Sporočilo o privolitvi zagotavlja Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irska. Google lahko za to obdela vaš naslov IP in podatke o napravi; velja [Googlov pravilnik o zasebnosti](google)."
+        ]
+      },
+      {
+        "h": "Applovo dovoljenje za sledenje",
+        "p": [
+          "Če igra prek Applovega sistemskega okna (App Tracking Transparency) zaprosi za dovoljenje za sledenje, se vi odločite, ali se sme uporabljati oglaševalski identifikator. Brez dovoljenja ga igra ne prejme. V obeh primerih lahko igrate."
+        ]
+      },
+      {
+        "h": "Sprememba ali preklic izbire",
+        "p": [
+          "Svojo izbiro lahko kadar koli spremenite z učinkom za naprej:",
+          [
+            "V igri: »{settings}«, nato »{adPrivacy}«. Možnost se prikaže povsod, kjer je taka izbira obvezna.",
+            "V napravi: nastavitve iOS, »{iosPrivacy}«, »{iosTracking}«.",
+            "V oglasu družbe Unity: prek ikone za zasebnost v oglasu."
+          ],
+          "Obdelava pred preklicem ostane zakonita. Igro je mogoče igrati tudi brez privolitve."
+        ]
+      },
+      {
+        "h": "Nakup »{adFree}«",
+        "p": [
+          "Nakup je prostovoljen. Plačilo izvede Apple; ne prejmemo vašega imena, e-poštnega naslova ali podatkov o plačilu.",
+          "Za prepoznavanje in obnovitev nakupa igra uporablja RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, ZDA. RevenueCat obdeluje podatke v našem imenu (člen 28 GDPR). Igra se poveže z RevenueCat ob vsakem zagonu, tudi če niste ničesar kupili. Obdelujejo se naslednji podatki:",
+          [
+            "naključni identifikator, ki ne vsebuje vašega imena ali e-poštnega naslova",
+            "Applovo potrdilo o nakupu in zgodovina nakupov v tej igri",
+            "naslov IP, vrsta naprave, operacijski sistem in različica igre",
+            "čas zadnjega stika"
+          ],
+          "Pravna podlaga je izvajanje kupoprodajne pogodbe in zagotavljanje funkcije nakupa (člen 6(1)(b) GDPR, § 25(2) št. 2 TDDDG). Več informacij: [pravilnik o zasebnosti RevenueCat](revenuecat)."
+        ]
+      },
+      {
+        "h": "Prenos v države zunaj EU",
+        "p": [
+          "Unity in RevenueCat obdelujeta podatke tudi zunaj Evropskega gospodarskega prostora, zlasti v ZDA, Unity pa tudi v Izraelu. Obe družbi se opirata na standardna pogodbena določila Evropske komisije (člen 46 GDPR). Za Izrael obstaja sklep Komisije o ustreznosti (člen 45 GDPR).",
+          "Tudi Google lahko obdeluje podatke v ZDA. Google LLC je certificiran v okviru EU-U.S. Data Privacy Framework, za katerega je Komisija sprejela sklep o ustreznosti."
+        ]
+      },
+      {
+        "h": "Kako dolgo se podatki hranijo",
+        "p": [
+          "Podatki v vaši napravi ostanejo, dokler aplikacije ne izbrišete. Koliko časa se hranijo oglasni podatki, določa Unity; po navedbah družbe Unity se lahko identifikatorji naprav in naslovi IP zaradi obračunavanja in preprečevanja goljufij hranijo do 24 mesecev. Za Google glejte [kako Google hrani podatke](retention). RevenueCat hrani podatke o nakupih, dokler so potrebni za prepoznavanje in obnovitev nakupov."
+        ]
+      },
+      {
+        "h": "Prenos prek trgovine App Store",
+        "p": [
+          "Za obdelavo podatkov ob prenosu igre je odgovoren Apple; velja [Applov pravilnik o zasebnosti](apple). Apple nam posreduje združene številke o prenosih in uporabi. Če ste v svoji napravi privolili v deljenje analitike z razvijalci aplikacij, lahko prejmemo tudi poročila o zrušitvah. Ta nam ne razkrijejo vaše identitete."
+        ]
+      },
+      {
+        "h": "Otroci",
+        "p": [
+          "Igra ni na voljo v kategoriji za otroke v trgovini App Store. Za igralce, mlajše od 16 let, velja zaščita, opisana pod »Vaša starost«. Starši in skrbniki nam lahko kadar koli pišejo."
+        ]
+      }
+    ],
+    "rightsNote": "Do podatkov v vaši napravi nimamo dostopa, oglasnih podatkov, ki jih obdelujeta Unity in Google, pa ne moremo povezati z vami. Glede teh podatkov se obrnite tudi neposredno na ti družbi; Unity dosežete na naslovu DPO@unity3d.com.",
+    "changes": {
+      "h": "Spremembe",
+      "p": [
+        "Ta pravilnik posodobimo, ko se spremenijo funkcije igre ali zakonske zahteve. Velja različica, objavljena tukaj."
+      ]
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "tagline": "Tahan kiri, tahan kanan, lepas.",
+  "teaser": "Jalan tanpa akhir yang paling seru dilalui menyamping. Driftario adalah game drift untuk satu jempol.",
+  "description": "Driftario: Endless Drift adalah game drift satu jempol untuk iPhone dan iPad dengan dua belas mobil, enam pemandangan, dan cuaca yang berubah.",
+  "features": [
+    {
+      "h": "Satu jempol cukup",
+      "p": "Tahan separuh kiri atau kanan layar dan mobil akan tergelincir. Lepas dan mobil kembali lurus. Selebihnya soal waktu yang tepat."
+    },
+    {
+      "h": "Jalan baru setiap kali",
+      "p": "Tikungan, chicane, dan tikungan tajam tersusun berbeda setiap kali. Drift bersih yang beruntun menaikkan pengali Anda."
+    },
+    {
+      "h": "Dua belas mobil",
+      "p": "Kumpulkan berlian atau capai skor yang diminta, buka mobil, dan pilih cat di garasi. Tidak ada mobil yang lebih cepat dari yang lain: hanya cara Anda mengemudi yang penting."
+    },
+    {
+      "h": "Enam pemandangan, siang, malam, dan hujan",
+      "p": "Dari pesisir yang cerah hingga celah gunung bersalju. Cahaya berubah saat Anda mengemudi dan genangan terbentuk di aspal."
+    }
+  ],
+  "shots": {
+    "autumn": "Drift melewati lembah musim gugur dengan asap ban",
+    "night": "Berkendara malam dengan lampu depan melewati hutan",
+    "garage": "Garasi dengan kedua belas mobil, satu berwarna merah di panggung putar",
+    "snow": "Drift di celah gunung bersalju",
+    "desert": "Tikungan di gurun di antara kaktus",
+    "rain": "Jalan basah dengan genangan saat hujan"
+  },
+  "scene": "Mobil merah drift di tikungan dengan asap ban di belakangnya",
+  "factsTitle": "Yang perlu diketahui",
+  "facts": [
+    [
+      "Harga",
+      "Gratis, dengan iklan video yang dipilih sendiri"
+    ],
+    [
+      "Perangkat",
+      "iPhone dan iPad dengan iOS atau iPadOS 15 atau lebih baru"
+    ],
+    [
+      "Bahasa dalam game",
+      "44, semuanya tersedia offline"
+    ],
+    [
+      "Pembelian dalam aplikasi",
+      "“{adFree}”: beli sekali, tanpa langganan"
+    ],
+    [
+      "Koneksi",
+      "Dapat dimainkan offline; video dan pembelian memerlukan koneksi"
+    ],
+    [
+      "Akun",
+      "Tidak diperlukan"
+    ]
+  ],
+  "support": {
+    "description": "Bantuan dan kontak untuk Driftario: Endless Drift.",
+    "faq": [
+      {
+        "h": "Di mana progres saya disimpan?",
+        "p": [
+          "Hanya di perangkat Anda. Tidak ada akun dan tidak ada salinan pada kami. Jika Anda menghapus aplikasi, progres Anda ikut terhapus. Apakah progres termasuk dalam cadangan perangkat bergantung pada pengaturan Apple Anda."
+        ]
+      },
+      {
+        "h": "Bisakah saya bermain tanpa internet?",
+        "p": [
+          "Ya. Hanya video berhadiah, pembelian “{adFree}”, dan pemulihannya yang memerlukan koneksi."
+        ]
+      },
+      {
+        "h": "Saya sudah menonton video, tetapi hadiahnya tidak ada.",
+        "p": [
+          "Hadiah ditambahkan setelah video ditonton sampai selesai. Jika game tertutup di tengah jalan, hadiah ditambahkan saat game dibuka lagi. Jika masih tidak ada, tulis kepada kami."
+        ]
+      },
+      {
+        "h": "Mengapa tidak ada video yang tersedia?",
+        "p": [
+          "Kadang tidak ada iklan yang sesuai atau koneksi terlalu lemah. Coba lagi beberapa saat kemudian. Berlian dan mobil Anda yang sudah terbuka tidak terpengaruh."
+        ]
+      },
+      {
+        "h": "Apakah saya harus menonton iklan?",
+        "p": [
+          "Tidak. Iklan hanya diputar jika Anda memilihnya, misalnya untuk melanjutkan perjalanan setelah tabrakan atau membuka mobil dan cat tertentu."
+        ]
+      },
+      {
+        "h": "Apa yang saya dapat dengan “{adFree}”?",
+        "p": [
+          "Anda membayar sekali, tanpa langganan. Setelah itu Anda tidak perlu menonton video untuk mobil Ronin, Scoops, dan Interceptor serta cat Emas dan Obsidian, dan tidak akan melihat iklan otomatis jika suatu saat ditambahkan. Skor yang diminta dan harga berlian tetap sama. Setelah tabrakan Anda tetap dapat memilih video untuk melanjutkan perjalanan."
+        ]
+      },
+      {
+        "h": "Bagaimana cara memulihkan pembelian saya?",
+        "p": [
+          "Di dalam game, buka “{settings}” lalu ketuk “{restore}”. Gunakan akun Apple yang Anda pakai saat membeli. Apple menangani pembayaran dan pengembalian dana."
+        ]
+      },
+      {
+        "h": "Mengapa game menanyakan usia saya?",
+        "p": [
+          "Agar iklan sesuai dengan usia Anda. Angkanya tetap di perangkat Anda. Usia tidak dapat diubah di dalam game; Anda hanya dapat memasukkannya lagi dengan menghapus aplikasi, yang juga menghapus progres Anda."
+        ]
+      },
+      {
+        "h": "Bagaimana cara mengubah pilihan saya tentang iklan?",
+        "p": [
+          "Di dalam game, buka “{settings}” lalu “{adPrivacy}”. Opsi ini muncul di tempat yang mewajibkan pilihan seperti itu. Ubah izin pelacakan di pengaturan iOS pada “{iosPrivacy}”, “{iosTracking}”."
+        ]
+      },
+      {
+        "h": "Bagaimana cara menghapus data saya?",
+        "p": [
+          "Hapus aplikasi untuk menghilangkan progres dan pengaturan dari perangkat. [Kebijakan privasi](privacy) menjelaskan apa yang dapat Anda lakukan dengan data yang diproses Unity, Google, RevenueCat, dan Apple."
+        ]
+      }
+    ],
+    "details": [
+      "Model perangkat, misalnya iPhone 14",
+      "Versi iOS atau iPadOS",
+      "Versi game, tertera paling bawah di pengaturan"
+    ]
+  },
+  "privacy": {
+    "description": "Kebijakan privasi game Driftario: Endless Drift di iPhone dan iPad.",
+    "intro": "Kebijakan ini menjelaskan data apa yang diproses saat Anda memakai Driftario: Endless Drift di iPhone dan iPad.",
+    "short": [
+      "Anda tidak memerlukan akun dan tidak perlu mendaftar.",
+      "Skor, progres, pengaturan, dan usia yang Anda masukkan tetap di perangkat Anda.",
+      "Iklan berasal dari Unity dan hanya diputar jika Anda memilihnya. Untuk itu Unity memproses data, juga saat iklan dimuat lebih dulu.",
+      "Apple menangani pembelian opsional. RevenueCat memeriksanya dengan pengenal acak.",
+      "Jika diwajibkan hukum, Anda ditanya lebih dulu, dan Anda dapat mengubah pilihan kapan saja. Di bawah 16 tahun tidak ada iklan yang dipersonalisasi."
+    ],
+    "sections": [
+      {
+        "h": "Data yang disimpan di perangkat Anda",
+        "p": [
+          "Rekor, progres, mobil dan cat yang terbuka, berlian, tugas harian, pengaturan, dan usia yang Anda masukkan hanya disimpan di perangkat Anda. Data itu tidak dikirim kepada kami dan kami tidak dapat mengaksesnya. Penyimpanan ini diperlukan untuk menyediakan game (Pasal 6(1)(b) GDPR, Pasal 25(2) No. 2 undang-undang Jerman TDDDG).",
+          "Data tetap ada sampai Anda menghapus aplikasi. Jika Anda mencadangkan perangkat, cadangannya dapat berisi salinan; Anda mengelola cadangan ini melalui Apple."
+        ]
+      },
+      {
+        "h": "Usia Anda",
+        "p": [
+          "Saat pertama kali dibuka, game menanyakan usia Anda satu kali agar iklan sesuai. Angkanya tetap di perangkat Anda. Layanan iklan hanya mengetahui apakah iklan harus cocok untuk anak-anak.",
+          "Jika Anda berusia di bawah 16 tahun, game tidak menampilkan pesan persetujuan maupun pertanyaan pelacakan dari Apple. Di Wilayah Ekonomi Eropa, Inggris Raya, dan Swiss Anda tidak menerima iklan sama sekali. Di tempat lain iklan ditandai cocok untuk anak-anak dan tidak dipersonalisasi, dan penjualan data Anda ditolak. Dasar hukumnya adalah kepentingan sah kami untuk melindungi anak di bawah umur (Pasal 6(1)(f) GDPR).",
+          "Jika diwajibkan hukum, misalnya di beberapa negara bagian AS, mulai iOS 26.2 game juga menanyakan rentang usia Anda kepada Apple. Rentang itu hanya dapat menempatkan Anda di kelompok yang lebih muda. Kami tidak menyimpannya dan tidak meneruskannya."
+        ]
+      },
+      {
+        "h": "Iklan melalui Unity",
+        "p": [
+          "Iklan adalah video yang Anda putar sendiri untuk mendapat hadiah. Game memakai Unity LevelPlay (ironSource) untuk memilihnya dan Unity Ads untuk menampilkannya. Agar siap, video dimuat lebih dulu. Penyedianya adalah Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, Amerika Serikat. Kontak di Uni Eropa adalah Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, Denmark.",
+          "Saat memuat dan menampilkan iklan, Unity dapat memproses data berikut:",
+          [
+            "Alamat IP dan perkiraan lokasi yang diperoleh darinya",
+            "Pengenal perangkat dan aplikasi; pengenal iklan Apple (IDFA) hanya jika Anda mengizinkan pelacakan",
+            "Iklan yang ditampilkan dan cara penggunaannya",
+            "Interaksi dengan aplikasi, seperti saat dibuka dan video yang ditonton",
+            "Data kerusakan, kinerja, dan diagnostik lainnya"
+          ],
+          "Unity memakai data ini untuk memilih, menampilkan, dan mengukur iklan, membatasi frekuensinya, mencegah penipuan, dan meningkatkan layanannya. Unity sendiri bertanggung jawab atas pemrosesan ini. Kami hanya melihat statistik gabungan, misalnya jumlah iklan yang ditampilkan dan pendapatannya.",
+          "Game juga berisi perangkat lunak dari jaringan iklan Google AdMob, Liftoff Monetize, dan Moloco. Perangkat lunak itu dimatikan dan tidak menampilkan iklan. Kami akan memperbarui kebijakan ini sebelum hal itu berubah.",
+          "Informasi lebih lanjut: [kebijakan privasi Unity](unity)."
+        ]
+      },
+      {
+        "h": "Persetujuan untuk iklan",
+        "p": [
+          "Saat game dimulai, User Messaging Platform (UMP) dari Google memeriksa apakah persetujuan Anda diperlukan. Untuk itu dibuat koneksi ke Google; pilihan Anda disimpan di perangkat Anda. Ini diperlukan untuk memperoleh dan mematuhi persetujuan yang diwajibkan hukum (Pasal 6(1)(c) dan (f) GDPR, Pasal 25(2) No. 2 TDDDG).",
+          "Di tempat yang memerlukan persetujuan, terutama di Wilayah Ekonomi Eropa, Inggris Raya, dan Swiss, pesan dari Google muncul sebelum iklan pertama diminta. Pesan itu menyebutkan tujuan dan perusahaan yang terlibat. Pilihan Anda diteruskan ke Unity. Tanpa persetujuan Anda atau setelah ditarik, tidak ada iklan yang dimuat di sana. Game tetap dapat dimainkan.",
+          "Di negara-negara ini persetujuan Anda menjadi dasar hukum untuk semua iklan dan akses ke perangkat Anda (Pasal 6(1)(a) GDPR, Pasal 25(1) TDDDG). Di tempat lain kami mengandalkan kepentingan sah kami untuk membiayai game gratis dan mencegah penyalahgunaan (Pasal 6(1)(f) GDPR).",
+          "Di negara bagian AS yang memberikan hak ini, Anda dapat menolak penjualan atau pembagian data Anda dan iklan bertarget di tempat yang sama dalam game. Penolakan Anda diteruskan ke Unity.",
+          "Pesan persetujuan disediakan oleh Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlandia. Untuk itu Google dapat memproses alamat IP dan detail perangkat Anda; [kebijakan privasi Google](google) berlaku."
+        ]
+      },
+      {
+        "h": "Izin pelacakan Apple",
+        "p": [
+          "Jika game meminta izin pelacakan melalui jendela sistem Apple (App Tracking Transparency), Anda memutuskan apakah pengenal iklan boleh dipakai. Tanpa izin, game tidak menerimanya. Anda dapat bermain dalam kedua keadaan."
+        ]
+      },
+      {
+        "h": "Mengubah atau menarik pilihan Anda",
+        "p": [
+          "Anda dapat mengubah pilihan kapan saja untuk selanjutnya:",
+          [
+            "Di dalam game: “{settings}”, lalu “{adPrivacy}”. Opsi ini muncul di tempat yang mewajibkan pilihan seperti itu.",
+            "Di perangkat: pengaturan iOS, “{iosPrivacy}”, “{iosTracking}”.",
+            "Di iklan Unity: melalui ikon privasi pada iklan."
+          ],
+          "Pemrosesan sebelum penarikan tetap sah. Game juga dapat dimainkan tanpa persetujuan."
+        ]
+      },
+      {
+        "h": "Pembelian “{adFree}”",
+        "p": [
+          "Pembelian bersifat opsional. Apple menangani pembayaran; kami tidak menerima nama, alamat email, atau detail pembayaran Anda.",
+          "Untuk mengenali dan memulihkan pembelian, game memakai RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, Amerika Serikat. RevenueCat memproses data atas nama kami (Pasal 28 GDPR). Game menghubungi RevenueCat setiap kali dibuka, meskipun Anda tidak membeli apa pun. Data berikut diproses:",
+          [
+            "Pengenal acak yang tidak berisi nama atau alamat email Anda",
+            "Tanda terima pembelian Apple dan riwayat pembelian di game ini",
+            "Alamat IP, jenis perangkat, sistem operasi, dan versi game",
+            "Waktu kontak terakhir"
+          ],
+          "Dasar hukumnya adalah pelaksanaan kontrak pembelian dan penyediaan fungsi pembelian (Pasal 6(1)(b) GDPR, Pasal 25(2) No. 2 TDDDG). Informasi lebih lanjut: [kebijakan privasi RevenueCat](revenuecat)."
+        ]
+      },
+      {
+        "h": "Transfer ke negara di luar Uni Eropa",
+        "p": [
+          "Unity dan RevenueCat juga memproses data di luar Wilayah Ekonomi Eropa, terutama di Amerika Serikat, dan Unity juga di Israel. Keduanya mengandalkan klausul kontrak standar Komisi Eropa (Pasal 46 GDPR). Untuk Israel ada keputusan kecukupan dari Komisi (Pasal 45 GDPR).",
+          "Google juga dapat memproses data di Amerika Serikat. Google LLC tersertifikasi dalam EU-U.S. Data Privacy Framework, yang untuknya Komisi telah mengeluarkan keputusan kecukupan."
+        ]
+      },
+      {
+        "h": "Berapa lama data disimpan",
+        "p": [
+          "Data di perangkat Anda tetap ada sampai Anda menghapus aplikasi. Unity menentukan berapa lama data iklan disimpan; menurut Unity, pengenal perangkat dan alamat IP dapat disimpan hingga 24 bulan untuk penagihan dan pencegahan penipuan. Untuk Google, lihat [cara Google menyimpan data](retention). RevenueCat menyimpan data pembelian selama diperlukan untuk mengenali dan memulihkan pembelian."
+        ]
+      },
+      {
+        "h": "Unduhan melalui App Store",
+        "p": [
+          "Apple bertanggung jawab atas pemrosesan data saat Anda mengunduh game; [kebijakan privasi Apple](apple) berlaku. Apple memberi kami angka gabungan tentang unduhan dan penggunaan. Jika di perangkat Anda telah menyetujui berbagi analitik dengan pengembang aplikasi, kami juga dapat menerima laporan kerusakan. Laporan itu tidak mengungkap identitas Anda kepada kami."
+        ]
+      },
+      {
+        "h": "Anak-anak",
+        "p": [
+          "Game ini tidak ditawarkan dalam kategori anak-anak di App Store. Untuk pemain di bawah 16 tahun berlaku perlindungan yang dijelaskan dalam “Usia Anda”. Orang tua dan wali dapat menulis kepada kami kapan saja."
+        ]
+      }
+    ],
+    "rightsNote": "Kami tidak memiliki akses ke data di perangkat Anda dan tidak dapat mengaitkan data iklan yang diproses Unity dan Google dengan Anda. Untuk data ini, hubungi juga perusahaan tersebut secara langsung; Unity dapat dihubungi di DPO@unity3d.com.",
+    "changes": {
+      "h": "Perubahan",
+      "p": [
+        "Kami memperbarui kebijakan ini saat fungsi game atau ketentuan hukum berubah. Versi yang diterbitkan di sini yang berlaku."
+      ]
+    }
+  }
+}

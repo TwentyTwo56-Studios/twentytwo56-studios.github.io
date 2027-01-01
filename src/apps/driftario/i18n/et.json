@@ -1,0 +1,248 @@
+{
+  "tagline": "Hoia vasakul, hoia paremal, lase lahti.",
+  "teaser": "Lõputu tee, millel on kõige parem sõita külg ees. Driftario on ühe pöidla driftimäng.",
+  "description": "Driftario: Endless Drift on ühe pöidlaga mängitav driftimäng iPhone’ile ja iPadile: kaksteist autot, kuus maastikku ja muutlik ilm.",
+  "features": [
+    {
+      "h": "Ühest pöidlast piisab",
+      "p": "Hoia ekraani vasakut või paremat poolt ja auto läheb külglibisemisse. Lase lahti ja see sirgestub. Ülejäänu on ajastus."
+    },
+    {
+      "h": "Igal sõidul uus tee",
+      "p": "Kurvid, šikaanid ja juuksenõelad järgnevad iga kord teisiti. Puhtad driftid järjest suurendavad sinu kordajat."
+    },
+    {
+      "h": "Kaksteist autot",
+      "p": "Kogu teemante või saavuta vajalik punktisumma, ava autosid ja vali garaažis värv. Ükski auto pole teisest kiirem: loeb vaid sinu sõit."
+    },
+    {
+      "h": "Kuus maastikku, päev, öö ja vihm",
+      "p": "Heledast rannikust lumise mäekuruni. Sõidu ajal muutub valgus ja asfaldile tekivad lombid."
+    }
+  ],
+  "shots": {
+    "autumn": "Drift läbi sügisese oru, rehvid suitsemas",
+    "night": "Öine sõit tulede valgel läbi metsa",
+    "garage": "Garaaž kõigi kaheteistkümne autoga, punane pöörleval alusel",
+    "snow": "Drift lumisel mäekurul",
+    "desert": "Kurv kõrbes kaktuste vahel",
+    "rain": "Märg tee lompidega vihmas"
+  },
+  "scene": "Punane auto driftib läbi kurvi, rehvisuits taga",
+  "factsTitle": "Hea teada",
+  "facts": [
+    [
+      "Hind",
+      "Tasuta, vabatahtlike videoreklaamidega"
+    ],
+    [
+      "Seadmed",
+      "iPhone ja iPad, iOS või iPadOS 15 või uuem"
+    ],
+    [
+      "Mängu keeled",
+      "44, kõik saadaval ilma ühenduseta"
+    ],
+    [
+      "Rakendusesisene ost",
+      "„{adFree}“: ühekordne ost, tellimust pole"
+    ],
+    [
+      "Ühendus",
+      "Mängitav ilma ühenduseta; videod ja ostud vajavad ühendust"
+    ],
+    [
+      "Konto",
+      "Pole vaja"
+    ]
+  ],
+  "support": {
+    "description": "Abi ja kontakt mängu Driftario: Endless Drift jaoks.",
+    "faq": [
+      {
+        "h": "Kuhu minu edenemine salvestatakse?",
+        "p": [
+          "Ainult sinu seadmesse. Kontot ega koopiat meie juures pole. Kui kustutad rakenduse, kustub ka sinu edenemine. Kas see sisaldub seadme varukoopias, sõltub sinu Apple’i seadetest."
+        ]
+      },
+      {
+        "h": "Kas saan mängida ilma internetiühenduseta?",
+        "p": [
+          "Jah. Ühendust vajavad ainult auhinnavideod, „{adFree}“ ost ja selle taastamine."
+        ]
+      },
+      {
+        "h": "Vaatasin videot, aga auhind puudub.",
+        "p": [
+          "Auhind lisatakse, kui video on lõpuni vaadatud. Kui mäng vahepeal suleti, lisatakse see järgmisel käivitamisel. Kui see ikka puudub, kirjuta meile."
+        ]
+      },
+      {
+        "h": "Miks pole ühtegi videot saadaval?",
+        "p": [
+          "Mõnikord pole sobivat reklaami või on ühendus liiga nõrk. Proovi veidi hiljem uuesti. Sinu teemante ja avatud autosid see ei mõjuta."
+        ]
+      },
+      {
+        "h": "Kas pean reklaame vaatama?",
+        "p": [
+          "Ei. Reklaam esitatakse ainult siis, kui selle ise valid, näiteks et jätkata sõitu pärast avariid või avada teatud autosid ja värve."
+        ]
+      },
+      {
+        "h": "Mida annab „{adFree}“?",
+        "p": [
+          "Maksad üks kord, tellimust pole. Seejärel ei vaja sa enam videoid autode Ronin, Scoops ja Interceptor ega kuld- ja obsidiaanvärvi jaoks ning ei näeks automaatseid reklaame ka siis, kui need kunagi kasutusele võetaks. Nõutavad punktid ja teemandihinnad jäävad samaks. Pärast avariid võid endiselt valida video, et sõitu jätkata."
+        ]
+      },
+      {
+        "h": "Kuidas oma ostu taastada?",
+        "p": [
+          "Ava mängus „{settings}“ ja puuduta „{restore}“. Kasuta Apple’i kontot, millega ostsid. Makse ja tagasimaksetega tegeleb Apple."
+        ]
+      },
+      {
+        "h": "Miks mäng küsib minu vanust?",
+        "p": [
+          "Et reklaamid sobiksid sinu vanusega. Arv jääb sinu seadmesse. Vanust ei saa mängus muuta; uuesti saad selle sisestada vaid rakenduse kustutamisel, kuid siis kustub ka sinu edenemine."
+        ]
+      },
+      {
+        "h": "Kuidas muudan oma reklaamivalikut?",
+        "p": [
+          "Ava mängus „{settings}“ ja seejärel „{adPrivacy}“. Kirje ilmub kõikjal, kus selline valik on nõutav. Jälgimisluba muudad iOS-i seadetes jaotises „{iosPrivacy}“, „{iosTracking}“."
+        ]
+      },
+      {
+        "h": "Kuidas kustutan oma andmed?",
+        "p": [
+          "Kustuta rakendus, et eemaldada seadmest edenemine ja seaded. [Privaatsuspoliitika](privacy) selgitab, mida teha andmetega, mida töötlevad Unity, Google, RevenueCat ja Apple."
+        ]
+      }
+    ],
+    "details": [
+      "Seadme mudel, näiteks iPhone 14",
+      "iOS-i või iPadOS-i versioon",
+      "Mängu versioon, kuvatakse seadete allosas"
+    ]
+  },
+  "privacy": {
+    "description": "Mängu Driftario: Endless Drift privaatsuspoliitika iPhone’is ja iPadis.",
+    "intro": "See poliitika selgitab, milliseid andmeid töödeldakse, kui mängid mängu Driftario: Endless Drift iPhone’is ja iPadis.",
+    "short": [
+      "Sa ei vaja kontot ega pea registreeruma.",
+      "Punktid, edenemine, seaded ja sisestatud vanus jäävad sinu seadmesse.",
+      "Reklaamid tulevad Unitylt ja neid esitatakse ainult siis, kui need valid. Unity töötleb selleks andmeid, ka siis, kui reklaam laaditakse ette.",
+      "Vabatahtliku ostuga tegeleb Apple. RevenueCat kontrollib seda juhusliku tunnuse all.",
+      "Kus seadus seda nõuab, küsitakse sinult enne ja võid oma valikut igal ajal muuta. Alla 16-aastastele isikupärastatud reklaame ei näidata."
+    ],
+    "sections": [
+      {
+        "h": "Sinu seadmesse salvestatud andmed",
+        "p": [
+          "Rekordid, edenemine, avatud autod ja värvid, teemandid, päevaülesanded, seaded ja sisestatud vanus salvestatakse ainult sinu seadmesse. Neid ei edastata meile ja me ei pääse neile ligi. Salvestamine on vajalik mängu pakkumiseks (GDPR art 6 lg 1 p b, Saksa TDDDG § 25 lg 2 nr 2).",
+          "Andmed säilivad, kuni kustutad rakenduse. Kui teed seadmest varukoopiaid, võib neis olla koopia; neid haldad Apple’i kaudu."
+        ]
+      },
+      {
+        "h": "Sinu vanus",
+        "p": [
+          "Esimesel käivitamisel küsib mäng üks kord sinu vanust, et reklaamid sellega sobiksid. Arv jääb sinu seadmesse. Reklaamiteenus saab teada vaid seda, kas reklaamid peavad lastele sobima.",
+          "Kui oled alla 16-aastane, ei näita mäng ei nõusolekuteadet ega Apple’i jälgimisküsimust. Euroopa Majanduspiirkonnas, Ühendkuningriigis ja Šveitsis ei saa sa siis üldse reklaame. Mujal märgitakse reklaamid lastele sobivaks ega isikupärastata ning sinu andmete müük keelatakse. Õiguslik alus on meie õigustatud huvi kaitsta alaealisi (GDPR art 6 lg 1 p f).",
+          "Kus seadus seda nõuab, näiteks mõnes USA osariigis, küsib mäng alates iOS 26.2-st Apple’ilt ka sinu vanusevahemikku. See saab sind paigutada ainult nooremasse rühma. Me ei salvesta seda ega anna edasi."
+        ]
+      },
+      {
+        "h": "Reklaamid Unity kaudu",
+        "p": [
+          "Reklaamid on videod, mille käivitad ise tasu eest. Mäng kasutab nende valimiseks Unity LevelPlayd (ironSource) ja edastamiseks Unity Adsi. Et video oleks valmis, laaditakse see ette. Teenusepakkuja on Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. Kontakt EL-is on Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kopenhaagen, Taani.",
+          "Reklaamide laadimisel ja näitamisel võib Unity töödelda järgmisi andmeid:",
+          [
+            "IP-aadress ja sellest tuletatud ligikaudne asukoht",
+            "seadme ja rakenduse tunnused; Apple’i reklaamitunnus (IDFA) ainult siis, kui oled jälgimise lubanud",
+            "näidatud reklaamid ja nende kasutamine",
+            "tegevused rakenduses, näiteks käivitamised ja vaadatud videod",
+            "krahhi-, jõudlus- ja muud diagnostikaandmed"
+          ],
+          "Unity kasutab neid andmeid reklaamide valimiseks, edastamiseks ja mõõtmiseks, nende sageduse piiramiseks, pettuste ennetamiseks ja oma teenuste täiustamiseks. Selle töötlemise eest vastutab Unity ise. Meie näeme ainult koondstatistikat, näiteks näidatud reklaamide arvu ja tulu.",
+          "Mäng sisaldab ka reklaamivõrgustike Google AdMob, Liftoff Monetize ja Moloco tarkvara. See on välja lülitatud ega edasta reklaame. Enne kui see muutub, uuendame seda poliitikat.",
+          "Lisateave: [Unity privaatsuspoliitika](unity)."
+        ]
+      },
+      {
+        "h": "Nõusolek reklaamideks",
+        "p": [
+          "Mängu käivitamisel kontrollib Google’i User Messaging Platform (UMP), kas sinu nõusolek on vajalik. Selleks luuakse ühendus Google’iga; sinu valik salvestatakse sinu seadmesse. See on vajalik, et saada seadusega nõutud nõusolek ja sellest kinni pidada (GDPR art 6 lg 1 p c ja f, TDDDG § 25 lg 2 nr 2).",
+          "Kus nõusolek on vajalik, eelkõige Euroopa Majanduspiirkonnas, Ühendkuningriigis ja Šveitsis, ilmub enne esimese reklaami päringut Google’i teade. Selles on nimetatud eesmärgid ja osalevad ettevõtted. Sinu valik edastatakse Unityle. Ilma sinu nõusolekuta või pärast selle tagasivõtmist seal reklaame ei laadita. Mäng jääb mängitavaks.",
+          "Nendes riikides on sinu nõusolek õiguslik alus kõigile reklaamidele ja juurdepääsule sinu seadmele (GDPR art 6 lg 1 p a, TDDDG § 25 lg 1). Mujal tugineme oma õigustatud huvile rahastada tasuta mängu ja ennetada kuritarvitusi (GDPR art 6 lg 1 p f).",
+          "USA osariikides, mis selle õiguse annavad, võid mängu samas kohas keelata oma andmete müügi või jagamise ja suunatud reklaami. Sinu keeld edastatakse Unityle.",
+          "Nõusolekuteate esitab Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Iirimaa. Google võib selleks töödelda sinu IP-aadressi ja seadme andmeid; kehtivad [Google’i privaatsusreeglid](google)."
+        ]
+      },
+      {
+        "h": "Apple’i jälgimisluba",
+        "p": [
+          "Kui mäng küsib Apple’i süsteemiakna (App Tracking Transparency) kaudu luba jälgimiseks, otsustad sina, kas reklaamitunnust tohib kasutada. Ilma loata mäng seda ei saa. Mängida saad mõlemal juhul."
+        ]
+      },
+      {
+        "h": "Valiku muutmine või tagasivõtmine",
+        "p": [
+          "Võid oma valikut igal ajal edasiulatuvalt muuta:",
+          [
+            "Mängus: „{settings}“, seejärel „{adPrivacy}“. Kirje ilmub kõikjal, kus selline valik on nõutav.",
+            "Seadmes: iOS-i seaded, „{iosPrivacy}“, „{iosTracking}“.",
+            "Unity reklaamis: reklaami privaatsusikooni kaudu."
+          ],
+          "Enne tagasivõtmist toimunud töötlemine jääb seaduslikuks. Mängu saab mängida ka nõusolekuta."
+        ]
+      },
+      {
+        "h": "„{adFree}“ ost",
+        "p": [
+          "Ost on vabatahtlik. Maksega tegeleb Apple; me ei saa sinu nime, e-posti aadressi ega makseandmeid.",
+          "Ostu tuvastamiseks ja taastamiseks kasutab mäng teenust RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA. RevenueCat töötleb andmeid meie nimel (GDPR art 28). Mäng võtab RevenueCatiga ühendust igal käivitamisel, ka siis, kui sa pole midagi ostnud. Töödeldakse järgmisi andmeid:",
+          [
+            "juhuslik tunnus, mis ei sisalda sinu nime ega e-posti aadressi",
+            "Apple’i ostukviitung ja selle mängu ostuajalugu",
+            "IP-aadress, seadme tüüp, operatsioonisüsteem ja mängu versioon",
+            "viimase ühenduse aeg"
+          ],
+          "Õiguslik alus on ostulepingu täitmine ja ostufunktsiooni pakkumine (GDPR art 6 lg 1 p b, TDDDG § 25 lg 2 nr 2). Lisateave: [RevenueCati privaatsuspoliitika](revenuecat)."
+        ]
+      },
+      {
+        "h": "Edastamine riikidesse väljaspool EL-i",
+        "p": [
+          "Unity ja RevenueCat töötlevad andmeid ka väljaspool Euroopa Majanduspiirkonda, eelkõige USA-s, Unity ka Iisraelis. Mõlemad tuginevad Euroopa Komisjoni lepingu tüüptingimustele (GDPR art 46). Iisraeli kohta on olemas komisjoni kaitse piisavuse otsus (GDPR art 45).",
+          "Ka Google võib andmeid USA-s töödelda. Google LLC on sertifitseeritud EU-U.S. Data Privacy Frameworki alusel, mille kohta komisjon on vastu võtnud kaitse piisavuse otsuse."
+        ]
+      },
+      {
+        "h": "Kui kaua andmeid säilitatakse",
+        "p": [
+          "Andmed sinu seadmes säilivad, kuni kustutad rakenduse. Reklaamiandmete säilitamise kestuse määrab Unity; Unity sõnul võidakse seadmetunnuseid ja IP-aadresse säilitada arvelduse ja pettuste ennetamise jaoks kuni 24 kuud. Google’i kohta vaata [kuidas Google andmeid säilitab](retention). RevenueCat säilitab ostuandmeid nii kaua, kui neid on vaja ostude tuvastamiseks ja taastamiseks."
+        ]
+      },
+      {
+        "h": "Allalaadimine App Store’ist",
+        "p": [
+          "Andmetöötluse eest mängu allalaadimisel vastutab Apple; kehtib [Apple’i privaatsuspoliitika](apple). Apple annab meile koondarve allalaadimiste ja kasutuse kohta. Kui oled oma seadmes nõustunud analüütikat arendajatega jagama, võime saada ka krahhiaruandeid. Need ei võimalda meil sind tuvastada."
+        ]
+      },
+      {
+        "h": "Lapsed",
+        "p": [
+          "Mängu ei pakuta App Store’i lastekategoorias. Alla 16-aastastele mängijatele kehtib jaotises „Sinu vanus“ kirjeldatud kaitse. Vanemad ja eestkostjad võivad meile igal ajal kirjutada."
+        ]
+      }
+    ],
+    "rightsNote": "Me ei pääse ligi sinu seadmes olevatele andmetele ega saa Unity ja Google’i töödeldavaid reklaamiandmeid sinuga seostada. Nende andmete asjus pöördu ka otse nende ettevõtete poole; Unityga saad ühendust aadressil DPO@unity3d.com.",
+    "changes": {
+      "h": "Muudatused",
+      "p": [
+        "Uuendame seda poliitikat, kui muutuvad mängu funktsioonid või õiguslikud nõuded. Kehtib siin avaldatud versioon."
+      ]
+    }
+  }
+}

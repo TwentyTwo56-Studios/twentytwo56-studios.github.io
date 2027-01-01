@@ -1,45 +1,248 @@
 {
   "tagline": "Links halten, rechts halten, loslassen.",
   "teaser": "Eine endlose Straße, die man am besten quer fährt. Driftario ist ein Driftspiel für einen Daumen.",
-  "description": "Driftario: Endless Drift ist ein Driftspiel für einen Daumen auf iPhone und iPad, mit dreizehn Autos, sechs Landschaften und wechselndem Wetter.",
+  "description": "Driftario: Endless Drift ist ein Driftspiel für einen Daumen auf iPhone und iPad, mit zwölf Autos, sechs Landschaften und wechselndem Wetter.",
   "features": [
-    { "h": "Ein Daumen genügt", "p": "Halte die linke oder rechte Hälfte des Bildschirms und der Wagen rutscht. Lass los und er fängt sich. Der Rest ist Timing." },
-    { "h": "Jede Fahrt eine neue Straße", "p": "Kurven, Schikanen und Haarnadeln reihen sich jedes Mal anders aneinander. Saubere Drifts in Folge erhöhen deinen Multiplikator." },
-    { "h": "Dreizehn Autos", "p": "Sammle Diamanten, schalte Autos frei und wähle in der Garage deinen Lack. Kein Wagen ist schneller als ein anderer: Es zählt nur, wie du fährst." },
-    { "h": "Sechs Landschaften, Tag, Nacht und Regen", "p": "Von der hellen Küste bis zum Schneepass. Während der Fahrt wechselt das Licht, und auf dem Asphalt bilden sich Pfützen." }
+    {
+      "h": "Ein Daumen genügt",
+      "p": "Halte die linke oder rechte Hälfte des Bildschirms und der Wagen rutscht. Lass los und er fängt sich. Der Rest ist Timing."
+    },
+    {
+      "h": "Jede Fahrt eine neue Straße",
+      "p": "Kurven, Schikanen und Haarnadeln reihen sich jedes Mal anders aneinander. Saubere Drifts in Folge erhöhen deinen Multiplikator."
+    },
+    {
+      "h": "Zwölf Autos",
+      "p": "Sammle Diamanten oder erreiche die nötige Punktzahl, schalte Autos frei und wähle in der Garage deinen Lack. Kein Wagen ist schneller als ein anderer: Es zählt nur, wie du fährst."
+    },
+    {
+      "h": "Sechs Landschaften, Tag, Nacht und Regen",
+      "p": "Von der hellen Küste bis zum Schneepass. Während der Fahrt wechselt das Licht, und auf dem Asphalt bilden sich Pfützen."
+    }
   ],
-  "shots": { "autumn": "Drift durch ein Herbsttal mit Reifenrauch", "night": "Nachtfahrt mit Scheinwerfern durch einen Wald", "garage": "Garage mit weißem Rallyewagen auf der Drehscheibe", "snow": "Drift auf einem verschneiten Pass", "desert": "Kurve in der Wüste zwischen Kakteen", "rain": "Nasse Straße mit Pfützen im Regen" },
+  "shots": {
+    "autumn": "Drift durch ein Herbsttal mit Reifenrauch",
+    "night": "Nachtfahrt mit Scheinwerfern durch einen Wald",
+    "garage": "Garage mit allen zwölf Autos, ein rotes steht auf der Drehscheibe",
+    "snow": "Drift auf einem verschneiten Pass",
+    "desert": "Kurve in der Wüste zwischen Kakteen",
+    "rain": "Nasse Straße mit Pfützen im Regen"
+  },
   "scene": "Rotes Auto driftet durch eine Kurve, dahinter Reifenrauch",
   "factsTitle": "Gut zu wissen",
-  "facts": [ ["Preis", "Kostenlos, mit Werbung"], ["Geräte", "iPhone und iPad ab iOS oder iPadOS 15"], ["Sprachen im Spiel", "Englisch und Deutsch"], ["Verbindung", "Offline spielbar, nur Werbung braucht eine Verbindung"], ["Konto", "Nicht nötig"] ],
+  "facts": [
+    [
+      "Preis",
+      "Kostenlos, mit freiwilliger Videowerbung"
+    ],
+    [
+      "Geräte",
+      "iPhone und iPad ab iOS oder iPadOS 15"
+    ],
+    [
+      "Sprachen im Spiel",
+      "44, alle offline verfügbar"
+    ],
+    [
+      "In-App-Kauf",
+      "„{adFree}“: einmaliger Kauf, kein Abo"
+    ],
+    [
+      "Verbindung",
+      "Offline spielbar; Videos und Käufe brauchen eine Verbindung"
+    ],
+    [
+      "Konto",
+      "Nicht nötig"
+    ]
+  ],
   "support": {
     "description": "Hilfe und Kontakt zu Driftario: Endless Drift.",
     "faq": [
-      { "h": "Wo wird mein Spielstand gespeichert?", "p": ["Nur auf deinem Gerät. Es gibt kein Konto und keine Kopie bei uns. Wenn du die App löschst, ist auch dein Spielstand gelöscht. Ob er in einem Geräte-Backup enthalten ist, hängt von deinen Apple-Einstellungen ab."] },
-      { "h": "Kann ich ohne Internetverbindung spielen?", "p": ["Ja. Nur Werbung braucht eine Verbindung, auch die Videos, die du für eine Belohnung ansehen kannst."] },
-      { "h": "Ich habe ein Video angesehen, aber die Belohnung fehlt.", "p": ["Die Belohnung kommt dazu, sobald das Video bis zum Ende gelaufen ist. Wurde das Spiel zwischendurch beendet, wird sie beim nächsten Start gutgeschrieben. Fehlt sie dann immer noch, schreib uns."] },
-      { "h": "Warum ist kein Video verfügbar?", "p": ["Manchmal gibt es gerade keine passende Werbung oder die Verbindung ist zu schwach. Versuche es etwas später noch einmal. Deine Diamanten und freigeschalteten Autos sind davon nicht betroffen."] },
-      { "h": "Wie ändere ich meine Auswahl zur Werbung?", "p": ["Öffne im Spiel „Einstellungen“ und dann „Datenschutzoptionen für Werbung“. Der Eintrag erscheint überall dort, wo eine solche Auswahl vorgeschrieben ist. Die Tracking-Erlaubnis änderst du in den iOS-Einstellungen unter „Datenschutz & Sicherheit“, „Tracking“."] },
-      { "h": "Wie lösche ich meine Daten?", "p": ["Lösche die App, um Spielstand und Einstellungen vom Gerät zu entfernen. Wie du mit Daten umgehst, die Google verarbeitet, steht in der [Datenschutzerklärung](privacy)."] }
+      {
+        "h": "Wo wird mein Spielstand gespeichert?",
+        "p": [
+          "Nur auf deinem Gerät. Es gibt kein Konto und keine Kopie bei uns. Wenn du die App löschst, ist auch dein Spielstand gelöscht. Ob er in einem Geräte-Backup enthalten ist, hängt von deinen Apple-Einstellungen ab."
+        ]
+      },
+      {
+        "h": "Kann ich ohne Internetverbindung spielen?",
+        "p": [
+          "Ja. Nur Videos gegen eine Belohnung, der Kauf von „{adFree}“ und dessen Wiederherstellung brauchen eine Verbindung."
+        ]
+      },
+      {
+        "h": "Ich habe ein Video angesehen, aber die Belohnung fehlt.",
+        "p": [
+          "Die Belohnung kommt dazu, sobald das Video bis zum Ende gelaufen ist. Wurde das Spiel zwischendurch beendet, wird sie beim nächsten Start gutgeschrieben. Fehlt sie dann immer noch, schreib uns."
+        ]
+      },
+      {
+        "h": "Warum ist kein Video verfügbar?",
+        "p": [
+          "Manchmal gibt es gerade keine passende Werbung oder die Verbindung ist zu schwach. Versuche es etwas später noch einmal. Deine Diamanten und freigeschalteten Autos sind davon nicht betroffen."
+        ]
+      },
+      {
+        "h": "Muss ich Werbung ansehen?",
+        "p": [
+          "Nein. Werbung läuft nur, wenn du sie selbst auswählst, zum Beispiel um eine Fahrt nach einem Unfall fortzusetzen oder bestimmte Autos und Lacke freizuschalten."
+        ]
+      },
+      {
+        "h": "Was bekomme ich mit „{adFree}“?",
+        "p": [
+          "Du zahlst einmal, es gibt kein Abo. Danach brauchst du keine Videos mehr für die Autos Ronin, Scoops und Interceptor und für die Lacke Gold und Obsidian. Automatische Werbung würdest du auch dann nicht sehen, wenn sie eines Tages eingeführt wird. Nötige Punktzahlen und Diamantpreise bleiben gleich. Nach einem Unfall kannst du weiterhin ein Video wählen, um die Fahrt fortzusetzen."
+        ]
+      },
+      {
+        "h": "Wie stelle ich meinen Kauf wieder her?",
+        "p": [
+          "Öffne im Spiel „{settings}“ und tippe auf „{restore}“. Verwende den Apple Account, mit dem du gekauft hast. Zahlung und Erstattungen übernimmt Apple."
+        ]
+      },
+      {
+        "h": "Warum fragt das Spiel nach meinem Alter?",
+        "p": [
+          "Damit die Werbung zu deinem Alter passt. Die Zahl bleibt auf deinem Gerät. Im Spiel lässt sich das Alter nicht ändern; neu eingeben kannst du es nur, wenn du die App löschst, und damit ist auch dein Spielstand gelöscht."
+        ]
+      },
+      {
+        "h": "Wie ändere ich meine Auswahl zur Werbung?",
+        "p": [
+          "Öffne im Spiel „{settings}“ und dann „{adPrivacy}“. Der Eintrag erscheint überall dort, wo eine solche Auswahl vorgeschrieben ist. Die Tracking-Erlaubnis änderst du in den iOS-Einstellungen unter „{iosPrivacy}“, „{iosTracking}“."
+        ]
+      },
+      {
+        "h": "Wie lösche ich meine Daten?",
+        "p": [
+          "Lösche die App, um Spielstand und Einstellungen vom Gerät zu entfernen. Wie du mit Daten umgehst, die Unity, Google, RevenueCat und Apple verarbeiten, steht in der [Datenschutzerklärung](privacy)."
+        ]
+      }
     ],
-    "details": ["Gerätemodell, zum Beispiel iPhone 14", "Version von iOS oder iPadOS", "Version des Spiels, sie steht unten in den Einstellungen"]
+    "details": [
+      "Gerätemodell, zum Beispiel iPhone 14",
+      "Version von iOS oder iPadOS",
+      "Version des Spiels, sie steht unten in den Einstellungen"
+    ]
   },
   "privacy": {
     "description": "Datenschutzerklärung für das Spiel Driftario: Endless Drift auf iPhone und iPad.",
     "intro": "Diese Erklärung beschreibt, welche Daten verarbeitet werden, wenn du Driftario: Endless Drift auf iPhone und iPad nutzt.",
-    "short": ["Du brauchst kein Konto und musst dich nicht registrieren.", "Punkte, Fortschritt und Einstellungen bleiben auf deinem Gerät.", "Das Spiel finanziert sich durch Werbung von Google AdMob. Google verarbeitet dafür Daten.", "Wo das Gesetz es verlangt, wirst du vorher gefragt und kannst deine Auswahl jederzeit ändern."],
-    "sections": [
-      { "h": "Daten auf deinem Gerät", "p": ["Rekorde, Fortschritt, freigeschaltete Autos und Lacke, Diamanten, Tagesaufgaben und Einstellungen werden nur auf deinem Gerät gespeichert. Sie werden nicht an uns übermittelt und wir können nicht darauf zugreifen. Die Speicherung ist erforderlich, um das Spiel bereitzustellen (Art. 6 Abs. 1 Buchst. b DSGVO, § 25 Abs. 2 Nr. 2 TDDDG).", "Die Daten bleiben erhalten, bis du die App löschst. Wenn du Geräte-Backups nutzt, kann dort eine Kopie enthalten sein; diese Backups verwaltest du über Apple."] },
-      { "h": "Werbung durch Google AdMob", "p": ["Das Spiel enthält das Google Mobile Ads SDK. Werbung erscheint zwischen den Fahrten oder, wenn du es auswählst, als Video gegen eine Belohnung. Für Nutzer im Europäischen Wirtschaftsraum und in der Schweiz ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, Anbieterin; andernorts die Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA.", "Beim Laden und Anzeigen von Werbung kann Google folgende Daten verarbeiten:", ["IP-Adresse und den daraus abgeleiteten ungefähren Standort", "Geräte- und App-Kennungen; Apples Werbe-ID (IDFA) nur, wenn du das Tracking erlaubt hast", "angezeigte Werbung und wie sie genutzt wird", "Interaktionen mit der App, etwa Starts und angesehene Videos", "Absturz-, Leistungs- und andere Diagnosedaten"], "Google verwendet diese Daten, um Werbung auszuliefern und zu messen, ihre Häufigkeit zu begrenzen, Betrug zu verhindern und seine Dienste zu verbessern. Je nach deiner Auswahl können auch weitere Werbepartner beteiligt sein, die im Einwilligungsdialog aufgeführt sind. Wir und Google sind jeweils eigenständig für die eigene Verarbeitung verantwortlich. Wir selbst sehen in AdMob nur zusammengefasste Statistiken, zum Beispiel die Zahl der gezeigten Anzeigen und die Einnahmen.", "Mehr dazu: [Wie Google Daten aus Partner-Apps verwendet](partner) und [Datenschutzerklärung von Google](google)."] },
-      { "h": "Einwilligung in Werbung", "p": ["Beim Start des Spiels prüft die User Messaging Platform (UMP) von Google, ob deine Einwilligung nötig ist. Dabei wird eine Verbindung zu Google hergestellt; deine Auswahl wird auf deinem Gerät gespeichert. Das ist erforderlich, um die gesetzlich vorgeschriebene Einwilligung einzuholen und zu beachten (Art. 6 Abs. 1 Buchst. c und f DSGVO, § 25 Abs. 2 Nr. 2 TDDDG).", "Wo eine Einwilligung nötig ist, insbesondere im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz, erscheint ein Dialog, bevor die erste Werbung angefordert wird. Je nach deiner Auswahl ist folgende Werbung möglich:", ["Personalisierte Werbung: richtet sich nach deinen Interessen, nur mit deiner Einwilligung.", "Nicht personalisierte Werbung: richtet sich nicht nach deinem bisherigen Verhalten, sondern zum Beispiel nach der App und deinem ungefähren Standort. Kennungen können weiterhin verwendet werden, um Wiederholungen zu begrenzen, zu messen und Betrug zu verhindern. Auch das dafür nötige Speichern und Auslesen auf deinem Gerät setzt deine Einwilligung voraus.", "Eingeschränkte Werbung: ohne Personalisierung und ohne Verwendung lokaler Kennungen. Sie kann erscheinen, wenn du ablehnst. Es kann auch sein, dass dann keine Werbung gezeigt wird."], "Rechtsgrundlage für personalisierte und nicht personalisierte Werbung ist deine Einwilligung (Art. 6 Abs. 1 Buchst. a DSGVO, § 25 Abs. 1 TDDDG). Eingeschränkte Werbung stützt sich auf unser berechtigtes Interesse, ein kostenloses Spiel zu finanzieren und Missbrauch zu verhindern (Art. 6 Abs. 1 Buchst. f DSGVO)."] },
-      { "h": "Tracking-Erlaubnis von Apple", "p": ["Falls das Spiel über den Systemdialog von Apple (App Tracking Transparency) um Erlaubnis zum Tracking bittet, entscheidest du, ob die Werbe-ID verwendet werden darf. Ohne Erlaubnis erhält das Spiel sie nicht. Spielen kannst du in beiden Fällen."] },
-      { "h": "Auswahl ändern oder widerrufen", "p": ["Du kannst deine Auswahl jederzeit mit Wirkung für die Zukunft ändern:", ["Im Spiel: „Einstellungen“, dann „Datenschutzoptionen für Werbung“. Der Eintrag erscheint überall dort, wo eine solche Auswahl vorgeschrieben ist.", "Auf dem Gerät: iOS-Einstellungen, „Datenschutz & Sicherheit“, „Tracking“."], "Die Verarbeitung vor dem Widerruf bleibt rechtmäßig. Das Spiel bleibt auch ohne Einwilligung spielbar."] },
-      { "h": "Übermittlung in Länder außerhalb der EU", "p": ["Google kann Daten auch außerhalb des Europäischen Wirtschaftsraums verarbeiten, insbesondere in den USA. Die Google LLC ist nach dem EU-U.S. Data Privacy Framework zertifiziert, für das die Europäische Kommission einen Angemessenheitsbeschluss erlassen hat (Art. 45 DSGVO). Für andere Übermittlungen stützt sich Google unter anderem auf die Standardvertragsklauseln der Kommission (Art. 46 DSGVO)."] },
-      { "h": "Wie lange Daten gespeichert werden", "p": ["Daten auf deinem Gerät bleiben erhalten, bis du die App löschst. Wie lange Werbedaten gespeichert werden, legt Google fest; siehe [Wie Google Daten aufbewahrt](retention). Wir selbst bewahren keine personenbezogenen Daten aus der Nutzung des Spiels auf."] },
-      { "h": "Download über den App Store", "p": ["Für die Datenverarbeitung beim Herunterladen ist Apple verantwortlich; es gilt die [Datenschutzrichtlinie von Apple](apple). Apple stellt uns zusammengefasste Zahlen zu Downloads und Nutzung bereit. Wenn du auf deinem Gerät zugestimmt hast, Analysedaten mit App-Entwicklern zu teilen, können wir auch Absturzberichte erhalten. Sie geben uns keinen Aufschluss über deine Person."] },
-      { "h": "Kinder", "p": ["Das Spiel wird nicht in der Kategorie „Kinder“ des App Store angeboten. Kinder sollten gemeinsam mit ihren Eltern oder Erziehungsberechtigten über Werbung entscheiden."] }
+    "short": [
+      "Du brauchst kein Konto und musst dich nicht registrieren.",
+      "Punkte, Fortschritt, Einstellungen und das eingegebene Alter bleiben auf deinem Gerät.",
+      "Werbung kommt von Unity und läuft nur, wenn du sie auswählst. Unity verarbeitet dafür Daten, auch wenn Werbung im Voraus geladen wird.",
+      "Den freiwilligen Kauf wickelt Apple ab. RevenueCat prüft ihn unter einer zufälligen Kennung.",
+      "Wo das Gesetz es verlangt, wirst du vorher gefragt und kannst deine Auswahl jederzeit ändern. Unter 16 Jahren gibt es keine personalisierte Werbung."
     ],
-    "rightsNote": "Auf die Daten auf deinem Gerät können wir nicht zugreifen, und die von Google verarbeiteten Werbedaten können wir dir nicht zuordnen. Wende dich für diese Daten bitte auch direkt an Google.",
-    "changes": { "h": "Änderungen", "p": ["Wir passen diese Erklärung an, wenn sich Funktionen des Spiels oder rechtliche Anforderungen ändern. Es gilt die hier veröffentlichte Fassung."] }
+    "sections": [
+      {
+        "h": "Daten auf deinem Gerät",
+        "p": [
+          "Rekorde, Fortschritt, freigeschaltete Autos und Lacke, Diamanten, Tagesaufgaben, Einstellungen und das eingegebene Alter werden nur auf deinem Gerät gespeichert. Sie werden nicht an uns übermittelt und wir können nicht darauf zugreifen. Die Speicherung ist erforderlich, um das Spiel bereitzustellen (Art. 6 Abs. 1 Buchst. b DSGVO, § 25 Abs. 2 Nr. 2 TDDDG).",
+          "Die Daten bleiben erhalten, bis du die App löschst. Wenn du Geräte-Backups nutzt, kann dort eine Kopie enthalten sein; diese Backups verwaltest du über Apple."
+        ]
+      },
+      {
+        "h": "Dein Alter",
+        "p": [
+          "Beim ersten Start fragt das Spiel einmal nach deinem Alter, damit die Werbung dazu passt. Die Zahl bleibt auf deinem Gerät. Der Werbedienst erfährt nur, ob Werbung für Kinder geeignet sein muss.",
+          "Wenn du unter 16 bist, zeigt das Spiel weder einen Einwilligungsdialog noch Apples Tracking-Frage. Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz bekommst du dann gar keine Werbung. Andernorts wird Werbung als für Kinder geeignet gekennzeichnet und nicht personalisiert, und dem Verkauf deiner Daten wird widersprochen. Rechtsgrundlage ist unser berechtigtes Interesse am Schutz Minderjähriger (Art. 6 Abs. 1 Buchst. f DSGVO).",
+          "Wo ein Gesetz es verlangt, etwa in einigen US-Bundesstaaten, fragt das Spiel ab iOS 26.2 zusätzlich deinen Altersbereich bei Apple ab. Er kann dich nur in eine jüngere Gruppe einordnen. Wir speichern ihn nicht und geben ihn nicht weiter."
+        ]
+      },
+      {
+        "h": "Werbung über Unity",
+        "p": [
+          "Werbung besteht aus Videos, die du selbst gegen eine Belohnung startest. Das Spiel nutzt Unity LevelPlay (ironSource), um sie auszuwählen, und Unity Ads, um sie auszuliefern. Damit ein Video bereitsteht, wird es im Voraus geladen. Anbieterin ist Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. Kontakt in der EU ist Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kopenhagen, Dänemark.",
+          "Beim Laden und Anzeigen von Werbung kann Unity folgende Daten verarbeiten:",
+          [
+            "IP-Adresse und den daraus abgeleiteten ungefähren Standort",
+            "Geräte- und App-Kennungen; Apples Werbe-ID (IDFA) nur, wenn du das Tracking erlaubt hast",
+            "angezeigte Werbung und wie sie genutzt wird",
+            "Interaktionen mit der App, etwa Starts und angesehene Videos",
+            "Absturz-, Leistungs- und andere Diagnosedaten"
+          ],
+          "Unity verwendet diese Daten, um Werbung auszuwählen, auszuliefern und zu messen, ihre Häufigkeit zu begrenzen, Betrug zu verhindern und seine Dienste zu verbessern. Für diese Verarbeitung ist Unity selbst verantwortlich. Wir sehen nur zusammengefasste Statistiken, zum Beispiel die Zahl der gezeigten Anzeigen und die Einnahmen.",
+          "Das Spiel enthält außerdem Software der Werbenetzwerke Google AdMob, Liftoff Monetize und Moloco. Sie ist ausgeschaltet und liefert keine Werbung. Bevor sich das ändert, passen wir diese Erklärung an.",
+          "Mehr dazu: [Datenschutzerklärung von Unity](unity)."
+        ]
+      },
+      {
+        "h": "Einwilligung in Werbung",
+        "p": [
+          "Beim Start des Spiels prüft die User Messaging Platform (UMP) von Google, ob deine Einwilligung nötig ist. Dabei wird eine Verbindung zu Google hergestellt; deine Auswahl wird auf deinem Gerät gespeichert. Das ist erforderlich, um die gesetzlich vorgeschriebene Einwilligung einzuholen und zu beachten (Art. 6 Abs. 1 Buchst. c und f DSGVO, § 25 Abs. 2 Nr. 2 TDDDG).",
+          "Wo eine Einwilligung nötig ist, insbesondere im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz, erscheint ein Dialog von Google, bevor die erste Werbung angefordert wird. Er nennt die Zwecke und die beteiligten Unternehmen. Deine Auswahl wird an Unity weitergegeben. Ohne deine Einwilligung oder nach deinem Widerruf wird dort keine Werbung geladen. Das Spiel bleibt spielbar.",
+          "In diesen Ländern ist deine Einwilligung die Rechtsgrundlage für jede Werbung und für den Zugriff auf dein Gerät (Art. 6 Abs. 1 Buchst. a DSGVO, § 25 Abs. 1 TDDDG). Andernorts stützen wir uns auf unser berechtigtes Interesse, ein kostenloses Spiel zu finanzieren und Missbrauch zu verhindern (Art. 6 Abs. 1 Buchst. f DSGVO).",
+          "In US-Bundesstaaten, die dieses Recht vorsehen, kannst du an derselben Stelle im Spiel dem Verkauf oder der Weitergabe deiner Daten und zielgerichteter Werbung widersprechen. Dein Widerspruch wird an Unity weitergegeben.",
+          "Den Einwilligungsdialog stellt die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, bereit. Google kann dafür deine IP-Adresse und Angaben zum Gerät verarbeiten; es gilt die [Datenschutzerklärung von Google](google)."
+        ]
+      },
+      {
+        "h": "Tracking-Erlaubnis von Apple",
+        "p": [
+          "Falls das Spiel über den Systemdialog von Apple (App Tracking Transparency) um Erlaubnis zum Tracking bittet, entscheidest du, ob die Werbe-ID verwendet werden darf. Ohne Erlaubnis erhält das Spiel sie nicht. Spielen kannst du in beiden Fällen."
+        ]
+      },
+      {
+        "h": "Auswahl ändern oder widerrufen",
+        "p": [
+          "Du kannst deine Auswahl jederzeit mit Wirkung für die Zukunft ändern:",
+          [
+            "Im Spiel: „{settings}“, dann „{adPrivacy}“. Der Eintrag erscheint überall dort, wo eine solche Auswahl vorgeschrieben ist.",
+            "Auf dem Gerät: iOS-Einstellungen, „{iosPrivacy}“, „{iosTracking}“.",
+            "In einer Werbung von Unity: über das Datenschutz-Symbol in der Anzeige."
+          ],
+          "Die Verarbeitung vor dem Widerruf bleibt rechtmäßig. Das Spiel bleibt auch ohne Einwilligung spielbar."
+        ]
+      },
+      {
+        "h": "Kauf von „{adFree}“",
+        "p": [
+          "Der Kauf ist freiwillig. Die Zahlung wickelt Apple ab; wir erhalten weder deinen Namen noch deine E-Mail-Adresse oder Zahlungsdaten.",
+          "Um den Kauf zu erkennen und wiederherzustellen, nutzt das Spiel RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA. RevenueCat verarbeitet die Daten in unserem Auftrag (Art. 28 DSGVO). Das Spiel verbindet sich bei jedem Start mit RevenueCat, auch wenn du nichts gekauft hast. Dabei werden verarbeitet:",
+          [
+            "eine zufällige Kennung, die weder deinen Namen noch deine E-Mail-Adresse enthält",
+            "Apples Kaufbeleg und die Kaufhistorie in diesem Spiel",
+            "IP-Adresse, Gerätetyp, Betriebssystem und Version des Spiels",
+            "der Zeitpunkt des letzten Kontakts"
+          ],
+          "Rechtsgrundlage ist die Erfüllung des Kaufvertrags und die Bereitstellung der Kauffunktion (Art. 6 Abs. 1 Buchst. b DSGVO, § 25 Abs. 2 Nr. 2 TDDDG). Mehr dazu: [Datenschutzerklärung von RevenueCat](revenuecat)."
+        ]
+      },
+      {
+        "h": "Übermittlung in Länder außerhalb der EU",
+        "p": [
+          "Unity und RevenueCat verarbeiten Daten auch außerhalb des Europäischen Wirtschaftsraums, insbesondere in den USA, Unity auch in Israel. Beide stützen sich auf die Standardvertragsklauseln der Europäischen Kommission (Art. 46 DSGVO). Für Israel besteht ein Angemessenheitsbeschluss der Kommission (Art. 45 DSGVO).",
+          "Auch Google kann Daten in den USA verarbeiten. Die Google LLC ist nach dem EU-U.S. Data Privacy Framework zertifiziert, für das die Kommission einen Angemessenheitsbeschluss erlassen hat."
+        ]
+      },
+      {
+        "h": "Wie lange Daten gespeichert werden",
+        "p": [
+          "Daten auf deinem Gerät bleiben erhalten, bis du die App löschst. Wie lange Werbedaten gespeichert werden, legt Unity fest; nach Angaben von Unity können Gerätekennungen und IP-Adressen für Abrechnung und Betrugsschutz bis zu 24 Monate aufbewahrt werden. Für Google siehe [Wie Google Daten aufbewahrt](retention). RevenueCat speichert Kaufdaten, solange sie gebraucht werden, um Käufe zu erkennen und wiederherzustellen."
+        ]
+      },
+      {
+        "h": "Download über den App Store",
+        "p": [
+          "Für die Datenverarbeitung beim Herunterladen ist Apple verantwortlich; es gilt die [Datenschutzrichtlinie von Apple](apple). Apple stellt uns zusammengefasste Zahlen zu Downloads und Nutzung bereit. Wenn du auf deinem Gerät zugestimmt hast, Analysedaten mit App-Entwicklern zu teilen, können wir auch Absturzberichte erhalten. Sie geben uns keinen Aufschluss über deine Person."
+        ]
+      },
+      {
+        "h": "Kinder",
+        "p": [
+          "Das Spiel wird nicht in der Kategorie „Kinder“ des App Store angeboten. Für Spieler unter 16 gilt der unter „Dein Alter“ beschriebene Schutz. Eltern und Erziehungsberechtigte können uns jederzeit schreiben."
+        ]
+      }
+    ],
+    "rightsNote": "Wir können nicht auf die Daten auf deinem Gerät zugreifen und die von Unity und Google verarbeiteten Werbedaten dir nicht zuordnen. Wende dich für diese Daten bitte auch direkt an diese Unternehmen; Unity erreichst du unter DPO@unity3d.com.",
+    "changes": {
+      "h": "Änderungen",
+      "p": [
+        "Wir passen diese Erklärung an, wenn sich Funktionen des Spiels oder rechtliche Anforderungen ändern. Es gilt die hier veröffentlichte Fassung."
+      ]
+    }
   }
 }

@@ -1,7 +1,7 @@
 {
   "tagline": "Pidä vasemmalta, pidä oikealta, päästä irti.",
   "teaser": "Loputon tie, joka kannattaa ajaa kylki edellä. Driftario on yhden peukalon driftauspeli.",
-  "description": "Driftario: Endless Drift on yhden peukalon driftauspeli iPhonelle ja iPadille. Siinä on kolmetoista autoa, kuusi maisemaa ja vaihtuva sää.",
+  "description": "Driftario: Endless Drift on yhdellä peukalolla pelattava driftauspeli iPhonelle ja iPadille: kaksitoista autoa, kuusi maisemaa ja vaihteleva sää.",
   "features": [
     {
       "h": "Yksi peukalo riittää",
@@ -12,8 +12,8 @@
       "p": "Mutkat, shikaanit ja hiusneulat seuraavat toisiaan joka kerta eri tavalla. Peräkkäiset puhtaat driftit kasvattavat kerrointasi."
     },
     {
-      "h": "Kolmetoista autoa",
-      "p": "Kerää timantteja, avaa autoja ja valitse maali tallissa. Mikään auto ei ole toista nopeampi: vain ajotaitosi ratkaisee."
+      "h": "Kaksitoista autoa",
+      "p": "Kerää timantteja tai saavuta vaadittu pistemäärä, avaa autoja ja valitse maali tallissa. Mikään auto ei ole toista nopeampi: vain ajotaitosi ratkaisee."
     },
     {
       "h": "Kuusi maisemaa, päivä, yö ja sade",
@@ -23,7 +23,7 @@
   "shots": {
     "autumn": "Drifti syksyisen laakson läpi rengassavun kanssa",
     "night": "Yöajo ajovaloilla metsän läpi",
-    "garage": "Talli ja valkoinen ralliauto pyörivällä alustalla",
+    "garage": "Talli, jossa ovat kaikki kaksitoista autoa, punainen pyörivällä alustalla",
     "snow": "Drifti lumisella solalla",
     "desert": "Mutka aavikolla kaktusten keskellä",
     "rain": "Märkä tie ja lätäköitä sateessa"
@@ -33,7 +33,7 @@
   "facts": [
     [
       "Hinta",
-      "Ilmainen, sisältää mainoksia"
+      "Ilmainen, vapaaehtoisia videomainoksia"
     ],
     [
       "Laitteet",
@@ -41,11 +41,15 @@
     ],
     [
       "Pelin kielet",
-      "Englanti ja saksa"
+      "44, kaikki käytettävissä ilman yhteyttä"
+    ],
+    [
+      "Sovelluksen sisäinen osto",
+      "”{adFree}”: kertaostos, ei tilausta"
     ],
     [
       "Yhteys",
-      "Pelattavissa ilman yhteyttä; vain mainokset tarvitsevat yhteyden"
+      "Pelattavissa ilman yhteyttä; videot ja ostot tarvitsevat yhteyden"
     ],
     [
       "Tili",
@@ -64,7 +68,7 @@
       {
         "h": "Voinko pelata ilman internetyhteyttä?",
         "p": [
-          "Kyllä. Vain mainokset tarvitsevat yhteyden, myös videot, joita voit katsoa palkintoa vastaan."
+          "Kyllä. Vain palkintovideot, ”{adFree}”-ostos ja sen palauttaminen tarvitsevat yhteyden."
         ]
       },
       {
@@ -80,15 +84,39 @@
         ]
       },
       {
+        "h": "Onko minun pakko katsoa mainoksia?",
+        "p": [
+          "Ei. Mainos näytetään vain, kun valitset sen itse, esimerkiksi jatkaaksesi ajoa kolarin jälkeen tai avataksesi tiettyjä autoja ja maaleja."
+        ]
+      },
+      {
+        "h": "Mitä saan ostamalla ”{adFree}”-version?",
+        "p": [
+          "Maksat kerran, eikä tilausta ole. Sen jälkeen et enää tarvitse videoita autoihin Ronin, Scoops ja Interceptor etkä kulta- ja obsidiaanimaaleihin, etkä näkisi automaattisia mainoksia, jos niitä joskus otettaisiin käyttöön. Pistevaatimukset ja timanttihinnat pysyvät samoina. Kolarin jälkeen voit yhä valita videon jatkaaksesi ajoa."
+        ]
+      },
+      {
+        "h": "Miten palautan ostokseni?",
+        "p": [
+          "Avaa pelissä ”{settings}” ja napauta ”{restore}”. Käytä Apple-tiliä, jolla teit ostoksen. Apple hoitaa maksun ja hyvitykset."
+        ]
+      },
+      {
+        "h": "Miksi peli kysyy ikääni?",
+        "p": [
+          "Jotta mainokset sopivat ikääsi. Luku jää laitteellesi. Ikää ei voi muuttaa pelissä; voit antaa sen uudelleen vain poistamalla sovelluksen, jolloin myös edistymisesi poistuu."
+        ]
+      },
+      {
         "h": "Miten muutan mainoksia koskevaa valintaani?",
         "p": [
-          "Avaa pelissä ”Settings” ja sitten ”Ad privacy options”. Kohta näkyy kaikkialla, missä tällainen valinta vaaditaan. Seurantaluvan voit muuttaa iOS:n asetuksissa kohdassa ”Tietosuoja ja suojaus”, ”Seuranta”."
+          "Avaa pelissä ”{settings}” ja sitten ”{adPrivacy}”. Kohta näkyy kaikkialla, missä tällainen valinta vaaditaan. Seurantaluvan voit muuttaa iOS:n asetuksissa kohdassa ”{iosPrivacy}”, ”{iosTracking}”."
         ]
       },
       {
         "h": "Miten poistan tietoni?",
         "p": [
-          "Poista appi, niin edistyminen ja asetukset poistuvat laitteelta. [Tietosuojaselosteessa](privacy) kerrotaan, miten toimia Googlen käsittelemien tietojen kanssa."
+          "Poista sovellus, niin edistymisesi ja asetuksesi poistuvat laitteelta. [Tietosuojakäytäntö](privacy) kertoo, miten toimia Unityn, Googlen, RevenueCatin ja Applen käsittelemien tietojen kanssa."
         ]
       }
     ],
@@ -103,23 +131,32 @@
     "intro": "Tässä selosteessa kerrotaan, mitä tietoja käsitellään, kun käytät Driftario: Endless Drift -peliä iPhonella ja iPadilla.",
     "short": [
       "Et tarvitse tiliä etkä rekisteröitymistä.",
-      "Pisteet, edistyminen ja asetukset pysyvät laitteellasi.",
-      "Peli rahoitetaan Google AdMobin mainoksilla. Google käsittelee tietoja tätä varten.",
-      "Jos laki sitä edellyttää, sinulta kysytään ensin, ja voit muuttaa valintaasi milloin tahansa."
+      "Pisteet, edistyminen, asetukset ja antamasi ikä pysyvät laitteellasi.",
+      "Mainokset tulevat Unitylta ja näytetään vain, kun valitset ne. Unity käsittelee tätä varten tietoja, myös kun mainos ladataan etukäteen.",
+      "Apple hoitaa vapaaehtoisen ostoksen. RevenueCat tarkistaa sen satunnaisella tunnisteella.",
+      "Missä laki sitä vaatii, sinulta kysytään ensin, ja voit muuttaa valintaasi milloin tahansa. Alle 16-vuotiaille ei näytetä kohdennettuja mainoksia."
     ],
     "sections": [
       {
         "h": "Laitteellesi tallennetut tiedot",
         "p": [
-          "Ennätykset, edistyminen, avatut autot ja maalit, timantit, päivätehtävät ja asetukset tallennetaan vain laitteellesi. Niitä ei lähetetä meille, eikä meillä ole pääsyä niihin. Tallentaminen on välttämätöntä pelin tarjoamiseksi (GDPR 6 artiklan 1 kohdan b alakohta, Saksan TDDDG-lain 25 §:n 2 momentin 2 kohta).",
+          "Ennätykset, edistyminen, avatut autot ja maalit, timantit, päivittäiset tehtävät, asetukset ja antamasi ikä tallennetaan vain laitteellesi. Niitä ei siirretä meille, emmekä pääse niihin käsiksi. Tallennus on välttämätöntä pelin tarjoamiseksi (GDPR 6 artiklan 1 kohdan b alakohta, Saksan TDDDG-lain 25 §:n 2 momentin 2 kohta).",
           "Tiedot säilyvät, kunnes poistat apin. Jos varmuuskopioit laitteesi, varmuuskopiossa voi olla niistä kopio; hallitset varmuuskopioita Applen kautta."
         ]
       },
       {
-        "h": "Google AdMobin mainokset",
+        "h": "Ikäsi",
         "p": [
-          "Peli sisältää Google Mobile Ads SDK:n. Mainoksia näytetään ajojen välissä tai, jos niin valitset, videona palkintoa vastaan. Euroopan talousalueen ja Sveitsin käyttäjille palveluntarjoaja on Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlanti; muualla se on Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, Yhdysvallat.",
-          "Kun mainoksia ladataan ja näytetään, Google voi käsitellä seuraavia tietoja:",
+          "Ensimmäisellä käynnistyskerralla peli kysyy ikääsi kerran, jotta mainokset sopivat siihen. Luku jää laitteellesi. Mainospalvelu saa tietää vain, pitääkö mainosten sopia lapsille.",
+          "Jos olet alle 16-vuotias, peli ei näytä suostumusviestiä eikä Applen seurantakysymystä. Euroopan talousalueella, Isossa-Britanniassa ja Sveitsissä et silloin saa lainkaan mainoksia. Muualla mainokset merkitään lapsille sopiviksi eikä niitä kohdenneta, ja tietojesi myynti kielletään. Oikeusperuste on oikeutettu etumme suojella alaikäisiä (GDPR 6 artiklan 1 kohdan f alakohta).",
+          "Missä laki sitä vaatii, kuten joissakin Yhdysvaltain osavaltioissa, peli kysyy iOS 26.2:sta alkaen myös ikähaarukkasi Applelta. Se voi vain siirtää sinut nuorempaan ryhmään. Emme tallenna sitä emmekä välitä sitä eteenpäin."
+        ]
+      },
+      {
+        "h": "Mainokset Unityn kautta",
+        "p": [
+          "Mainokset ovat videoita, jotka käynnistät itse palkintoa vastaan. Peli käyttää Unity LevelPlayta (ironSource) niiden valintaan ja Unity Adsia niiden toimittamiseen. Jotta video on valmiina, se ladataan etukäteen. Palveluntarjoaja on Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, Yhdysvallat. Yhteystaho EU:ssa on Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kööpenhamina, Tanska.",
+          "Kun mainoksia ladataan ja näytetään, Unity voi käsitellä seuraavia tietoja:",
           [
             "IP-osoite ja siitä päätelty likimääräinen sijainti",
             "laitteen ja apin tunnisteet; Applen mainostunniste (IDFA) vain, jos olet sallinut seurannan",
@@ -127,21 +164,19 @@
             "toiminta apissa, kuten käynnistykset ja katsotut videot",
             "kaatumis-, suorituskyky- ja muut vianmääritystiedot"
           ],
-          "Google käyttää näitä tietoja mainosten näyttämiseen ja mittaamiseen, niiden toistuvuuden rajoittamiseen, petosten estämiseen ja palvelujensa parantamiseen. Valintasi mukaan mukana voi olla myös muita suostumusviestissä mainittuja mainoskumppaneita. Me ja Google vastaamme kumpikin itsenäisesti omasta käsittelystämme. Itse näemme AdMobissa vain koostettuja tilastoja, esimerkiksi näytettyjen mainosten määrän ja tulot.",
-          "Lisätietoja: [Miten Google käyttää kumppaniappien tietoja](partner) ja [Googlen tietosuojakäytäntö](google)."
+          "Unity käyttää näitä tietoja mainosten valintaan, toimittamiseen ja mittaamiseen, niiden näyttötiheyden rajoittamiseen, petosten estämiseen ja palveluidensa parantamiseen. Unity vastaa itse tästä käsittelystä. Me näemme vain koostettuja tilastoja, esimerkiksi näytettyjen mainosten määrän ja tulot.",
+          "Peli sisältää myös mainosverkostojen Google AdMob, Liftoff Monetize ja Moloco ohjelmistoja. Ne on kytketty pois päältä, eivätkä ne toimita mainoksia. Päivitämme tämän käytännön ennen kuin tilanne muuttuu.",
+          "Lisätietoja: [Unityn tietosuojakäytäntö](unity)."
         ]
       },
       {
         "h": "Suostumus mainoksiin",
         "p": [
           "Kun peli käynnistyy, Googlen User Messaging Platform (UMP) tarkistaa, tarvitaanko suostumuksesi. Tällöin muodostetaan yhteys Googleen; valintasi tallennetaan laitteellesi. Tämä on tarpeen lain edellyttämän suostumuksen hankkimiseksi ja noudattamiseksi (GDPR 6 artiklan 1 kohdan c ja f alakohta, TDDDG 25 §:n 2 momentin 2 kohta).",
-          "Kun suostumus tarvitaan, erityisesti Euroopan talousalueella, Yhdistyneessä kuningaskunnassa ja Sveitsissä, viesti näytetään ennen ensimmäisen mainoksen pyytämistä. Valintasi mukaan seuraavat mainokset ovat mahdollisia:",
-          [
-            "Kohdennetut mainokset: perustuvat kiinnostuksen kohteisiisi, vain suostumuksellasi.",
-            "Kohdentamattomat mainokset: eivät perustu aiempaan toimintaasi vaan esimerkiksi appiin ja likimääräiseen sijaintiisi. Tunnisteita voidaan silti käyttää toiston rajoittamiseen, mittaamiseen ja petosten estämiseen. Myös tähän tarvittava tallennus laitteellesi ja pääsy sen tietoihin edellyttävät suostumustasi.",
-            "Rajoitetut mainokset: ilman kohdentamista ja ilman paikallisten tunnisteiden käyttöä. Niitä voidaan näyttää, jos kieltäydyt. On myös mahdollista, ettei mainoksia näytetä lainkaan."
-          ],
-          "Suostumus on kohdennettujen ja kohdentamattomien mainosten oikeusperuste (GDPR 6 artiklan 1 kohdan a alakohta, TDDDG 25 §:n 1 momentti). Rajoitetut mainokset perustuvat oikeutettuun etuumme rahoittaa ilmainen peli ja estää väärinkäyttöä (GDPR 6 artiklan 1 kohdan f alakohta)."
+          "Missä suostumus vaaditaan, erityisesti Euroopan talousalueella, Isossa-Britanniassa ja Sveitsissä, näytetään Googlen viesti ennen ensimmäisen mainoksen pyytämistä. Siinä kerrotaan tarkoitukset ja mukana olevat yritykset. Valintasi välitetään Unitylle. Ilman suostumustasi tai sen peruuttamisen jälkeen siellä ei ladata mainoksia. Peliä voi yhä pelata.",
+          "Näissä maissa suostumuksesi on oikeusperuste kaikille mainoksille ja pääsylle laitteeseesi (GDPR 6 artiklan 1 kohdan a alakohta, TDDDG 25 §:n 1 momentti). Muualla perusteena on oikeutettu etumme rahoittaa ilmainen peli ja estää väärinkäyttöä (GDPR 6 artiklan 1 kohdan f alakohta).",
+          "Niissä Yhdysvaltain osavaltioissa, jotka antavat tämän oikeuden, voit samassa paikassa pelissä kieltää tietojesi myynnin tai jakamisen sekä kohdennetun mainonnan. Kieltosi välitetään Unitylle.",
+          "Suostumusviestin tarjoaa Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlanti. Google voi käsitellä tätä varten IP-osoitettasi ja laitetietoja; siihen sovelletaan [Googlen tietosuojakäytäntöä](google)."
         ]
       },
       {
@@ -155,22 +190,38 @@
         "p": [
           "Voit muuttaa valintaasi milloin tahansa tulevaisuutta koskevin vaikutuksin:",
           [
-            "Pelissä: ”Settings”, sitten ”Ad privacy options”. Kohta näkyy kaikkialla, missä tällainen valinta vaaditaan.",
-            "Laitteella: iOS:n asetukset, ”Tietosuoja ja suojaus”, ”Seuranta”."
+            "Pelissä: ”{settings}”, sitten ”{adPrivacy}”. Kohta näkyy kaikkialla, missä tällainen valinta vaaditaan.",
+            "Laitteella: iOS:n asetukset, ”{iosPrivacy}”, ”{iosTracking}”.",
+            "Unityn mainoksessa: mainoksen tietosuojakuvakkeen kautta."
           ],
           "Ennen peruuttamista tapahtunut käsittely pysyy lainmukaisena. Peliä voi pelata myös ilman suostumusta."
         ]
       },
       {
+        "h": "Ostos ”{adFree}”",
+        "p": [
+          "Ostos on vapaaehtoinen. Apple hoitaa maksun; emme saa nimeäsi, sähköpostiosoitettasi emmekä maksutietojasi.",
+          "Ostoksen tunnistamiseen ja palauttamiseen peli käyttää palvelua RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, Yhdysvallat. RevenueCat käsittelee tietoja puolestamme (GDPR 28 artikla). Peli ottaa yhteyden RevenueCatiin joka käynnistyksellä, vaikka et olisi ostanut mitään. Seuraavia tietoja käsitellään:",
+          [
+            "satunnainen tunniste, joka ei sisällä nimeäsi eikä sähköpostiosoitettasi",
+            "Applen ostokuitti ja ostohistoria tässä pelissä",
+            "IP-osoite, laitetyyppi, käyttöjärjestelmä ja pelin versio",
+            "viimeisimmän yhteydenoton ajankohta"
+          ],
+          "Oikeusperuste on ostosopimuksen täyttäminen ja ostotoiminnon tarjoaminen (GDPR 6 artiklan 1 kohdan b alakohta, TDDDG 25 §:n 2 momentin 2 kohta). Lisätietoja: [RevenueCatin tietosuojakäytäntö](revenuecat)."
+        ]
+      },
+      {
         "h": "Siirto EU:n ulkopuolisiin maihin",
         "p": [
-          "Google voi käsitellä tietoja myös Euroopan talousalueen ulkopuolella, erityisesti Yhdysvalloissa. Google LLC on sertifioitu EU:n ja Yhdysvaltojen tietosuojakehyksessä (Data Privacy Framework), josta Euroopan komissio on antanut tietosuojan riittävyyttä koskevan päätöksen (GDPR 45 artikla). Muissa siirroissa Google käyttää muun muassa komission vakiosopimuslausekkeita (GDPR 46 artikla)."
+          "Unity ja RevenueCat käsittelevät tietoja myös Euroopan talousalueen ulkopuolella, erityisesti Yhdysvalloissa, ja Unity myös Israelissa. Molemmat tukeutuvat Euroopan komission vakiosopimuslausekkeisiin (GDPR 46 artikla). Israelista on komission päätös tietosuojan riittävyydestä (GDPR 45 artikla).",
+          "Myös Google voi käsitellä tietoja Yhdysvalloissa. Google LLC on sertifioitu EU-U.S. Data Privacy Framework -järjestelyssä, josta komissio on antanut tietosuojan riittävyyttä koskevan päätöksen."
         ]
       },
       {
         "h": "Kuinka kauan tietoja säilytetään",
         "p": [
-          "Laitteellasi olevat tiedot säilyvät, kunnes poistat apin. Google päättää, kuinka kauan mainostietoja säilytetään; katso [Miten Google säilyttää tietoja](retention). Me emme säilytä mitään pelin käytöstä syntyviä henkilötietoja."
+          "Laitteellasi olevat tiedot säilyvät, kunnes poistat sovelluksen. Unity päättää, kuinka kauan se säilyttää mainostietoja; Unityn mukaan laitetunnisteita ja IP-osoitteita voidaan säilyttää enintään 24 kuukautta laskutusta ja petosten estämistä varten. Googlen osalta katso [miten Google säilyttää tietoja](retention). RevenueCat säilyttää ostotiedot niin kauan kuin niitä tarvitaan ostosten tunnistamiseen ja palauttamiseen."
         ]
       },
       {
@@ -182,11 +233,11 @@
       {
         "h": "Lapset",
         "p": [
-          "Peliä ei tarjota App Storen lasten kategoriassa. Lasten tulisi päättää mainoksista yhdessä vanhempiensa tai huoltajiensa kanssa."
+          "Peliä ei tarjota App Storen lasten kategoriassa. Alle 16-vuotiaita pelaajia koskee kohdassa ”Ikäsi” kuvattu suoja. Vanhemmat ja huoltajat voivat kirjoittaa meille milloin tahansa."
         ]
       }
     ],
-    "rightsNote": "Meillä ei ole pääsyä laitteellasi oleviin tietoihin, emmekä voi yhdistää Googlen käsittelemiä mainostietoja sinuun. Ota näiden tietojen osalta yhteyttä myös suoraan Googleen.",
+    "rightsNote": "Emme pääse käsiksi laitteellasi oleviin tietoihin emmekä voi yhdistää Unityn ja Googlen käsittelemiä mainostietoja sinuun. Ota näiden tietojen osalta yhteyttä myös suoraan kyseisiin yrityksiin; Unityn tavoitat osoitteesta DPO@unity3d.com.",
     "changes": {
       "h": "Muutokset",
       "p": [

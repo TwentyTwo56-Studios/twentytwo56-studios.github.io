@@ -1,7 +1,7 @@
 {
   "tagline": "Mantén a la izquierda, mantén a la derecha, suelta.",
   "teaser": "Una carretera sin fin que se disfruta más de lado. Driftario es un juego de derrapes para un solo pulgar.",
-  "description": "Driftario: Endless Drift es un juego de derrapes para un solo pulgar en iPhone y iPad, con trece coches, seis paisajes y tiempo cambiante.",
+  "description": "Driftario: Endless Drift es un juego de derrapes con un solo pulgar para iPhone y iPad, con doce coches, seis paisajes y un tiempo cambiante.",
   "features": [
     {
       "h": "Basta un pulgar",
@@ -12,8 +12,8 @@
       "p": "Curvas, chicanes y horquillas se suceden cada vez de otra manera. Encadenar derrapes limpios aumenta tu multiplicador."
     },
     {
-      "h": "Trece coches",
-      "p": "Reúne diamantes, desbloquea coches y elige la pintura en el garaje. Ningún coche es más rápido que otro: solo cuenta cómo conduces."
+      "h": "Doce coches",
+      "p": "Reúne diamantes o alcanza la puntuación necesaria, desbloquea coches y elige la pintura en el garaje. Ningún coche es más rápido que otro: solo cuenta cómo conduces."
     },
     {
       "h": "Seis paisajes, día, noche y lluvia",
@@ -23,7 +23,7 @@
   "shots": {
     "autumn": "Derrape por un valle otoñal con humo de neumáticos",
     "night": "Carrera nocturna con faros por un bosque",
-    "garage": "Garaje con un coche de rally blanco sobre la plataforma giratoria",
+    "garage": "Garaje con los doce coches, uno rojo sobre la plataforma giratoria",
     "snow": "Derrape en un puerto nevado",
     "desert": "Curva en el desierto entre cactus",
     "rain": "Carretera mojada con charcos bajo la lluvia"
@@ -33,7 +33,7 @@
   "facts": [
     [
       "Precio",
-      "Gratis, con publicidad"
+      "Gratis, con anuncios de vídeo voluntarios"
     ],
     [
       "Dispositivos",
@@ -41,11 +41,15 @@
     ],
     [
       "Idiomas del juego",
-      "Inglés y alemán"
+      "44, todos disponibles sin conexión"
+    ],
+    [
+      "Compra dentro de la app",
+      "«{adFree}»: compra única, sin suscripción"
     ],
     [
       "Conexión",
-      "Se puede jugar sin conexión; solo la publicidad la necesita"
+      "Se puede jugar sin conexión; los vídeos y las compras la necesitan"
     ],
     [
       "Cuenta",
@@ -64,7 +68,7 @@
       {
         "h": "¿Puedo jugar sin conexión a internet?",
         "p": [
-          "Sí. Solo la publicidad necesita conexión, incluidos los vídeos que puedes ver a cambio de una recompensa."
+          "Sí. Solo necesitan conexión los vídeos con recompensa, la compra de «{adFree}» y su restauración."
         ]
       },
       {
@@ -80,15 +84,39 @@
         ]
       },
       {
+        "h": "¿Tengo que ver anuncios?",
+        "p": [
+          "No. Un anuncio solo se reproduce si lo eliges tú, por ejemplo para continuar una carrera tras un choque o para desbloquear ciertos coches y pinturas."
+        ]
+      },
+      {
+        "h": "¿Qué obtengo con «{adFree}»?",
+        "p": [
+          "Pagas una sola vez y no hay suscripción. Después ya no necesitas vídeos para los coches Ronin, Scoops e Interceptor ni para las pinturas oro y obsidiana, y no verías anuncios automáticos si algún día se introdujeran. Las puntuaciones necesarias y los precios en diamantes no cambian. Tras un choque puedes seguir eligiendo un vídeo para continuar la carrera."
+        ]
+      },
+      {
+        "h": "¿Cómo restauro mi compra?",
+        "p": [
+          "En el juego, abre «{settings}» y toca «{restore}». Usa la cuenta de Apple con la que hiciste la compra. Apple gestiona el pago y los reembolsos."
+        ]
+      },
+      {
+        "h": "¿Por qué el juego pregunta mi edad?",
+        "p": [
+          "Para que los anuncios sean adecuados para tu edad. El número se queda en tu dispositivo. La edad no se puede cambiar en el juego; solo puedes volver a introducirla si eliminas la app, y con ello se borra también tu progreso."
+        ]
+      },
+      {
         "h": "¿Cómo cambio mi elección sobre la publicidad?",
         "p": [
-          "En el juego, abre «Settings» y después «Ad privacy options». La opción aparece allí donde esa elección es obligatoria. El permiso de rastreo se cambia en los ajustes de iOS, en «Privacidad y seguridad», «Rastreo»."
+          "En el juego, abre «{settings}» y después «{adPrivacy}». La opción aparece allí donde esa elección es obligatoria. El permiso de rastreo se cambia en los ajustes de iOS, en «{iosPrivacy}», «{iosTracking}»."
         ]
       },
       {
         "h": "¿Cómo elimino mis datos?",
         "p": [
-          "Elimina la app para borrar el progreso y los ajustes del dispositivo. La [política de privacidad](privacy) explica qué hacer con los datos que trata Google."
+          "Elimina la app para borrar tu progreso y tus ajustes del dispositivo. La [política de privacidad](privacy) explica qué hacer con los datos que tratan Unity, Google, RevenueCat y Apple."
         ]
       }
     ],
@@ -103,23 +131,32 @@
     "intro": "Esta política explica qué datos se tratan cuando usas Driftario: Endless Drift en iPhone y iPad.",
     "short": [
       "No necesitas cuenta ni registrarte.",
-      "Las puntuaciones, el progreso y los ajustes se quedan en tu dispositivo.",
-      "El juego se financia con anuncios de Google AdMob. Google trata datos con ese fin.",
-      "Cuando la ley lo exige, se te pregunta antes y puedes cambiar tu elección en cualquier momento."
+      "Las puntuaciones, el progreso, los ajustes y la edad que introduces se quedan en tu dispositivo.",
+      "Los anuncios proceden de Unity y solo se reproducen si los eliges. Unity trata datos para ello, también cuando un anuncio se carga por adelantado.",
+      "Apple gestiona la compra opcional. RevenueCat la comprueba con un identificador aleatorio.",
+      "Cuando la ley lo exige, se te pregunta antes y puedes cambiar tu elección en cualquier momento. Para menores de 16 años no hay anuncios personalizados."
     ],
     "sections": [
       {
         "h": "Datos guardados en tu dispositivo",
         "p": [
-          "Los récords, el progreso, los coches y pinturas desbloqueados, los diamantes, las tareas diarias y los ajustes se guardan solo en tu dispositivo. No se nos transmiten y no podemos acceder a ellos. Guardarlos es necesario para ofrecer el juego (art. 6, apdo. 1, letra b, del RGPD, artículo 25, apdo. 2, n.º 2, de la ley alemana TDDDG).",
+          "Los récords, el progreso, los coches y pinturas desbloqueados, los diamantes, las tareas diarias, los ajustes y la edad que introduces se guardan solo en tu dispositivo. No se nos transmiten y no podemos acceder a ellos. Guardarlos es necesario para ofrecer el juego (art. 6, apdo. 1, letra b, del RGPD, artículo 25, apdo. 2, n.º 2 de la ley alemana TDDDG).",
           "Los datos permanecen hasta que elimines la app. Si haces copias de seguridad del dispositivo, pueden contener una copia; esas copias las gestionas a través de Apple."
         ]
       },
       {
-        "h": "Publicidad de Google AdMob",
+        "h": "Tu edad",
         "p": [
-          "El juego contiene el SDK de Google Mobile Ads. Los anuncios aparecen entre partidas o, si tú lo eliges, como vídeo a cambio de una recompensa. Para los usuarios del Espacio Económico Europeo y Suiza, el proveedor es Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlanda; en los demás lugares, Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, EE. UU.",
-          "Al cargar y mostrar anuncios, Google puede tratar los siguientes datos:",
+          "En el primer inicio, el juego pregunta una sola vez tu edad para que los anuncios sean adecuados. El número se queda en tu dispositivo. El servicio de publicidad solo sabe si los anuncios deben ser aptos para niños.",
+          "Si tienes menos de 16 años, el juego no muestra ni un mensaje de consentimiento ni la pregunta de rastreo de Apple. En el Espacio Económico Europeo, el Reino Unido y Suiza no recibes entonces ningún anuncio. En otros lugares, los anuncios se marcan como aptos para niños y no se personalizan, y se rechaza la venta de tus datos. La base jurídica es nuestro interés legítimo en proteger a los menores (art. 6, apdo. 1, letra f, del RGPD).",
+          "Cuando una ley lo exige, como en algunos estados de EE. UU., el juego consulta además a Apple tu rango de edad a partir de iOS 26.2. Solo puede situarte en un grupo más joven. No lo guardamos ni lo transmitimos."
+        ]
+      },
+      {
+        "h": "Anuncios a través de Unity",
+        "p": [
+          "Los anuncios son vídeos que inicias tú a cambio de una recompensa. El juego usa Unity LevelPlay (ironSource) para seleccionarlos y Unity Ads para mostrarlos. Para que haya un vídeo listo, se carga por adelantado. El proveedor es Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, EE. UU. Su contacto en la UE es Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhague, Dinamarca.",
+          "Al cargar y mostrar anuncios, Unity puede tratar los siguientes datos:",
           [
             "dirección IP y la ubicación aproximada que se deduce de ella",
             "identificadores del dispositivo y de la app; el identificador de publicidad de Apple (IDFA) solo si has permitido el rastreo",
@@ -127,21 +164,19 @@
             "interacciones con la app, como inicios y vídeos vistos",
             "datos de fallos, rendimiento y otros diagnósticos"
           ],
-          "Google utiliza estos datos para mostrar y medir anuncios, limitar su frecuencia, evitar el fraude y mejorar sus servicios. Según tu elección, también pueden intervenir otros socios publicitarios indicados en el mensaje de consentimiento. Google y nosotros somos responsables, cada uno de forma independiente, de nuestro propio tratamiento. Nosotros solo vemos en AdMob estadísticas agregadas, por ejemplo el número de anuncios mostrados y los ingresos.",
-          "Más información: [Cómo utiliza Google los datos de las apps asociadas](partner) y [política de privacidad de Google](google)."
+          "Unity usa estos datos para seleccionar, mostrar y medir anuncios, limitar su frecuencia, evitar fraudes y mejorar sus servicios. Unity es responsable por sí misma de este tratamiento. Nosotros solo vemos estadísticas agregadas, por ejemplo el número de anuncios mostrados y los ingresos.",
+          "El juego contiene además software de las redes publicitarias Google AdMob, Liftoff Monetize y Moloco. Está desactivado y no muestra anuncios. Actualizaremos esta política antes de que eso cambie.",
+          "Más información: [política de privacidad de Unity](unity)."
         ]
       },
       {
         "h": "Consentimiento para la publicidad",
         "p": [
           "Al iniciar el juego, la User Messaging Platform (UMP) de Google comprueba si se necesita tu consentimiento. Para ello se establece una conexión con Google; tu elección se guarda en tu dispositivo. Esto es necesario para obtener y respetar el consentimiento que exige la ley (art. 6, apdo. 1, letras c y f, del RGPD, artículo 25, apdo. 2, n.º 2, TDDDG).",
-          "Cuando se necesita consentimiento, en particular en el Espacio Económico Europeo, el Reino Unido y Suiza, aparece un mensaje antes de solicitar el primer anuncio. Según tu elección, son posibles los siguientes anuncios:",
-          [
-            "Anuncios personalizados: basados en tus intereses, solo con tu consentimiento.",
-            "Anuncios no personalizados: no se basan en tu comportamiento anterior, sino por ejemplo en la app y en tu ubicación aproximada. Se pueden seguir usando identificadores para limitar repeticiones, medir y evitar el fraude. El almacenamiento y el acceso que ello requiere en tu dispositivo también exigen tu consentimiento.",
-            "Anuncios limitados: sin personalización y sin usar identificadores locales. Pueden aparecer si rechazas el consentimiento. También es posible que no se muestre ningún anuncio."
-          ],
-          "El consentimiento es la base jurídica de los anuncios personalizados y no personalizados (art. 6, apdo. 1, letra a, del RGPD, artículo 25, apdo. 1, TDDDG). Los anuncios limitados se basan en nuestro interés legítimo en financiar un juego gratuito y evitar abusos (art. 6, apdo. 1, letra f, del RGPD)."
+          "Cuando el consentimiento es necesario, en particular en el Espacio Económico Europeo, el Reino Unido y Suiza, aparece un mensaje de Google antes de solicitar el primer anuncio. Indica los fines y las empresas que intervienen. Tu elección se comunica a Unity. Sin tu consentimiento, o si lo retiras, allí no se carga ningún anuncio. El juego se puede seguir usando.",
+          "En esos países, tu consentimiento es la base jurídica de todos los anuncios y del acceso a tu dispositivo (art. 6, apdo. 1, letra a, del RGPD, artículo 25, apdo. 1, TDDDG). En otros lugares nos basamos en nuestro interés legítimo en financiar un juego gratuito y evitar abusos (art. 6, apdo. 1, letra f, del RGPD).",
+          "En los estados de EE. UU. que reconocen este derecho, puedes oponerte en el mismo lugar del juego a la venta o cesión de tus datos y a la publicidad dirigida. Tu oposición se comunica a Unity.",
+          "Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlanda, proporciona el mensaje de consentimiento. Para ello, Google puede tratar tu dirección IP y datos del dispositivo; se aplica la [política de privacidad de Google](google)."
         ]
       },
       {
@@ -155,22 +190,38 @@
         "p": [
           "Puedes cambiar tu elección en cualquier momento con efecto para el futuro:",
           [
-            "En el juego: «Settings» y después «Ad privacy options». La opción aparece allí donde esa elección es obligatoria.",
-            "En el dispositivo: ajustes de iOS, «Privacidad y seguridad», «Rastreo»."
+            "En el juego: «{settings}» y después «{adPrivacy}». La opción aparece allí donde esa elección es obligatoria.",
+            "En el dispositivo: ajustes de iOS, «{iosPrivacy}», «{iosTracking}».",
+            "En un anuncio de Unity: mediante el icono de privacidad del anuncio."
           ],
           "El tratamiento anterior a la retirada sigue siendo lícito. Se puede seguir jugando sin consentimiento."
         ]
       },
       {
+        "h": "Compra de «{adFree}»",
+        "p": [
+          "La compra es voluntaria. Apple gestiona el pago; no recibimos ni tu nombre ni tu correo electrónico ni tus datos de pago.",
+          "Para reconocer y restaurar la compra, el juego usa RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, EE. UU. RevenueCat trata los datos por encargo nuestro (art. 28 del RGPD). El juego se conecta con RevenueCat en cada inicio, aunque no hayas comprado nada. Se tratan los siguientes datos:",
+          [
+            "un identificador aleatorio que no contiene ni tu nombre ni tu correo electrónico",
+            "el recibo de compra de Apple y el historial de compras en este juego",
+            "la dirección IP, el tipo de dispositivo, el sistema operativo y la versión del juego",
+            "el momento del último contacto"
+          ],
+          "La base jurídica es la ejecución del contrato de compra y la prestación de la función de compra (art. 6, apdo. 1, letra b, del RGPD, artículo 25, apdo. 2, n.º 2 TDDDG). Más información: [política de privacidad de RevenueCat](revenuecat)."
+        ]
+      },
+      {
         "h": "Transferencia a países fuera de la UE",
         "p": [
-          "Google también puede tratar datos fuera del Espacio Económico Europeo, en particular en EE. UU. Google LLC está certificada en el Marco de Privacidad de Datos UE-EE. UU. (Data Privacy Framework), para el que la Comisión Europea ha adoptado una decisión de adecuación (art. 45 del RGPD). Para otras transferencias, Google se apoya, entre otras garantías, en las cláusulas contractuales tipo de la Comisión (art. 46 del RGPD)."
+          "Unity y RevenueCat también tratan datos fuera del Espacio Económico Europeo, en particular en EE. UU., y Unity también en Israel. Ambas se basan en las cláusulas contractuales tipo de la Comisión Europea (art. 46 del RGPD). Para Israel existe una decisión de adecuación de la Comisión (art. 45 del RGPD).",
+          "Google también puede tratar datos en EE. UU. Google LLC está certificada en el Marco de Privacidad de Datos UE-EE. UU. (Data Privacy Framework), para el que la Comisión ha adoptado una decisión de adecuación."
         ]
       },
       {
         "h": "Cuánto tiempo se guardan los datos",
         "p": [
-          "Los datos de tu dispositivo permanecen hasta que elimines la app. Google determina cuánto tiempo conserva los datos publicitarios; consulta [Cómo conserva Google los datos](retention). Nosotros no conservamos ningún dato personal derivado del uso del juego."
+          "Los datos de tu dispositivo se conservan hasta que eliminas la app. Unity determina cuánto tiempo guarda los datos publicitarios; según Unity, los identificadores de dispositivo y las direcciones IP pueden conservarse hasta 24 meses para la facturación y la prevención del fraude. Para Google, consulta [cómo conserva Google los datos](retention). RevenueCat guarda los datos de compra mientras sean necesarios para reconocer y restaurar las compras."
         ]
       },
       {
@@ -182,11 +233,11 @@
       {
         "h": "Menores",
         "p": [
-          "El juego no se ofrece en la categoría Niños del App Store. Los menores deberían decidir sobre la publicidad junto con sus padres o tutores."
+          "El juego no se ofrece en la categoría Niños del App Store. Para los jugadores menores de 16 años se aplica la protección descrita en «Tu edad». Los padres y tutores pueden escribirnos en cualquier momento."
         ]
       }
     ],
-    "rightsNote": "No podemos acceder a los datos de tu dispositivo ni asociar contigo los datos publicitarios que trata Google. Para esos datos, dirígete también directamente a Google.",
+    "rightsNote": "No podemos acceder a los datos de tu dispositivo ni asociar contigo los datos publicitarios que tratan Unity y Google. Para esos datos, dirígete también directamente a estas empresas; puedes contactar con Unity en DPO@unity3d.com.",
     "changes": {
       "h": "Cambios",
       "p": [

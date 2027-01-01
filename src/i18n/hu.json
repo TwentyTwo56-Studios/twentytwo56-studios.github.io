@@ -1,0 +1,122 @@
+{
+  "name": "Magyar",
+  "ui": {
+    "skip": "Ugrás a tartalomhoz",
+    "apps": "Appok",
+    "contact": "Kapcsolat",
+    "language": "Nyelv",
+    "offer": "Az oldal olvasása magyarul",
+    "privacy": "Adatvédelmi tájékoztató",
+    "support": "Támogatás",
+    "imprint": "Impresszum",
+    "sitePrivacy": "A webhely adatvédelme",
+    "about": "A játékról",
+    "soon": "Hamarosan az App Store-ban",
+    "store": "Megtekintés az App Store-ban",
+    "updated": "Utolsó frissítés: {date}",
+    "home": "Kezdőlap",
+    "footer": "Lábléc",
+    "lostTitle": "Ez az oldal nem létezik",
+    "lostText": "Lehet, hogy elgépelték a címet, vagy az oldal máshová került.",
+    "lostLink": "Ugrás a kezdőlapra",
+    "pause": "Videó szüneteltetése",
+    "play": "Videó lejátszása"
+  },
+  "home": {
+    "description": "A TwentyTwo56 Studios független fejlesztő, amely telefonra és táblagépre készít játékokat és appokat.",
+    "lead": "Játékokat és appokat készítünk telefonra és táblagépre.",
+    "more": "Ismerd meg a játékot",
+    "contactTitle": "Írj nekünk",
+    "contactText": "Kérdés, probléma vagy ötlet valamelyik appunkkal kapcsolatban: minden üzenetet elolvasunk."
+  },
+  "support": {
+    "faq": "Gyakori kérdések",
+    "writeTitle": "További segítségre van szükséged?",
+    "write": "Küldj egy e-mailt, és írd le röviden, mi történt. Ezek az adatok segítenek gyorsabban megtalálni az okot:"
+  },
+  "imprint": {
+    "description": "A TwentyTwo56 Studios szolgáltatói és elérhetőségi adatai.",
+    "law": "Tájékoztatás a német digitális szolgáltatásokról szóló törvény (DDG) 5. §-a szerint",
+    "provider": "Szolgáltató",
+    "contact": "Kapcsolat",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "vat": "Közösségi adószám",
+    "bizid": "Gazdasági azonosító szám"
+  },
+  "legal": {
+    "controller": {
+      "h": "Ki a felelős",
+      "p": [
+        "Az általános adatvédelmi rendelet (GDPR) szerinti adatkezelő:",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Ha kapcsolatba lépsz velünk",
+      "p": [
+        "Ha e-mailt küldesz, a válaszadáshoz kezeljük a címedet és az üzeneted tartalmát. Ennek jogalapja a megkeresések megválaszolásához fűződő jogos érdekünk (GDPR 6. cikk (1) bekezdés f) pont), illetve ha a megkeresés szerződésre vonatkozik, a GDPR 6. cikk (1) bekezdés b) pontja. A levelezést az ügy lezárása után töröljük, hacsak jogszabályi megőrzési kötelezettség nem ír elő hosszabb időt.",
+        "Postafiókunkat a Google üzemelteti (Gmail). Ezért az üzenetedet a Google is kezeli, esetleg az USA-ban; erre a [Google adatvédelmi irányelvei](google) vonatkoznak. Ha felhívsz minket, ugyanebből a célból kezeljük a telefonszámodat és azt, amit elmondasz."
+      ]
+    },
+    "rights": {
+      "h": "A jogaid",
+      "p": [
+        "A GDPR alapján jogod van:",
+        [
+          "hozzáférni az adataidhoz (15. cikk)",
+          "kérni a pontatlan adatok helyesbítését (16. cikk)",
+          "kérni az adataid törlését (17. cikk)",
+          "kérni az adatkezelés korlátozását (18. cikk)",
+          "hordozható formátumban megkapni az általad megadott adatokat (20. cikk)",
+          "a hozzájárulást bármikor, a jövőre nézve visszavonni (7. cikk (3) bekezdés)",
+          "panaszt tenni egy adatvédelmi hatóságnál, például a lakóhelyeden, a munkahelyeden vagy a feltételezett jogsértés helyén (77. cikk)"
+        ],
+        "Elég egy kötetlen üzenet a fenti címre."
+      ]
+    },
+    "object": {
+      "h": "Tiltakozáshoz való jog",
+      "p": [
+        "Ha az adatkezelés jogos érdeken alapul (GDPR 6. cikk (1) bekezdés f) pont), a saját helyzeteddel kapcsolatos okból bármikor tiltakozhatsz ellene (GDPR 21. cikk). A közvetlen üzletszerzési célú adatkezelés ellen bármikor, indoklás nélkül tiltakozhatsz."
+      ]
+    },
+    "duty": {
+      "h": "Nincs kötelezettség, nincs automatizált döntés",
+      "p": [
+        "Sem jogszabály, sem szerződés nem kötelez arra, hogy személyes adatokat adj meg nekünk. Nem hozunk a GDPR 22. cikke szerinti automatizált döntéseket."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Hogyan bánik a TwentyTwo56 Studios az adatokkal ezen a webhelyen.",
+    "intro": "Ez a tájékoztató erre a webhelyre vonatkozik. Minden appnak saját adatvédelmi tájékoztatója van.",
+    "short": [
+      "Ez a webhely nem helyez el sütiket, és nem használ elemzést, hirdetést vagy harmadik féltől származó tartalmat.",
+      "A betűtípusok és a képek ugyanarról a kiszolgálóról érkeznek, mint az oldalak.",
+      "Egy oldal megnyitásakor tárhelyszolgáltatónk, a GitHub kezeli az IP-címedet."
+    ],
+    "sections": [
+      {
+        "h": "Tárhely: GitHub Pages",
+        "p": [
+          "Ez a webhely a GitHub Pages szolgáltatáson fut, amelyet a GitHub, Inc. (88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA) üzemeltet. Európában a GitHub B.V. (Prins Bernhardplein 200, 1097 JB Amszterdam, Hollandia) is kapcsolattartó.",
+          "Az oldal kézbesítéséhez az eszközöd technikailag szükséges adatokat továbbít, például az IP-címet, a kért címet, az időpontot és a böngésző adatait. A GitHub szerint a látogatók IP-címét biztonsági okból naplózzák és tárolják. Ezekhez a naplókhoz nem férünk hozzá.",
+          "A jogalap a biztonságos és megbízható webhelyhez fűződő jogos érdekünk (GDPR 6. cikk (1) bekezdés f) pont). A tárolás időtartamáról a GitHub dönt. A részletek a [GitHub adatvédelmi nyilatkozatában](github) találhatók."
+        ]
+      },
+      {
+        "h": "Továbbítás az USA-ba",
+        "p": [
+          "Az adatok kezelése az USA-ban is történhet. A GitHub tanúsítvánnyal rendelkezik az EU-U.S. Data Privacy Framework keretében, amelyre az Európai Bizottság megfelelőségi határozatot fogadott el (GDPR 45. cikk), és emellett a Bizottság általános szerződési feltételeire támaszkodik (GDPR 46. cikk)."
+        ]
+      },
+      {
+        "h": "Nyelvválasztás",
+        "p": [
+          "A kezdőlap kiolvassa a böngésződ előnyben részesített nyelvét, hogy a megfelelő változatot mutassa. Ez csak az eszközödön történik. Ha magad választasz nyelvet, a böngésző a helyi tárhelyén megjegyzi, amíg nem törlöd a webhely adatait. Nekünk nem továbbítja. Erre az általad választott funkcióhoz van szükség (a német TDDDG 25. § (2) bekezdés 2. pont)."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "name": "Hrvatski",
+  "ui": {
+    "skip": "Prijeđi na sadržaj",
+    "apps": "Aplikacije",
+    "contact": "Kontakt",
+    "language": "Jezik",
+    "offer": "Čitajte ovu stranicu na hrvatskom",
+    "privacy": "Pravila o privatnosti",
+    "support": "Podrška",
+    "imprint": "Pravne informacije",
+    "sitePrivacy": "Privatnost web-stranice",
+    "about": "O igri",
+    "soon": "Uskoro u App Storeu",
+    "store": "Pogledajte u App Storeu",
+    "updated": "Posljednje ažuriranje: {date}",
+    "home": "Početna",
+    "footer": "Podnožje",
+    "lostTitle": "Ova stranica ne postoji",
+    "lostText": "Adresa je možda pogrešno upisana ili je stranica premještena.",
+    "lostLink": "Idi na početnu stranicu",
+    "pause": "Pauziraj video",
+    "play": "Pokreni video"
+  },
+  "home": {
+    "description": "TwentyTwo56 Studios neovisni je razvojni studio igara i aplikacija za telefone i tablete.",
+    "lead": "Izrađujemo igre i aplikacije za telefone i tablete.",
+    "more": "Otkrijte igru",
+    "contactTitle": "Pišite nam",
+    "contactText": "Pitanja, problemi ili ideje o nekoj od naših aplikacija: čitamo svaku poruku."
+  },
+  "support": {
+    "faq": "Česta pitanja",
+    "writeTitle": "Još trebate pomoć?",
+    "write": "Pošaljite nam e-poruku i ukratko opišite što se dogodilo. Ovi nam podaci pomažu brže pronaći uzrok:"
+  },
+  "imprint": {
+    "description": "Podaci o pružatelju i kontakt studija TwentyTwo56 Studios.",
+    "law": "Informacije prema § 5 njemačkog zakona o digitalnim uslugama (DDG)",
+    "provider": "Pružatelj",
+    "contact": "Kontakt",
+    "email": "E-pošta",
+    "phone": "Telefon",
+    "vat": "PDV identifikacijski broj",
+    "bizid": "Identifikacijski broj poduzeća"
+  },
+  "legal": {
+    "controller": {
+      "h": "Tko je odgovoran",
+      "p": [
+        "Voditelj obrade u smislu Opće uredbe o zaštiti podataka (GDPR):",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Kada nam se obratite",
+      "p": [
+        "Ako nam pošaljete e-poruku, obrađujemo vašu adresu i sadržaj poruke kako bismo odgovorili. Pravna je osnova naš legitimni interes za odgovaranje na upite (čl. 6. st. 1. toč. (f) GDPR-a) ili, ako se upit odnosi na ugovor, čl. 6. st. 1. toč. (b) GDPR-a. Prepisku brišemo kada je stvar riješena, osim ako nas zakonske obveze čuvanja ne obvezuju na dulji rok.",
+        "Naš poštanski sandučić vodi Google (Gmail). Zato i Google obrađuje vašu poruku, moguće u SAD-u; primjenjuju se [Googleova pravila o privatnosti](google). Ako nas nazovete, u istu svrhu obrađujemo vaš telefonski broj i ono što nam kažete."
+      ]
+    },
+    "rights": {
+      "h": "Vaša prava",
+      "p": [
+        "Prema GDPR-u imate pravo:",
+        [
+          "pristupiti svojim podacima (čl. 15.)",
+          "zatražiti ispravak netočnih podataka (čl. 16.)",
+          "zatražiti brisanje svojih podataka (čl. 17.)",
+          "zatražiti ograničenje obrade (čl. 18.)",
+          "dobiti podatke koje ste dali u prenosivom obliku (čl. 20.)",
+          "povući privolu u bilo kojem trenutku s učinkom za budućnost (čl. 7. st. 3.)",
+          "podnijeti pritužbu tijelu za zaštitu podataka, primjerice u mjestu stanovanja, rada ili navodnog kršenja (čl. 77.)"
+        ],
+        "Dovoljna je neformalna poruka na gore navedenu adresu."
+      ]
+    },
+    "object": {
+      "h": "Pravo na prigovor",
+      "p": [
+        "Ako se obrada temelji na legitimnim interesima (čl. 6. st. 1. toč. (f) GDPR-a), možete u bilo kojem trenutku uložiti prigovor iz razloga povezanih s vašom posebnom situacijom (čl. 21. GDPR-a). Na obradu u svrhu izravnog marketinga možete uložiti prigovor u bilo kojem trenutku bez navođenja razloga."
+      ]
+    },
+    "duty": {
+      "h": "Bez obveze, bez automatiziranih odluka",
+      "p": [
+        "Ni zakon ni ugovor ne obvezuju vas da nam date osobne podatke. Ne donosimo automatizirane odluke u smislu čl. 22. GDPR-a."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Kako TwentyTwo56 Studios postupa s podacima na ovoj web-stranici.",
+    "intro": "Ova se pravila odnose na ovu web-stranicu. Svaka aplikacija ima vlastita pravila o privatnosti.",
+    "short": [
+      "Ova web-stranica ne postavlja kolačiće i ne koristi analitiku, oglase ni sadržaje trećih strana.",
+      "Fontovi i slike dolaze s istog poslužitelja kao i stranice.",
+      "Kada se otvori stranica, naš pružatelj usluge hostinga GitHub obrađuje vašu IP adresu."
+    ],
+    "sections": [
+      {
+        "h": "Hosting na GitHub Pages",
+        "p": [
+          "Ova se web-stranica nalazi na servisu GitHub Pages tvrtke GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, SAD. U Europi je kontaktna točka i GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Nizozemska.",
+          "Za isporuku stranice vaš uređaj šalje tehnički nužne podatke kao što su IP adresa, zatražena adresa, vrijeme i podaci o pregledniku. Prema GitHubu, IP adrese posjetitelja bilježe se i pohranjuju iz sigurnosnih razloga. Nemamo pristup tim zapisima.",
+          "Pravna je osnova naš legitimni interes za sigurnu i pouzdanu web-stranicu (čl. 6. st. 1. toč. (f) GDPR-a). GitHub odlučuje koliko se dugo podaci pohranjuju. Pojedinosti su u [GitHubovoj izjavi o privatnosti](github)."
+        ]
+      },
+      {
+        "h": "Prijenos u SAD",
+        "p": [
+          "Podaci se mogu obrađivati u SAD-u. GitHub je certificiran prema okviru EU-U.S. Data Privacy Framework, za koji je Europska komisija donijela odluku o primjerenosti (čl. 45. GDPR-a), a oslanja se i na standardne ugovorne klauzule Komisije (čl. 46. GDPR-a)."
+        ]
+      },
+      {
+        "h": "Odabir jezika",
+        "p": [
+          "Početna stranica čita preferirani jezik vašeg preglednika kako bi prikazala pravu verziju. To se događa samo na vašem uređaju. Ako sami odaberete jezik, preglednik taj odabir pamti u lokalnoj pohrani dok ne izbrišete podatke web-stranice. Ne šalje se nama. To je potrebno za funkciju koju ste odabrali (§ 25. st. 2. br. 2. njemačkog zakona TDDDG)."
+        ]
+      }
+    ]
+  }
+}

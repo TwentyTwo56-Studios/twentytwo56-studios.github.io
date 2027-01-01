@@ -1,0 +1,248 @@
+{
+  "tagline": "Solda tut, sağda tut, bırak.",
+  "teaser": "En iyi yan yan gidilen sonsuz bir yol. Driftario, tek başparmakla oynanan bir drift oyunudur.",
+  "description": "Driftario: Endless Drift; on iki araba, altı manzara ve değişen hava koşullarıyla iPhone ve iPad için tek başparmakla oynanan bir drift oyunudur.",
+  "features": [
+    {
+      "h": "Tek başparmak yeter",
+      "p": "Ekranın sol veya sağ yarısını basılı tutun, araba kaysın. Bırakın, toparlansın. Gerisi zamanlama."
+    },
+    {
+      "h": "Her sürüşte yeni bir yol",
+      "p": "Virajlar, şikanlar ve keskin dönüşler her seferinde farklı dizilir. Art arda temiz driftler çarpanınızı yükseltir."
+    },
+    {
+      "h": "On iki araba",
+      "p": "Elmas toplayın veya gerekli puana ulaşın, arabaların kilidini açın ve garajda boyanızı seçin. Hiçbir araba diğerinden hızlı değildir: yalnızca sürüşünüz önemlidir."
+    },
+    {
+      "h": "Altı manzara, gündüz, gece ve yağmur",
+      "p": "Aydınlık sahilden karlı geçide. Sürerken ışık değişir, asfaltta su birikintileri oluşur."
+    }
+  ],
+  "shots": {
+    "autumn": "Lastik dumanıyla sonbahar vadisinde drift",
+    "night": "Farlarla ormandan geçen gece sürüşü",
+    "garage": "On iki arabanın tümünün bulunduğu garaj, döner platformda kırmızı bir araba",
+    "snow": "Karla kaplı geçitte drift",
+    "desert": "Çölde kaktüsler arasında viraj",
+    "rain": "Yağmurda su birikintili ıslak yol"
+  },
+  "scene": "Virajda drift yapan kırmızı araba, arkasında lastik dumanı",
+  "factsTitle": "Bilmekte fayda var",
+  "facts": [
+    [
+      "Fiyat",
+      "Ücretsiz, isteğe bağlı video reklamlarla"
+    ],
+    [
+      "Cihazlar",
+      "iOS veya iPadOS 15 ya da sonraki sürümlü iPhone ve iPad"
+    ],
+    [
+      "Oyundaki diller",
+      "44, tümü çevrimdışı kullanılabilir"
+    ],
+    [
+      "Uygulama içi satın alma",
+      "“{adFree}”: tek seferlik satın alma, abonelik yok"
+    ],
+    [
+      "Bağlantı",
+      "Çevrimdışı oynanabilir; videolar ve satın almalar bağlantı gerektirir"
+    ],
+    [
+      "Hesap",
+      "Gerekmez"
+    ]
+  ],
+  "support": {
+    "description": "Driftario: Endless Drift için yardım ve iletişim.",
+    "faq": [
+      {
+        "h": "İlerlemem nerede saklanıyor?",
+        "p": [
+          "Yalnızca cihazınızda. Hesap yoktur ve bizde kopyası bulunmaz. Uygulamayı silerseniz ilerlemeniz de silinir. Bir cihaz yedeğinde yer alıp almadığı Apple ayarlarınıza bağlıdır."
+        ]
+      },
+      {
+        "h": "İnternet bağlantısı olmadan oynayabilir miyim?",
+        "p": [
+          "Evet. Yalnızca ödüllü videolar, “{adFree}” satın alımı ve bunun geri yüklenmesi bağlantı gerektirir."
+        ]
+      },
+      {
+        "h": "Bir video izledim ama ödül gelmedi.",
+        "p": [
+          "Ödül, video sonuna kadar izlendiğinde eklenir. Bu sırada oyun kapatıldıysa bir sonraki açılışta eklenir. Hâlâ yoksa bize yazın."
+        ]
+      },
+      {
+        "h": "Neden video yok?",
+        "p": [
+          "Bazen uygun reklam bulunmaz veya bağlantı çok zayıftır. Biraz sonra tekrar deneyin. Elmaslarınız ve kilidi açılmış arabalarınız bundan etkilenmez."
+        ]
+      },
+      {
+        "h": "Reklam izlemek zorunda mıyım?",
+        "p": [
+          "Hayır. Reklam yalnızca siz seçtiğinizde oynatılır; örneğin bir kazadan sonra sürüşe devam etmek veya belirli araba ve boyaların kilidini açmak için."
+        ]
+      },
+      {
+        "h": "“{adFree}” ile ne elde ederim?",
+        "p": [
+          "Bir kez ödersiniz, abonelik yoktur. Ardından Ronin, Scoops ve Interceptor arabaları ile altın ve obsidyen boyalar için videoya gerek kalmaz; bir gün otomatik reklamlar eklenirse onları da görmezsiniz. Gerekli puanlar ve elmas fiyatları aynı kalır. Bir kazadan sonra sürüşe devam etmek için yine de video seçebilirsiniz."
+        ]
+      },
+      {
+        "h": "Satın alımımı nasıl geri yüklerim?",
+        "p": [
+          "Oyunda “{settings}” bölümünü açın ve “{restore}” öğesine dokunun. Satın alırken kullandığınız Apple hesabını kullanın. Ödeme ve iadeler Apple tarafından yürütülür."
+        ]
+      },
+      {
+        "h": "Oyun neden yaşımı soruyor?",
+        "p": [
+          "Reklamlar yaşınıza uygun olsun diye. Sayı cihazınızda kalır. Yaş oyunda değiştirilemez; yalnızca uygulamayı silerek yeniden girebilirsiniz, bu da ilerlemenizi siler."
+        ]
+      },
+      {
+        "h": "Reklamlarla ilgili seçimimi nasıl değiştiririm?",
+        "p": [
+          "Oyunda “{settings}” ve ardından “{adPrivacy}” bölümünü açın. Bu öğe, böyle bir seçimin zorunlu olduğu her yerde görünür. Takip iznini iOS ayarlarında “{iosPrivacy}”, “{iosTracking}” altında değiştirirsiniz."
+        ]
+      },
+      {
+        "h": "Verilerimi nasıl silerim?",
+        "p": [
+          "İlerlemenizi ve ayarlarınızı cihazdan kaldırmak için uygulamayı silin. [Gizlilik politikası](privacy), Unity, Google, RevenueCat ve Apple tarafından işlenen verilerle ilgili ne yapabileceğinizi açıklar."
+        ]
+      }
+    ],
+    "details": [
+      "Cihaz modeli, örneğin iPhone 14",
+      "iOS veya iPadOS sürümü",
+      "Oyunun sürümü, ayarların en altında görünür"
+    ]
+  },
+  "privacy": {
+    "description": "iPhone ve iPad’deki Driftario: Endless Drift oyununun gizlilik politikası.",
+    "intro": "Bu politika, Driftario: Endless Drift oyununu iPhone ve iPad’de kullandığınızda hangi verilerin işlendiğini açıklar.",
+    "short": [
+      "Hesaba gerek yoktur ve kayıt olmazsınız.",
+      "Puanlar, ilerleme, ayarlar ve girdiğiniz yaş cihazınızda kalır.",
+      "Reklamlar Unity’den gelir ve yalnızca siz seçtiğinizde oynatılır. Unity bunun için, bir reklam önceden yüklenirken de dahil olmak üzere, veri işler.",
+      "İsteğe bağlı satın alma Apple tarafından yürütülür. RevenueCat bunu rastgele bir kimlikle denetler.",
+      "Yasanın gerektirdiği yerlerde önce size sorulur ve seçiminizi istediğiniz zaman değiştirebilirsiniz. 16 yaşın altında kişiselleştirilmiş reklam gösterilmez."
+    ],
+    "sections": [
+      {
+        "h": "Cihazınızda saklanan veriler",
+        "p": [
+          "Rekorlar, ilerleme, kilidi açılmış arabalar ve boyalar, elmaslar, günlük görevler, ayarlar ve girdiğiniz yaş yalnızca cihazınızda saklanır. Bize iletilmez ve bunlara erişemeyiz. Saklama, oyunu sunmak için gereklidir (GDPR madde 6(1)(b), Alman TDDDG madde 25(2) no. 2).",
+          "Veriler, uygulamayı silene kadar kalır. Cihaz yedekleri kullanıyorsanız bunlarda bir kopya bulunabilir; bu yedekleri Apple üzerinden yönetirsiniz."
+        ]
+      },
+      {
+        "h": "Yaşınız",
+        "p": [
+          "Oyun ilk açılışta, reklamlar yaşınıza uygun olsun diye yaşınızı bir kez sorar. Sayı cihazınızda kalır. Reklam hizmeti yalnızca reklamların çocuklara uygun olması gerekip gerekmediğini öğrenir.",
+          "16 yaşın altındaysanız oyun ne onay mesajını ne de Apple’ın takip sorusunu gösterir. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de bu durumda hiç reklam almazsınız. Diğer yerlerde reklamlar çocuklara uygun olarak işaretlenir ve kişiselleştirilmez, verilerinizin satışı reddedilir. Hukuki dayanak, reşit olmayanları korumadaki meşru menfaatimizdir (GDPR madde 6(1)(f)).",
+          "Bazı ABD eyaletlerinde olduğu gibi bir yasanın gerektirdiği yerlerde oyun, iOS 26.2’den itibaren Apple’dan yaş aralığınızı da ister. Bu sizi yalnızca daha genç bir gruba yerleştirebilir. Bunu saklamaz ve başkasına iletmeyiz."
+        ]
+      },
+      {
+        "h": "Unity üzerinden reklamlar",
+        "p": [
+          "Reklamlar, bir ödül karşılığında kendiniz başlattığınız videolardır. Oyun bunları seçmek için Unity LevelPlay (ironSource), sunmak için Unity Ads kullanır. Bir videonun hazır olması için önceden yüklenir. Sağlayıcı Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, ABD’dir. AB’deki iletişim noktası Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kopenhag, Danimarka’dır.",
+          "Reklamlar yüklenip gösterilirken Unity şu verileri işleyebilir:",
+          [
+            "IP adresi ve bundan elde edilen yaklaşık konum",
+            "cihaz ve uygulama kimlikleri; Apple’ın reklam kimliği (IDFA) yalnızca takibe izin verdiyseniz",
+            "gösterilen reklamlar ve bunların nasıl kullanıldığı",
+            "açılışlar ve izlenen videolar gibi uygulama etkileşimleri",
+            "çökme, performans ve diğer tanılama verileri"
+          ],
+          "Unity bu verileri reklamları seçmek, sunmak ve ölçmek, sıklığını sınırlamak, dolandırıcılığı önlemek ve hizmetlerini geliştirmek için kullanır. Bu işlemeden Unity’nin kendisi sorumludur. Biz yalnızca toplu istatistikleri, örneğin gösterilen reklam sayısını ve geliri görürüz.",
+          "Oyun ayrıca Google AdMob, Liftoff Monetize ve Moloco reklam ağlarının yazılımlarını içerir. Bunlar kapalıdır ve reklam sunmaz. Bu değişmeden önce bu politikayı güncelleriz.",
+          "Daha fazla bilgi: [Unity gizlilik politikası](unity)."
+        ]
+      },
+      {
+        "h": "Reklamlar için onay",
+        "p": [
+          "Oyun başladığında Google’ın User Messaging Platform (UMP) hizmeti onayınızın gerekip gerekmediğini denetler. Bunun için Google’a bağlanılır; seçiminiz cihazınızda saklanır. Bu, yasanın gerektirdiği onayı almak ve ona uymak için gereklidir (GDPR madde 6(1)(c) ve (f), TDDDG madde 25(2) no. 2).",
+          "Onayın gerekli olduğu yerlerde, özellikle Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de, ilk reklam istenmeden önce Google’ın bir mesajı görünür. Mesajda amaçlar ve ilgili şirketler belirtilir. Seçiminiz Unity’ye iletilir. Onayınız olmadan veya onayınızı geri çektikten sonra orada reklam yüklenmez. Oyun oynanabilir kalır.",
+          "Bu ülkelerde onayınız, tüm reklamların ve cihazınıza erişimin hukuki dayanağıdır (GDPR madde 6(1)(a), TDDDG madde 25(1)). Diğer yerlerde ücretsiz bir oyunu finanse etme ve kötüye kullanımı önleme yönündeki meşru menfaatimize dayanırız (GDPR madde 6(1)(f)).",
+          "Bu hakkı tanıyan ABD eyaletlerinde, oyunun aynı yerinden verilerinizin satılmasına veya paylaşılmasına ve hedefli reklamcılığa itiraz edebilirsiniz. İtirazınız Unity’ye iletilir.",
+          "Onay mesajını Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, İrlanda sağlar. Google bunun için IP adresinizi ve cihaz bilgilerini işleyebilir; [Google gizlilik politikası](google) geçerlidir."
+        ]
+      },
+      {
+        "h": "Apple’ın takip izni",
+        "p": [
+          "Oyun, Apple’ın sistem penceresi (App Tracking Transparency) aracılığıyla takip izni isterse reklam kimliğinin kullanılıp kullanılamayacağına siz karar verirsiniz. İzin olmadan oyun bu kimliği almaz. Her iki durumda da oynayabilirsiniz."
+        ]
+      },
+      {
+        "h": "Seçiminizi değiştirme veya geri çekme",
+        "p": [
+          "Seçiminizi istediğiniz zaman ileriye dönük olarak değiştirebilirsiniz:",
+          [
+            "Oyunda: “{settings}”, ardından “{adPrivacy}”. Bu öğe, böyle bir seçimin zorunlu olduğu her yerde görünür.",
+            "Cihazda: iOS ayarları, “{iosPrivacy}”, “{iosTracking}”.",
+            "Unity reklamında: reklamdaki gizlilik simgesiyle."
+          ],
+          "Geri çekme öncesindeki işleme yasal kalır. Oyun onay olmadan da oynanabilir."
+        ]
+      },
+      {
+        "h": "“{adFree}” satın alımı",
+        "p": [
+          "Satın alma isteğe bağlıdır. Ödeme Apple tarafından yürütülür; adınızı, e-posta adresinizi veya ödeme bilgilerinizi almayız.",
+          "Satın alımı tanımak ve geri yüklemek için oyun RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, ABD hizmetini kullanır. RevenueCat verileri bizim adımıza işler (GDPR madde 28). Hiçbir şey satın almamış olsanız bile oyun her açılışta RevenueCat ile bağlantı kurar. Şu veriler işlenir:",
+          [
+            "adınızı veya e-posta adresinizi içermeyen rastgele bir kimlik",
+            "Apple’ın satın alma makbuzu ve bu oyundaki satın alma geçmişi",
+            "IP adresi, cihaz türü, işletim sistemi ve oyunun sürümü",
+            "son bağlantının zamanı"
+          ],
+          "Hukuki dayanak, satın alma sözleşmesinin ifası ve satın alma işlevinin sunulmasıdır (GDPR madde 6(1)(b), TDDDG madde 25(2) no. 2). Daha fazla bilgi: [RevenueCat gizlilik politikası](revenuecat)."
+        ]
+      },
+      {
+        "h": "AB dışındaki ülkelere aktarım",
+        "p": [
+          "Unity ve RevenueCat, Avrupa Ekonomik Alanı dışında da, özellikle ABD’de, Unity ayrıca İsrail’de veri işler. Her ikisi de Avrupa Komisyonu’nun standart sözleşme maddelerine dayanır (GDPR madde 46). İsrail için Komisyon’un bir yeterlilik kararı vardır (GDPR madde 45).",
+          "Google da ABD’de veri işleyebilir. Google LLC, Komisyon’un yeterlilik kararı aldığı EU-U.S. Data Privacy Framework kapsamında sertifikalıdır."
+        ]
+      },
+      {
+        "h": "Veriler ne kadar süre saklanır",
+        "p": [
+          "Cihazınızdaki veriler, uygulamayı silene kadar kalır. Reklam verilerinin ne kadar saklanacağını Unity belirler; Unity’ye göre cihaz kimlikleri ve IP adresleri faturalandırma ve dolandırıcılığı önleme amacıyla 24 aya kadar saklanabilir. Google için bkz. [Google verileri nasıl saklar](retention). RevenueCat satın alma verilerini, satın alımları tanımak ve geri yüklemek için gerektiği sürece saklar."
+        ]
+      },
+      {
+        "h": "App Store’dan indirme",
+        "p": [
+          "Oyunu indirirken yapılan veri işlemeden Apple sorumludur; [Apple gizlilik politikası](apple) geçerlidir. Apple bize indirmeler ve kullanım hakkında toplu rakamlar sunar. Cihazınızda analizleri uygulama geliştiricilerle paylaşmayı kabul ettiyseniz çökme raporları da alabiliriz. Bunlar kimliğinizi bize göstermez."
+        ]
+      },
+      {
+        "h": "Çocuklar",
+        "p": [
+          "Oyun, App Store’un Çocuklar kategorisinde sunulmaz. 16 yaşın altındaki oyuncular için “Yaşınız” bölümünde açıklanan koruma geçerlidir. Ebeveynler ve veliler bize istedikleri zaman yazabilir."
+        ]
+      }
+    ],
+    "rightsNote": "Cihazınızdaki verilere erişemeyiz ve Unity ile Google tarafından işlenen reklam verilerini sizinle eşleştiremeyiz. Bu veriler için lütfen doğrudan bu şirketlere de başvurun; Unity’ye DPO@unity3d.com adresinden ulaşabilirsiniz.",
+    "changes": {
+      "h": "Değişiklikler",
+      "p": [
+        "Oyunun işlevleri veya yasal gereklilikler değiştiğinde bu politikayı güncelleriz. Burada yayımlanan sürüm geçerlidir."
+      ]
+    }
+  }
+}

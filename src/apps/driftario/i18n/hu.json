@@ -1,0 +1,248 @@
+{
+  "tagline": "Tartsd balra, tartsd jobbra, engedd el.",
+  "teaser": "Végtelen út, amelyen oldalazva a legjobb vezetni. A Driftario egyujjas driftjáték.",
+  "description": "A Driftario: Endless Drift egy hüvelykujjal játszható driftjáték iPhone-ra és iPadre, tizenkét autóval, hat tájjal és változó időjárással.",
+  "features": [
+    {
+      "h": "Elég egy hüvelykujj",
+      "p": "Tartsd nyomva a képernyő bal vagy jobb felét, és az autó megcsúszik. Engedd el, és kiegyenesedik. A többi időzítés kérdése."
+    },
+    {
+      "h": "Minden futam új út",
+      "p": "A kanyarok, sikánok és hajtűk minden alkalommal másképp követik egymást. Az egymás utáni tiszta driftek növelik a szorzódat."
+    },
+    {
+      "h": "Tizenkét autó",
+      "p": "Gyűjts gyémántokat vagy érd el a szükséges pontszámot, oldj fel autókat, és válassz fényezést a garázsban. Egyik autó sem gyorsabb a másiknál: csak a vezetésed számít."
+    },
+    {
+      "h": "Hat táj, nappal, éjszaka és eső",
+      "p": "A világos tengerparttól a havas hágóig. Vezetés közben változnak a fények, és tócsák gyűlnek az aszfalton."
+    }
+  ],
+  "shots": {
+    "autumn": "Drift egy őszi völgyben, gumifüsttel",
+    "night": "Éjszakai futam fényszórókkal egy erdőn át",
+    "garage": "Garázs mind a tizenkét autóval, egy piros áll a forgó emelvényen",
+    "snow": "Drift egy hófödte hágón",
+    "desert": "Kanyar a sivatagban kaktuszok között",
+    "rain": "Vizes út tócsákkal az esőben"
+  },
+  "scene": "Piros autó driftel egy kanyarban, mögötte gumifüst",
+  "factsTitle": "Jó tudni",
+  "facts": [
+    [
+      "Ár",
+      "Ingyenes, önkéntes videóhirdetésekkel"
+    ],
+    [
+      "Eszközök",
+      "iPhone és iPad, iOS vagy iPadOS 15 vagy újabb rendszerrel"
+    ],
+    [
+      "A játék nyelvei",
+      "44, mind elérhető kapcsolat nélkül"
+    ],
+    [
+      "Alkalmazáson belüli vásárlás",
+      "„{adFree}”: egyszeri vásárlás, nincs előfizetés"
+    ],
+    [
+      "Kapcsolat",
+      "Kapcsolat nélkül is játszható; a videókhoz és a vásárláshoz kapcsolat kell"
+    ],
+    [
+      "Fiók",
+      "Nem szükséges"
+    ]
+  ],
+  "support": {
+    "description": "Segítség és kapcsolat a Driftario: Endless Drift játékhoz.",
+    "faq": [
+      {
+        "h": "Hol tárolódik az előrehaladásom?",
+        "p": [
+          "Csak az eszközödön. Nincs fiók, és nálunk sincs másolat. Ha törlöd az appot, az előrehaladásod is törlődik. Az Apple-beállításaidtól függ, hogy szerepel-e az eszköz biztonsági mentésében."
+        ]
+      },
+      {
+        "h": "Játszhatok internetkapcsolat nélkül?",
+        "p": [
+          "Igen. Csak a jutalomért nézhető videókhoz, a „{adFree}” megvásárlásához és visszaállításához kell kapcsolat."
+        ]
+      },
+      {
+        "h": "Megnéztem egy videót, de hiányzik a jutalom.",
+        "p": [
+          "A jutalom akkor jár, ha a videó a végéig lejátszódott. Ha közben bezárult a játék, a következő indításkor kapod meg. Ha akkor is hiányzik, írj nekünk."
+        ]
+      },
+      {
+        "h": "Miért nincs elérhető videó?",
+        "p": [
+          "Néha éppen nincs megfelelő hirdetés, vagy túl gyenge a kapcsolat. Próbáld újra kicsit később. A gyémántjaidat és a feloldott autóidat ez nem érinti."
+        ]
+      },
+      {
+        "h": "Muszáj hirdetéseket néznem?",
+        "p": [
+          "Nem. Hirdetés csak akkor indul, ha te választod, például hogy egy ütközés után folytasd a futamot, vagy feloldj bizonyos autókat és fényezéseket."
+        ]
+      },
+      {
+        "h": "Mit kapok a „{adFree}” vásárlással?",
+        "p": [
+          "Egyszer fizetsz, nincs előfizetés. Ezután nem kell videó a Ronin, a Scoops és az Interceptor autóhoz, sem az arany és az obszidián fényezéshez, és akkor sem látnál automatikus hirdetéseket, ha egyszer bevezetnék őket. A szükséges pontszámok és a gyémántárak változatlanok. Ütközés után továbbra is választhatsz videót a futam folytatásához."
+        ]
+      },
+      {
+        "h": "Hogyan állítom vissza a vásárlásomat?",
+        "p": [
+          "A játékban nyisd meg a „{settings}” menüt, és koppints a „{restore}” elemre. Azt az Apple-fiókot használd, amellyel vásároltál. A fizetést és a visszatérítést az Apple intézi."
+        ]
+      },
+      {
+        "h": "Miért kérdezi a játék az életkoromat?",
+        "p": [
+          "Hogy a hirdetések megfeleljenek az életkorodnak. A szám az eszközödön marad. Az életkor a játékban nem módosítható; csak az app törlése után adhatod meg újra, ezzel azonban az előrehaladásod is törlődik."
+        ]
+      },
+      {
+        "h": "Hogyan módosítom a hirdetésekre vonatkozó választásomat?",
+        "p": [
+          "A játékban nyisd meg a „{settings}”, majd a „{adPrivacy}” elemet. Ez mindenhol megjelenik, ahol kötelező ilyen választást kínálni. A követési engedélyt az iOS beállításaiban módosíthatod: „{iosPrivacy}”, „{iosTracking}”."
+        ]
+      },
+      {
+        "h": "Hogyan törlöm az adataimat?",
+        "p": [
+          "Az app törlésével eltávolítod az eszközről az előrehaladásodat és a beállításaidat. Az [adatvédelmi tájékoztató](privacy) leírja, mit tehetsz a Unity, a Google, a RevenueCat és az Apple által kezelt adatokkal."
+        ]
+      }
+    ],
+    "details": [
+      "Az eszköz típusa, például iPhone 14",
+      "Az iOS vagy iPadOS verziója",
+      "A játék verziója, a beállítások alján látható"
+    ]
+  },
+  "privacy": {
+    "description": "A Driftario: Endless Drift játék adatvédelmi tájékoztatója iPhone-ra és iPadre.",
+    "intro": "Ez a tájékoztató leírja, milyen adatok kezelése történik, amikor iPhone-on vagy iPaden használod a Driftario: Endless Drift játékot.",
+    "short": [
+      "Nincs szükség fiókra, és nem kell regisztrálnod.",
+      "A pontszámok, az előrehaladás, a beállítások és a megadott életkor az eszközödön maradnak.",
+      "A hirdetések a Unitytől érkeznek, és csak akkor indulnak el, ha te választod őket. A Unity ehhez adatokat kezel, akkor is, amikor egy hirdetés előre betöltődik.",
+      "Az önkéntes vásárlást az Apple bonyolítja. A RevenueCat véletlenszerű azonosítóval ellenőrzi.",
+      "Ahol a törvény előírja, előbb megkérdezünk, és a választásodat bármikor módosíthatod. 16 éves kor alatt nincsenek személyre szabott hirdetések."
+    ],
+    "sections": [
+      {
+        "h": "Az eszközödön tárolt adatok",
+        "p": [
+          "A rekordok, az előrehaladás, a feloldott autók és fényezések, a gyémántok, a napi feladatok, a beállítások és a megadott életkor csak az eszközödön tárolódnak. Nem kerülnek hozzánk, és nem férünk hozzájuk. A tárolás a játék biztosításához szükséges (GDPR 6. cikk (1) bekezdés b) pont, a német TDDDG 25. § (2) bekezdés 2. pont).",
+          "Az adatok az app törléséig megmaradnak. Ha biztonsági mentést készítesz az eszközről, abban is lehet másolat; ezeket a mentéseket az Apple-nél kezeled."
+        ]
+      },
+      {
+        "h": "Az életkorod",
+        "p": [
+          "Az első indításkor a játék egyszer megkérdezi az életkorodat, hogy a hirdetések megfeleljenek neki. A szám az eszközödön marad. A hirdetési szolgáltatás csak azt tudja meg, hogy a hirdetéseknek gyerekek számára is megfelelőnek kell-e lenniük.",
+          "Ha 16 évesnél fiatalabb vagy, a játék sem hozzájárulási üzenetet, sem az Apple követési kérdését nem mutatja. Az Európai Gazdasági Térségben, az Egyesült Királyságban és Svájcban ilyenkor egyáltalán nem kapsz hirdetést. Máshol a hirdetések gyerekeknek megfelelő jelölést kapnak, nincsenek személyre szabva, és az adataid értékesítését elutasítjuk. A jogalap a kiskorúak védelméhez fűződő jogos érdekünk (GDPR 6. cikk (1) bekezdés f) pont).",
+          "Ahol törvény írja elő, például az USA egyes államaiban, a játék az iOS 26.2-től az Apple-től is lekérdezi a korcsoportodat. Ez csak fiatalabb csoportba sorolhat. Nem tároljuk és nem adjuk tovább."
+        ]
+      },
+      {
+        "h": "Hirdetések a Unityn keresztül",
+        "p": [
+          "A hirdetések videók, amelyeket te indítasz el jutalomért cserébe. A játék a Unity LevelPlay (ironSource) segítségével választja ki, és a Unity Ads segítségével jeleníti meg őket. Hogy egy videó készen álljon, előre betöltődik. A szolgáltató a Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. EU-s kapcsolattartója a Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Koppenhága, Dánia.",
+          "A hirdetések betöltésekor és megjelenítésekor a Unity a következő adatokat kezelheti:",
+          [
+            "IP-cím és az abból levezetett hozzávetőleges hely",
+            "eszköz- és appazonosítók; az Apple hirdetési azonosítója (IDFA) csak akkor, ha engedélyezted a követést",
+            "a megjelenített hirdetések és azok használata",
+            "az appal végzett műveletek, például indítások és megnézett videók",
+            "összeomlási, teljesítmény- és egyéb diagnosztikai adatok"
+          ],
+          "A Unity ezeket az adatokat a hirdetések kiválasztására, megjelenítésére és mérésére, a gyakoriságuk korlátozására, a csalás megelőzésére és a szolgáltatásai fejlesztésére használja. Ezért az adatkezelésért maga a Unity felel. Mi csak összesített statisztikákat látunk, például a megjelenített hirdetések számát és a bevételt.",
+          "A játék a Google AdMob, a Liftoff Monetize és a Moloco hirdetési hálózat szoftverét is tartalmazza. Ezek ki vannak kapcsolva, és nem jelenítenek meg hirdetést. Mielőtt ez változna, frissítjük ezt a tájékoztatót.",
+          "További információ: [a Unity adatvédelmi szabályzata](unity)."
+        ]
+      },
+      {
+        "h": "Hozzájárulás a hirdetésekhez",
+        "p": [
+          "A játék indításakor a Google User Messaging Platform (UMP) szolgáltatása ellenőrzi, szükséges-e a hozzájárulásod. Ehhez kapcsolat jön létre a Google-lel; a választásod az eszközödön tárolódik. Erre a törvényben előírt hozzájárulás beszerzéséhez és tiszteletben tartásához van szükség (GDPR 6. cikk (1) bekezdés c) és f) pont, TDDDG 25. § (2) bekezdés 2. pont).",
+          "Ahol hozzájárulás szükséges, különösen az Európai Gazdasági Térségben, az Egyesült Királyságban és Svájcban, az első hirdetés lekérése előtt a Google üzenete jelenik meg. Ez megnevezi a célokat és az érintett vállalatokat. A választásodat továbbítjuk a Unitynek. A hozzájárulásod nélkül vagy annak visszavonása után ott nem töltődik be hirdetés. A játék továbbra is játszható.",
+          "Ezekben az országokban a hozzájárulásod a jogalapja minden hirdetésnek és az eszközödhöz való hozzáférésnek (GDPR 6. cikk (1) bekezdés a) pont, TDDDG 25. § (1) bekezdés). Máshol az ingyenes játék finanszírozásához és a visszaélések megelőzéséhez fűződő jogos érdekünkre támaszkodunk (GDPR 6. cikk (1) bekezdés f) pont).",
+          "Az USA azon államaiban, amelyek biztosítják ezt a jogot, a játékban ugyanitt tiltakozhatsz az adataid értékesítése vagy megosztása és a célzott hirdetés ellen. A tiltakozásodat továbbítjuk a Unitynek.",
+          "A hozzájárulási üzenetet a Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Írország biztosítja. A Google ehhez kezelheti az IP-címedet és az eszközöd adatait; erre a [Google adatvédelmi irányelvei](google) vonatkoznak."
+        ]
+      },
+      {
+        "h": "Az Apple követési engedélye",
+        "p": [
+          "Ha a játék az Apple rendszerablakán (App Tracking Transparency) engedélyt kér a követésre, te döntöd el, használható-e a hirdetési azonosító. Engedély nélkül a játék nem kapja meg. Mindkét esetben játszhatsz."
+        ]
+      },
+      {
+        "h": "A választás módosítása vagy visszavonása",
+        "p": [
+          "A választásodat bármikor, a jövőre nézve módosíthatod:",
+          [
+            "A játékban: „{settings}”, majd „{adPrivacy}”. Ez mindenhol megjelenik, ahol kötelező ilyen választást kínálni.",
+            "Az eszközön: iOS-beállítások, „{iosPrivacy}”, „{iosTracking}”.",
+            "Egy Unity-hirdetésben: a hirdetés adatvédelmi ikonjával."
+          ],
+          "A visszavonás előtti adatkezelés jogszerű marad. A játék hozzájárulás nélkül is játszható."
+        ]
+      },
+      {
+        "h": "A „{adFree}” megvásárlása",
+        "p": [
+          "A vásárlás önkéntes. A fizetést az Apple bonyolítja; nem kapjuk meg a nevedet, az e-mail-címedet vagy a fizetési adataidat.",
+          "A vásárlás felismeréséhez és visszaállításához a játék a RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA szolgáltatását használja. A RevenueCat a megbízásunkból kezeli az adatokat (GDPR 28. cikk). A játék minden indításkor kapcsolatba lép a RevenueCattel, akkor is, ha semmit sem vásároltál. A következő adatok kezelése történik:",
+          [
+            "véletlenszerű azonosító, amely nem tartalmazza a nevedet vagy az e-mail-címedet",
+            "az Apple vásárlási bizonylata és a játékon belüli vásárlási előzmények",
+            "IP-cím, eszköztípus, operációs rendszer és a játék verziója",
+            "az utolsó kapcsolat időpontja"
+          ],
+          "A jogalap az adásvételi szerződés teljesítése és a vásárlási funkció biztosítása (GDPR 6. cikk (1) bekezdés b) pont, TDDDG 25. § (2) bekezdés 2. pont). További információ: [a RevenueCat adatvédelmi szabályzata](revenuecat)."
+        ]
+      },
+      {
+        "h": "Továbbítás EU-n kívüli országokba",
+        "p": [
+          "A Unity és a RevenueCat az Európai Gazdasági Térségen kívül is kezel adatokat, főként az USA-ban, a Unity Izraelben is. Mindkettő az Európai Bizottság általános szerződési feltételeire támaszkodik (GDPR 46. cikk). Izraelre vonatkozóan létezik bizottsági megfelelőségi határozat (GDPR 45. cikk).",
+          "A Google is kezelhet adatokat az USA-ban. A Google LLC tanúsítvánnyal rendelkezik az EU-U.S. Data Privacy Framework keretében, amelyre a Bizottság megfelelőségi határozatot fogadott el."
+        ]
+      },
+      {
+        "h": "Meddig tároljuk az adatokat",
+        "p": [
+          "Az eszközödön lévő adatok az app törléséig megmaradnak. A hirdetési adatok megőrzési idejét a Unity határozza meg; a Unity szerint az eszközazonosítók és az IP-címek számlázás és csalásmegelőzés céljából legfeljebb 24 hónapig őrizhetők meg. A Google esetében lásd: [hogyan őrzi meg a Google az adatokat](retention). A RevenueCat addig tárolja a vásárlási adatokat, amíg a vásárlások felismeréséhez és visszaállításához szükségesek."
+        ]
+      },
+      {
+        "h": "Letöltés az App Store-ból",
+        "p": [
+          "A játék letöltésekor történő adatkezelésért az Apple felel; erre az [Apple adatvédelmi szabályzata](apple) vonatkozik. Az Apple összesített számokat ad nekünk a letöltésekről és a használatról. Ha az eszközödön hozzájárultál az elemzések megosztásához az appfejlesztőkkel, összeomlási jelentéseket is kaphatunk. Ezekből nem tudjuk, ki vagy."
+        ]
+      },
+      {
+        "h": "Gyerekek",
+        "p": [
+          "A játék nem szerepel az App Store gyerekeknek szánt kategóriájában. A 16 évesnél fiatalabb játékosokra „Az életkorod” részben leírt védelem vonatkozik. A szülők és gondviselők bármikor írhatnak nekünk."
+        ]
+      }
+    ],
+    "rightsNote": "Nem férünk hozzá az eszközödön lévő adatokhoz, és a Unity és a Google által kezelt hirdetési adatokat nem tudjuk hozzád rendelni. Ezekkel az adatokkal közvetlenül e vállalatokhoz is fordulj; a Unityt a DPO@unity3d.com címen éred el.",
+    "changes": {
+      "h": "Változások",
+      "p": [
+        "Ezt a tájékoztatót akkor frissítjük, ha a játék funkciói vagy a jogi követelmények változnak. Az itt közzétett változat érvényes."
+      ]
+    }
+  }
+}

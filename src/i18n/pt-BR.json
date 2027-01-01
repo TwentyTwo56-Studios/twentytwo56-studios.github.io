@@ -1,0 +1,122 @@
+{
+  "name": "Português (Brasil)",
+  "ui": {
+    "skip": "Ir para o conteúdo",
+    "apps": "Apps",
+    "contact": "Contato",
+    "language": "Idioma",
+    "offer": "Ler esta página em português do Brasil",
+    "privacy": "Política de privacidade",
+    "support": "Suporte",
+    "imprint": "Informações legais",
+    "sitePrivacy": "Privacidade do site",
+    "about": "Sobre o jogo",
+    "soon": "Em breve na App Store",
+    "store": "Ver na App Store",
+    "updated": "Última atualização: {date}",
+    "home": "Início",
+    "footer": "Rodapé",
+    "lostTitle": "Esta página não existe",
+    "lostText": "O endereço pode estar com erro de digitação ou a página mudou de lugar.",
+    "lostLink": "Ir para a página inicial",
+    "pause": "Pausar vídeo",
+    "play": "Reproduzir vídeo"
+  },
+  "home": {
+    "description": "A TwentyTwo56 Studios é uma desenvolvedora independente de jogos e apps para celulares e tablets.",
+    "lead": "Criamos jogos e apps para celulares e tablets.",
+    "more": "Conheça o jogo",
+    "contactTitle": "Escreva para nós",
+    "contactText": "Dúvidas, problemas ou ideias sobre um dos nossos apps: lemos todas as mensagens."
+  },
+  "support": {
+    "faq": "Perguntas frequentes",
+    "writeTitle": "Ainda precisa de ajuda?",
+    "write": "Envie um e-mail e descreva brevemente o que aconteceu. Estes detalhes nos ajudam a encontrar a causa mais rápido:"
+  },
+  "imprint": {
+    "description": "Dados do fornecedor e de contato da TwentyTwo56 Studios.",
+    "law": "Informações conforme o § 5 da lei alemã de serviços digitais (DDG)",
+    "provider": "Fornecedor",
+    "contact": "Contato",
+    "email": "E-mail",
+    "phone": "Telefone",
+    "vat": "Número de identificação de IVA",
+    "bizid": "Número de identificação da empresa"
+  },
+  "legal": {
+    "controller": {
+      "h": "Quem é responsável",
+      "p": [
+        "Responsável pelo tratamento de dados nos termos do Regulamento Geral sobre a Proteção de Dados (GDPR) da União Europeia:",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Quando você entra em contato conosco",
+      "p": [
+        "Se você nos enviar um e-mail, tratamos seu endereço e o conteúdo da mensagem para responder. A base legal é nosso interesse legítimo em responder a consultas (art. 6(1)(f) do GDPR) ou, quando a consulta diz respeito a um contrato, o art. 6(1)(b) do GDPR. Excluímos a correspondência quando o assunto estiver resolvido, a menos que obrigações legais de guarda exijam um prazo maior.",
+        "Nossa caixa de e-mail é operada pelo Google (Gmail). Por isso, o Google também trata sua mensagem, possivelmente nos EUA; aplica-se a [política de privacidade do Google](google). Se você nos ligar, tratamos seu número de telefone e o que você nos contar para a mesma finalidade."
+      ]
+    },
+    "rights": {
+      "h": "Seus direitos",
+      "p": [
+        "De acordo com o GDPR, você tem o direito de:",
+        [
+          "acessar seus dados (art. 15)",
+          "corrigir dados incorretos (art. 16)",
+          "solicitar a exclusão dos seus dados (art. 17)",
+          "limitar o tratamento (art. 18)",
+          "receber em formato portátil os dados que você forneceu (art. 20)",
+          "retirar o consentimento a qualquer momento, com efeito para o futuro (art. 7(3))",
+          "apresentar reclamação a uma autoridade de proteção de dados, por exemplo onde você mora ou trabalha ou onde ocorreu a suposta infração (art. 77)"
+        ],
+        "Basta uma mensagem informal para o endereço acima."
+      ]
+    },
+    "object": {
+      "h": "Direito de oposição",
+      "p": [
+        "Quando o tratamento se baseia em interesses legítimos (art. 6(1)(f) do GDPR), você pode se opor a qualquer momento por motivos relacionados à sua situação particular (art. 21 do GDPR). Você pode se opor ao tratamento para marketing direto a qualquer momento, sem dar motivos."
+      ]
+    },
+    "duty": {
+      "h": "Sem obrigação, sem decisões automatizadas",
+      "p": [
+        "Nem a lei nem um contrato obrigam você a nos fornecer dados pessoais. Não tomamos decisões automatizadas nos termos do art. 22 do GDPR."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Como a TwentyTwo56 Studios lida com dados neste site.",
+    "intro": "Esta política se aplica a este site. Cada app tem sua própria política de privacidade.",
+    "short": [
+      "Este site não usa cookies, análises, publicidade nem conteúdo de terceiros.",
+      "Fontes e imagens vêm do mesmo servidor que as páginas.",
+      "Quando uma página é aberta, nosso provedor de hospedagem GitHub trata seu endereço IP."
+    ],
+    "sections": [
+      {
+        "h": "Hospedagem no GitHub Pages",
+        "p": [
+          "Este site é hospedado no GitHub Pages, um serviço da GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, EUA. Na Europa, a GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdã, Países Baixos, também é um ponto de contato.",
+          "Para entregar uma página, seu dispositivo transmite dados tecnicamente necessários, como endereço IP, endereço solicitado, horário e informações do navegador. Segundo o GitHub, os endereços IP dos visitantes são registrados e armazenados por motivos de segurança. Não temos acesso a esses registros.",
+          "A base legal é nosso interesse legítimo em um site seguro e confiável (art. 6(1)(f) do GDPR). O GitHub decide por quanto tempo os dados são armazenados. Os detalhes estão na [declaração de privacidade do GitHub](github)."
+        ]
+      },
+      {
+        "h": "Transferência para os EUA",
+        "p": [
+          "Os dados podem ser tratados nos EUA. O GitHub é certificado no EU-U.S. Data Privacy Framework, para o qual a Comissão Europeia adotou uma decisão de adequação (art. 45 do GDPR), e também se baseia nas cláusulas contratuais padrão da Comissão (art. 46 do GDPR)."
+        ]
+      },
+      {
+        "h": "Seleção de idioma",
+        "p": [
+          "A página inicial lê o idioma preferido do seu navegador para mostrar a versão certa. Isso acontece apenas no seu dispositivo. Se você mesmo escolher um idioma, o navegador guarda essa escolha no armazenamento local até você excluir os dados do site. Ela não é transmitida para nós. Isso é necessário para a função que você escolheu (§ 25(2) n.º 2 da lei alemã TDDDG)."
+        ]
+      }
+    ]
+  }
+}

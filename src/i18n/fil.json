@@ -1,0 +1,122 @@
+{
+  "name": "Filipino",
+  "ui": {
+    "skip": "Lumaktaw sa nilalaman",
+    "apps": "Mga app",
+    "contact": "Makipag-ugnayan",
+    "language": "Wika",
+    "offer": "Basahin ang pahinang ito sa Filipino",
+    "privacy": "Patakaran sa privacy",
+    "support": "Tulong",
+    "imprint": "Legal na impormasyon",
+    "sitePrivacy": "Privacy ng website",
+    "about": "Tungkol sa laro",
+    "soon": "Malapit na sa App Store",
+    "store": "Tingnan sa App Store",
+    "updated": "Huling na-update: {date}",
+    "home": "Home",
+    "footer": "Ibaba ng pahina",
+    "lostTitle": "Walang ganitong pahina",
+    "lostText": "Baka mali ang pagkaka-type ng address o inilipat na ang pahina.",
+    "lostLink": "Pumunta sa home page",
+    "pause": "I-pause ang video",
+    "play": "I-play ang video"
+  },
+  "home": {
+    "description": "Ang TwentyTwo56 Studios ay isang independiyenteng developer ng mga laro at app para sa telepono at tablet.",
+    "lead": "Gumagawa kami ng mga laro at app para sa telepono at tablet.",
+    "more": "Tingnan ang laro",
+    "contactTitle": "Sumulat sa amin",
+    "contactText": "May tanong, problema o ideya tungkol sa isa sa aming mga app: binabasa namin ang bawat mensahe."
+  },
+  "support": {
+    "faq": "Mga karaniwang tanong",
+    "writeTitle": "Kailangan mo pa ba ng tulong?",
+    "write": "Mag-email sa amin at ilarawan nang maikli ang nangyari. Nakakatulong ang mga detalyeng ito para mas mabilis naming mahanap ang dahilan:"
+  },
+  "imprint": {
+    "description": "Impormasyon ng provider at contact ng TwentyTwo56 Studios.",
+    "law": "Impormasyon ayon sa Seksyon 5 ng German Digital Services Act (DDG)",
+    "provider": "Provider",
+    "contact": "Contact",
+    "email": "Email",
+    "phone": "Telepono",
+    "vat": "Numero ng pagkakakilanlan sa VAT",
+    "bizid": "Numero ng pagkakakilanlan ng negosyo"
+  },
+  "legal": {
+    "controller": {
+      "h": "Sino ang responsable",
+      "p": [
+        "Controller ng pagproseso ng data ayon sa General Data Protection Regulation (GDPR):",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Kapag nakipag-ugnayan ka sa amin",
+      "p": [
+        "Kung mag-email ka sa amin, pinoproseso namin ang iyong address at ang nilalaman ng mensahe para makasagot. Ang legal na batayan ay ang aming lehitimong interes na sagutin ang mga tanong (Art. 6(1)(f) GDPR) o, kung tungkol sa kontrata ang tanong mo, Art. 6(1)(b) GDPR. Binubura namin ang mga sulat kapag naayos na ang usapin, maliban kung mas matagal ang hinihingi ng mga legal na tungkulin sa pag-iingat.",
+        "Pinapatakbo ng Google (Gmail) ang aming mailbox. Kaya pinoproseso rin ng Google ang mensahe mo, posibleng sa Estados Unidos; nalalapat ang [patakaran sa privacy ng Google](google). Kung tatawag ka sa amin, pinoproseso namin ang numero ng telepono mo at ang sasabihin mo para sa parehong layunin."
+      ]
+    },
+    "rights": {
+      "h": "Ang iyong mga karapatan",
+      "p": [
+        "Ayon sa GDPR, may karapatan kang:",
+        [
+          "i-access ang iyong data (Art. 15)",
+          "ipatama ang maling data (Art. 16)",
+          "ipabura ang iyong data (Art. 17)",
+          "ipalimita ang pagproseso (Art. 18)",
+          "makuha ang ibinigay mong data sa format na naililipat (Art. 20)",
+          "bawiin ang pahintulot anumang oras para sa hinaharap (Art. 7(3))",
+          "magreklamo sa awtoridad sa proteksyon ng data, halimbawa kung saan ka nakatira o nagtatrabaho o kung saan nangyari ang sinasabing paglabag (Art. 77)"
+        ],
+        "Sapat na ang isang simpleng mensahe sa address sa itaas."
+      ]
+    },
+    "object": {
+      "h": "Karapatang tumutol",
+      "p": [
+        "Kung nakabatay sa mga lehitimong interes ang pagproseso (Art. 6(1)(f) GDPR), maaari kang tumutol anumang oras dahil sa mga kadahilanang kaugnay ng iyong partikular na sitwasyon (Art. 21 GDPR). Maaari kang tumutol sa pagproseso para sa direktang marketing anumang oras nang hindi nagbibigay ng dahilan."
+      ]
+    },
+    "duty": {
+      "h": "Walang obligasyon, walang awtomatikong desisyon",
+      "p": [
+        "Walang batas o kontratang nag-oobliga sa iyo na magbigay sa amin ng personal na data. Hindi kami gumagawa ng mga awtomatikong desisyon ayon sa kahulugan ng Art. 22 GDPR."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Paano pinangangasiwaan ng TwentyTwo56 Studios ang data sa website na ito.",
+    "intro": "Nalalapat ang patakarang ito sa website na ito. May sariling patakaran sa privacy ang bawat app.",
+    "short": [
+      "Hindi naglalagay ng cookies ang website na ito at hindi gumagamit ng analytics, ads o nilalaman mula sa third party.",
+      "Galing sa parehong server ng mga pahina ang mga font at larawan.",
+      "Kapag binuksan ang isang pahina, pinoproseso ng aming host na GitHub ang iyong IP address."
+    ],
+    "sections": [
+      {
+        "h": "Hosting sa GitHub Pages",
+        "p": [
+          "Naka-host ang website na ito sa GitHub Pages, isang serbisyo ng GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Estados Unidos. Sa Europa, maaari ring makontak ang GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Netherlands.",
+          "Para maipakita ang isang pahina, nagpapadala ang device mo ng data na teknikal na kailangan, gaya ng IP address, hiniling na address, oras at mga detalye ng browser. Ayon sa GitHub, itinatala at iniimbak ang mga IP address ng mga bisita para sa seguridad. Wala kaming access sa mga talang ito.",
+          "Ang legal na batayan ay ang aming lehitimong interes sa isang ligtas at maaasahang website (Art. 6(1)(f) GDPR). Ang GitHub ang nagpapasya kung gaano katagal iniimbak ang data. Makikita ang mga detalye sa [pahayag sa privacy ng GitHub](github)."
+        ]
+      },
+      {
+        "h": "Paglipat sa Estados Unidos",
+        "p": [
+          "Maaaring iproseso ang data sa Estados Unidos. Sertipikado ang GitHub sa ilalim ng EU-U.S. Data Privacy Framework, na may desisyon ng European Commission na sapat ang proteksyon (Art. 45 GDPR), at umaasa rin ito sa mga standard contractual clause ng Komisyon (Art. 46 GDPR)."
+        ]
+      },
+      {
+        "h": "Pagpili ng wika",
+        "p": [
+          "Binabasa ng home page ang gustong wika ng browser mo para maipakita ang tamang bersyon. Sa device mo lang ito nangyayari. Kung ikaw mismo ang pipili ng wika, tatandaan ito ng browser sa lokal na storage hanggang burahin mo ang data ng website. Hindi ito ipinapadala sa amin. Kailangan ito para sa function na pinili mo (Seksyon 25(2) Blg. 2 ng German TDDDG)."
+        ]
+      }
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 {
   "tagline": "Links vasthouden, rechts vasthouden, loslaten.",
   "teaser": "Een eindeloze weg die je het best dwars rijdt. Driftario is een driftspel voor één duim.",
-  "description": "Driftario: Endless Drift is een driftspel voor één duim op iPhone en iPad, met dertien auto’s, zes landschappen en wisselend weer.",
+  "description": "Driftario: Endless Drift is een driftspel voor één duim op iPhone en iPad, met twaalf auto’s, zes landschappen en wisselend weer.",
   "features": [
     {
       "h": "Eén duim is genoeg",
@@ -12,8 +12,8 @@
       "p": "Bochten, chicanes en haarspeldbochten volgen elkaar telkens anders op. Zuivere drifts achter elkaar verhogen je vermenigvuldiger."
     },
     {
-      "h": "Dertien auto’s",
-      "p": "Verzamel diamanten, speel auto’s vrij en kies je lak in de garage. Geen auto is sneller dan een andere: alleen jouw rijden telt."
+      "h": "Twaalf auto’s",
+      "p": "Verzamel diamanten of haal de vereiste score, speel auto’s vrij en kies je lak in de garage. Geen auto is sneller dan een andere: alleen jouw rijden telt."
     },
     {
       "h": "Zes landschappen, dag, nacht en regen",
@@ -23,7 +23,7 @@
   "shots": {
     "autumn": "Drift door een herfstdal met bandenrook",
     "night": "Nachtrit met koplampen door een bos",
-    "garage": "Garage met een witte rallyauto op het draaiplateau",
+    "garage": "Garage met alle twaalf auto’s, een rode op het draaiplateau",
     "snow": "Drift op een besneeuwde pas",
     "desert": "Bocht in de woestijn tussen cactussen",
     "rain": "Natte weg met plassen in de regen"
@@ -33,7 +33,7 @@
   "facts": [
     [
       "Prijs",
-      "Gratis, met reclame"
+      "Gratis, met vrijwillige videoreclame"
     ],
     [
       "Apparaten",
@@ -41,11 +41,15 @@
     ],
     [
       "Talen in het spel",
-      "Engels en Duits"
+      "44, allemaal offline beschikbaar"
+    ],
+    [
+      "In-app-aankoop",
+      "“{adFree}”: eenmalige aankoop, geen abonnement"
     ],
     [
       "Verbinding",
-      "Offline speelbaar; alleen reclame heeft een verbinding nodig"
+      "Offline speelbaar; video’s en aankopen hebben een verbinding nodig"
     ],
     [
       "Account",
@@ -64,7 +68,7 @@
       {
         "h": "Kan ik zonder internetverbinding spelen?",
         "p": [
-          "Ja. Alleen reclame heeft een verbinding nodig, ook de video’s die je voor een beloning kunt bekijken."
+          "Ja. Alleen video’s voor een beloning, de aankoop van “{adFree}” en het herstellen daarvan hebben een verbinding nodig."
         ]
       },
       {
@@ -80,15 +84,39 @@
         ]
       },
       {
+        "h": "Moet ik reclame bekijken?",
+        "p": [
+          "Nee. Reclame wordt alleen afgespeeld als je daar zelf voor kiest, bijvoorbeeld om een rit na een crash voort te zetten of om bepaalde auto’s en lakken vrij te spelen."
+        ]
+      },
+      {
+        "h": "Wat krijg ik met “{adFree}”?",
+        "p": [
+          "Je betaalt één keer, er is geen abonnement. Daarna heb je geen video’s meer nodig voor de auto’s Ronin, Scoops en Interceptor en voor de lakken goud en obsidiaan, en zou je geen automatische reclame zien als die ooit wordt ingevoerd. Vereiste scores en diamantprijzen blijven gelijk. Na een crash kun je nog steeds een video kiezen om de rit voort te zetten."
+        ]
+      },
+      {
+        "h": "Hoe herstel ik mijn aankoop?",
+        "p": [
+          "Open in het spel “{settings}” en tik op “{restore}”. Gebruik het Apple-account waarmee je de aankoop hebt gedaan. Apple regelt de betaling en terugbetalingen."
+        ]
+      },
+      {
+        "h": "Waarom vraagt het spel naar mijn leeftijd?",
+        "p": [
+          "Zodat reclame bij je leeftijd past. Het getal blijft op je apparaat. De leeftijd kun je in het spel niet wijzigen; opnieuw invoeren kan alleen als je de app verwijdert, en daarmee verdwijnt ook je voortgang."
+        ]
+      },
+      {
         "h": "Hoe wijzig ik mijn keuze voor reclame?",
         "p": [
-          "Open in het spel “Settings” en daarna “Ad privacy options”. De optie verschijnt overal waar zo’n keuze verplicht is. De trackingtoestemming wijzig je in de iOS-instellingen onder “Privacy en beveiliging”, “Tracking”."
+          "Open in het spel “{settings}” en daarna “{adPrivacy}”. De optie verschijnt overal waar zo’n keuze verplicht is. De trackingtoestemming wijzig je in de iOS-instellingen onder “{iosPrivacy}”, “{iosTracking}”."
         ]
       },
       {
         "h": "Hoe verwijder ik mijn gegevens?",
         "p": [
-          "Verwijder de app om je voortgang en instellingen van het apparaat te wissen. In de [privacyverklaring](privacy) staat wat je kunt doen met gegevens die Google verwerkt."
+          "Verwijder de app om je voortgang en instellingen van het apparaat te wissen. In het [privacybeleid](privacy) staat hoe je omgaat met gegevens die Unity, Google, RevenueCat en Apple verwerken."
         ]
       }
     ],
@@ -103,23 +131,32 @@
     "intro": "Deze verklaring beschrijft welke gegevens worden verwerkt als je Driftario: Endless Drift op iPhone en iPad gebruikt.",
     "short": [
       "Je hebt geen account nodig en hoeft je niet te registreren.",
-      "Scores, voortgang en instellingen blijven op je apparaat.",
-      "Het spel wordt gefinancierd met reclame van Google AdMob. Google verwerkt daarvoor gegevens.",
-      "Waar de wet dat vereist, wordt het je vooraf gevraagd en kun je je keuze op elk moment wijzigen."
+      "Scores, voortgang, instellingen en de ingevoerde leeftijd blijven op je apparaat.",
+      "Reclame komt van Unity en wordt alleen afgespeeld als je ervoor kiest. Unity verwerkt daarvoor gegevens, ook wanneer reclame vooraf wordt geladen.",
+      "Apple handelt de vrijwillige aankoop af. RevenueCat controleert die onder een willekeurig kenmerk.",
+      "Waar de wet dat vereist, word je vooraf gevraagd en kun je je keuze altijd wijzigen. Onder de 16 jaar is er geen gepersonaliseerde reclame."
     ],
     "sections": [
       {
         "h": "Gegevens op je apparaat",
         "p": [
-          "Records, voortgang, vrijgespeelde auto’s en lakken, diamanten, dagelijkse taken en instellingen worden alleen op je apparaat opgeslagen. Ze worden niet naar ons verzonden en wij hebben er geen toegang toe. De opslag is nodig om het spel aan te bieden (art. 6, lid 1, onder b, AVG, artikel 25, lid 2, nr. 2, van de Duitse wet TDDDG).",
+          "Records, voortgang, vrijgespeelde auto’s en lakken, diamanten, dagtaken, instellingen en de ingevoerde leeftijd worden alleen op je apparaat opgeslagen. Ze worden niet naar ons verzonden en we hebben er geen toegang toe. Het opslaan is nodig om het spel aan te bieden (art. 6, lid 1, onder b, AVG, artikel 25, lid 2, punt 2, van de Duitse TDDDG).",
           "De gegevens blijven bewaard totdat je de app verwijdert. Als je reservekopieën van je apparaat maakt, kan daarin een kopie zitten; die reservekopieën beheer je via Apple."
         ]
       },
       {
-        "h": "Reclame via Google AdMob",
+        "h": "Je leeftijd",
         "p": [
-          "Het spel bevat de Google Mobile Ads SDK. Advertenties verschijnen tussen de ritten of, als je daarvoor kiest, als video in ruil voor een beloning. Voor gebruikers in de Europese Economische Ruimte en Zwitserland is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ierland, de aanbieder; elders is dat Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, VS.",
-          "Bij het laden en tonen van advertenties kan Google de volgende gegevens verwerken:",
+          "Bij de eerste start vraagt het spel één keer naar je leeftijd, zodat reclame daarbij past. Het getal blijft op je apparaat. De reclamedienst krijgt alleen te horen of reclame geschikt moet zijn voor kinderen.",
+          "Als je jonger bent dan 16, toont het spel geen toestemmingsbericht en geen trackingvraag van Apple. In de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitserland krijg je dan helemaal geen reclame. Elders wordt reclame gemarkeerd als geschikt voor kinderen en niet gepersonaliseerd, en de verkoop van je gegevens wordt geweigerd. De rechtsgrond is ons gerechtvaardigd belang om minderjarigen te beschermen (art. 6, lid 1, onder f, AVG).",
+          "Waar een wet dat vereist, zoals in sommige staten van de VS, vraagt het spel vanaf iOS 26.2 ook je leeftijdscategorie op bij Apple. Die kan je alleen in een jongere groep indelen. We slaan die niet op en geven die niet door."
+        ]
+      },
+      {
+        "h": "Reclame via Unity",
+        "p": [
+          "Reclame bestaat uit video’s die je zelf start in ruil voor een beloning. Het spel gebruikt Unity LevelPlay (ironSource) om ze te selecteren en Unity Ads om ze te leveren. Zodat er een video klaarstaat, wordt die vooraf geladen. De aanbieder is Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, VS. Het contactpunt in de EU is Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kopenhagen, Denemarken.",
+          "Bij het laden en tonen van reclame kan Unity de volgende gegevens verwerken:",
           [
             "IP-adres en de daaruit afgeleide globale locatie",
             "apparaat- en app-ID’s; Apples reclame-ID (IDFA) alleen als je tracking hebt toegestaan",
@@ -127,21 +164,19 @@
             "interacties met de app, zoals starts en bekeken video’s",
             "crash-, prestatie- en andere diagnosegegevens"
           ],
-          "Google gebruikt deze gegevens om advertenties te leveren en te meten, hun frequentie te beperken, fraude te voorkomen en zijn diensten te verbeteren. Afhankelijk van je keuze kunnen ook andere reclamepartners betrokken zijn die in het toestemmingsbericht staan. Wij en Google zijn elk zelfstandig verantwoordelijk voor de eigen verwerking. Zelf zien we in AdMob alleen samengevoegde statistieken, bijvoorbeeld het aantal getoonde advertenties en de inkomsten.",
-          "Meer informatie: [Hoe Google gegevens van partnerapps gebruikt](partner) en [privacybeleid van Google](google)."
+          "Unity gebruikt deze gegevens om reclame te selecteren, te leveren en te meten, de frequentie te beperken, fraude te voorkomen en zijn diensten te verbeteren. Unity is zelf verantwoordelijk voor deze verwerking. Wij zien alleen samengevoegde statistieken, bijvoorbeeld het aantal getoonde advertenties en de inkomsten.",
+          "Het spel bevat ook software van de reclamenetwerken Google AdMob, Liftoff Monetize en Moloco. Die is uitgeschakeld en levert geen reclame. Voordat dat verandert, passen we dit beleid aan.",
+          "Meer informatie: [privacybeleid van Unity](unity)."
         ]
       },
       {
         "h": "Toestemming voor reclame",
         "p": [
           "Bij het starten van het spel controleert het User Messaging Platform (UMP) van Google of je toestemming nodig is. Daarbij wordt verbinding met Google gemaakt; je keuze wordt op je apparaat opgeslagen. Dit is nodig om de wettelijk vereiste toestemming te vragen en te respecteren (art. 6, lid 1, onder c en f, AVG, artikel 25, lid 2, nr. 2, TDDDG).",
-          "Waar toestemming nodig is, met name in de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitserland, verschijnt een bericht voordat de eerste advertentie wordt opgevraagd. Afhankelijk van je keuze zijn deze advertenties mogelijk:",
-          [
-            "Gepersonaliseerde advertenties: gebaseerd op je interesses, alleen met je toestemming.",
-            "Niet-gepersonaliseerde advertenties: niet gebaseerd op je eerdere gedrag, maar bijvoorbeeld op de app en je globale locatie. Er kunnen nog wel ID’s worden gebruikt om herhaling te beperken, te meten en fraude te voorkomen. Ook voor de daarvoor nodige opslag en toegang op je apparaat is je toestemming vereist.",
-            "Beperkte advertenties: zonder personalisatie en zonder gebruik van lokale ID’s. Ze kunnen verschijnen als je weigert. Het is ook mogelijk dat er dan geen advertenties worden getoond."
-          ],
-          "Toestemming is de rechtsgrond voor gepersonaliseerde en niet-gepersonaliseerde advertenties (art. 6, lid 1, onder a, AVG, artikel 25, lid 1, TDDDG). Beperkte advertenties berusten op ons gerechtvaardigd belang om een gratis spel te financieren en misbruik te voorkomen (art. 6, lid 1, onder f, AVG)."
+          "Waar toestemming nodig is, met name in de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitserland, verschijnt een bericht van Google voordat de eerste advertentie wordt opgevraagd. Het noemt de doeleinden en de betrokken bedrijven. Je keuze wordt doorgegeven aan Unity. Zonder je toestemming, of nadat je die hebt ingetrokken, wordt daar geen reclame geladen. Het spel blijft speelbaar.",
+          "In deze landen is je toestemming de rechtsgrond voor alle reclame en voor de toegang tot je apparaat (art. 6, lid 1, onder a, AVG, artikel 25, lid 1, TDDDG). Elders baseren we ons op ons gerechtvaardigd belang om een gratis spel te financieren en misbruik te voorkomen (art. 6, lid 1, onder f, AVG).",
+          "In staten van de VS die dit recht kennen, kun je op dezelfde plek in het spel bezwaar maken tegen de verkoop of het delen van je gegevens en tegen gerichte reclame. Je bezwaar wordt doorgegeven aan Unity.",
+          "Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ierland, levert het toestemmingsbericht. Google kan daarvoor je IP-adres en apparaatgegevens verwerken; het [privacybeleid van Google](google) is van toepassing."
         ]
       },
       {
@@ -155,22 +190,38 @@
         "p": [
           "Je kunt je keuze op elk moment wijzigen met gevolgen voor de toekomst:",
           [
-            "In het spel: “Settings”, daarna “Ad privacy options”. De optie verschijnt overal waar zo’n keuze verplicht is.",
-            "Op het apparaat: iOS-instellingen, “Privacy en beveiliging”, “Tracking”."
+            "In het spel: “{settings}”, daarna “{adPrivacy}”. De optie verschijnt overal waar zo’n keuze verplicht is.",
+            "Op het apparaat: iOS-instellingen, “{iosPrivacy}”, “{iosTracking}”.",
+            "In een advertentie van Unity: via het privacypictogram in de advertentie."
           ],
           "Verwerking van vóór de intrekking blijft rechtmatig. Het spel blijft ook zonder toestemming speelbaar."
         ]
       },
       {
+        "h": "Aankoop van “{adFree}”",
+        "p": [
+          "De aankoop is vrijwillig. Apple handelt de betaling af; wij ontvangen niet je naam, je e-mailadres of je betaalgegevens.",
+          "Om de aankoop te herkennen en te herstellen, gebruikt het spel RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, VS. RevenueCat verwerkt de gegevens in onze opdracht (art. 28 AVG). Het spel maakt bij elke start verbinding met RevenueCat, ook als je niets hebt gekocht. De volgende gegevens worden verwerkt:",
+          [
+            "een willekeurig kenmerk dat je naam en je e-mailadres niet bevat",
+            "het aankoopbewijs van Apple en de aankoopgeschiedenis in dit spel",
+            "IP-adres, type apparaat, besturingssysteem en versie van het spel",
+            "het tijdstip van het laatste contact"
+          ],
+          "De rechtsgrond is de uitvoering van de koopovereenkomst en het aanbieden van de aankoopfunctie (art. 6, lid 1, onder b, AVG, artikel 25, lid 2, punt 2, TDDDG). Meer informatie: [privacybeleid van RevenueCat](revenuecat)."
+        ]
+      },
+      {
         "h": "Doorgifte aan landen buiten de EU",
         "p": [
-          "Google kan gegevens ook buiten de Europese Economische Ruimte verwerken, met name in de VS. Google LLC is gecertificeerd onder het EU-VS-gegevensbeschermingskader (Data Privacy Framework), waarvoor de Europese Commissie een adequaatheidsbesluit heeft vastgesteld (art. 45 AVG). Voor andere doorgiften baseert Google zich onder meer op de modelcontractbepalingen van de Commissie (art. 46 AVG)."
+          "Unity en RevenueCat verwerken ook gegevens buiten de Europese Economische Ruimte, met name in de VS, en Unity ook in Israël. Beide baseren zich op de standaardcontractbepalingen van de Europese Commissie (art. 46 AVG). Voor Israël bestaat een adequaatheidsbesluit van de Commissie (art. 45 AVG).",
+          "Ook Google kan gegevens in de VS verwerken. Google LLC is gecertificeerd onder het EU-U.S. Data Privacy Framework, waarvoor de Commissie een adequaatheidsbesluit heeft vastgesteld."
         ]
       },
       {
         "h": "Hoelang gegevens worden bewaard",
         "p": [
-          "Gegevens op je apparaat blijven bewaard totdat je de app verwijdert. Google bepaalt hoelang reclamegegevens worden bewaard; zie [Hoe Google gegevens bewaart](retention). Zelf bewaren we geen persoonsgegevens uit het gebruik van het spel."
+          "Gegevens op je apparaat blijven bewaard totdat je de app verwijdert. Unity bepaalt hoe lang het reclamegegevens bewaart; volgens Unity kunnen apparaatkenmerken en IP-adressen tot 24 maanden worden bewaard voor facturering en fraudepreventie. Voor Google, zie [hoe Google gegevens bewaart](retention). RevenueCat bewaart aankoopgegevens zolang die nodig zijn om aankopen te herkennen en te herstellen."
         ]
       },
       {
@@ -182,11 +233,11 @@
       {
         "h": "Kinderen",
         "p": [
-          "Het spel wordt niet aangeboden in de categorie Kinderen van de App Store. Kinderen zouden samen met hun ouders of voogden over reclame moeten beslissen."
+          "Het spel wordt niet aangeboden in de categorie Kinderen van de App Store. Voor spelers jonger dan 16 geldt de bescherming die onder “Je leeftijd” wordt beschreven. Ouders en voogden kunnen ons altijd schrijven."
         ]
       }
     ],
-    "rightsNote": "Wij hebben geen toegang tot de gegevens op je apparaat en kunnen de door Google verwerkte reclamegegevens niet aan jou koppelen. Neem voor die gegevens ook rechtstreeks contact op met Google.",
+    "rightsNote": "We hebben geen toegang tot de gegevens op je apparaat en kunnen de reclamegegevens die Unity en Google verwerken niet aan jou koppelen. Neem voor die gegevens ook rechtstreeks contact op met deze bedrijven; Unity bereik je via DPO@unity3d.com.",
     "changes": {
       "h": "Wijzigingen",
       "p": [

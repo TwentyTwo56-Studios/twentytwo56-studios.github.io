@@ -1,11 +1,60 @@
 {
   "origin": "https://twentytwo56-studios.github.io",
-  "languages": ["en", "de", "fr", "es", "it", "pt", "nl", "pl", "sv", "da", "nb", "fi", "cs", "el", "ro"],
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "es-419",
+    "it",
+    "pt",
+    "pt-BR",
+    "nl",
+    "pl",
+    "cs",
+    "sk",
+    "hu",
+    "ro",
+    "bg",
+    "hr",
+    "sr",
+    "sl",
+    "el",
+    "da",
+    "sv",
+    "nb",
+    "fi",
+    "et",
+    "lv",
+    "lt",
+    "tr",
+    "uk",
+    "ru",
+    "ar",
+    "he",
+    "fa",
+    "hi",
+    "bn",
+    "ur",
+    "th",
+    "vi",
+    "id",
+    "ms",
+    "fil",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+  ],
   "legalDate": "2026-12-28",
   "studio": {
     "name": "TwentyTwo56 Studios",
     "owner": "Elia-Matteo Schieb",
-    "address": ["c/o IP-Management #13581", "Ludwig-Erhard-Str. 18", "20459 Hamburg"],
+    "address": [
+      "c/o IP-Management #13581",
+      "Ludwig-Erhard-Str. 18",
+      "20459 Hamburg"
+    ],
     "country": "DE",
     "email": "twentytwo56studios@gmail.com",
     "phone": "+49 159 06730194",
@@ -13,12 +62,17 @@
     "businessId": null
   },
   "links": {
-    "partner": "https://policies.google.com/technologies/partner-sites",
     "google": "https://policies.google.com/privacy",
     "retention": "https://policies.google.com/technologies/retention",
     "apple": "https://www.apple.com/legal/privacy/",
-    "github": "https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement"
+    "github": "https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement",
+    "unity": "https://unity.com/legal/game-player-and-app-user-privacy-policy",
+    "revenuecat": "https://www.revenuecat.com/privacy"
   },
-  "appAds": ["google.com, pub-2279549664662528, DIRECT, f08c47fec0942fa0"],
-  "apps": ["driftario"]
+  "appAds": [
+    "google.com, pub-2279549664662528, DIRECT, f08c47fec0942fa0"
+  ],
+  "apps": [
+    "driftario"
+  ]
 }

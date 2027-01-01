@@ -1,0 +1,248 @@
+{
+  "tagline": "Tahan kiri, tahan kanan, lepaskan.",
+  "teaser": "Jalan tanpa penghujung yang paling seronok dipandu secara mengiring. Driftario ialah permainan drift untuk satu ibu jari.",
+  "description": "Driftario: Endless Drift ialah permainan drift satu ibu jari untuk iPhone dan iPad dengan dua belas kereta, enam landskap dan cuaca yang berubah-ubah.",
+  "features": [
+    {
+      "h": "Satu ibu jari sudah cukup",
+      "p": "Tahan separuh kiri atau kanan skrin dan kereta akan menggelongsor. Lepaskan dan kereta kembali lurus. Selebihnya soal masa yang tepat."
+    },
+    {
+      "h": "Jalan baharu setiap kali",
+      "p": "Selekoh, chicane dan selekoh tajam disusun berbeza setiap kali. Drift kemas yang berturut-turut menaikkan pengganda anda."
+    },
+    {
+      "h": "Dua belas kereta",
+      "p": "Kumpul berlian atau capai skor yang diperlukan, buka kunci kereta dan pilih cat di garaj. Tiada kereta yang lebih laju daripada yang lain: hanya pemanduan anda yang penting."
+    },
+    {
+      "h": "Enam landskap, siang, malam dan hujan",
+      "p": "Dari pantai yang cerah hingga ke genting bersalji. Cahaya berubah semasa anda memandu dan lopak air terbentuk di atas jalan."
+    }
+  ],
+  "shots": {
+    "autumn": "Drift melalui lembah musim luruh dengan asap tayar",
+    "night": "Pemanduan malam dengan lampu depan melalui hutan",
+    "garage": "Garaj dengan kesemua dua belas kereta, sebuah berwarna merah di atas pentas berputar",
+    "snow": "Drift di genting yang diliputi salji",
+    "desert": "Selekoh di gurun di antara pokok kaktus",
+    "rain": "Jalan basah dengan lopak air dalam hujan"
+  },
+  "scene": "Kereta merah drift di selekoh dengan asap tayar di belakangnya",
+  "factsTitle": "Perkara yang perlu diketahui",
+  "facts": [
+    [
+      "Harga",
+      "Percuma, dengan iklan video yang dipilih sendiri"
+    ],
+    [
+      "Peranti",
+      "iPhone dan iPad dengan iOS atau iPadOS 15 atau lebih baharu"
+    ],
+    [
+      "Bahasa dalam permainan",
+      "44, semuanya tersedia di luar talian"
+    ],
+    [
+      "Pembelian dalam apl",
+      "“{adFree}”: pembelian sekali sahaja, tiada langganan"
+    ],
+    [
+      "Sambungan",
+      "Boleh dimainkan di luar talian; video dan pembelian memerlukan sambungan"
+    ],
+    [
+      "Akaun",
+      "Tidak diperlukan"
+    ]
+  ],
+  "support": {
+    "description": "Bantuan dan hubungan untuk Driftario: Endless Drift.",
+    "faq": [
+      {
+        "h": "Di manakah kemajuan saya disimpan?",
+        "p": [
+          "Hanya pada peranti anda. Tiada akaun dan tiada salinan pada kami. Jika anda memadamkan apl, kemajuan anda turut dipadamkan. Sama ada ia termasuk dalam sandaran peranti bergantung pada tetapan Apple anda."
+        ]
+      },
+      {
+        "h": "Bolehkah saya bermain tanpa internet?",
+        "p": [
+          "Ya. Hanya video berganjaran, pembelian “{adFree}” dan pemulihannya memerlukan sambungan."
+        ]
+      },
+      {
+        "h": "Saya sudah menonton video tetapi ganjarannya tiada.",
+        "p": [
+          "Ganjaran ditambah selepas video ditonton hingga tamat. Jika permainan tertutup di tengah jalan, ganjaran ditambah apabila permainan dibuka semula. Jika masih tiada, tulis kepada kami."
+        ]
+      },
+      {
+        "h": "Mengapakah tiada video tersedia?",
+        "p": [
+          "Kadangkala tiada iklan yang sesuai atau sambungan terlalu lemah. Cuba lagi sebentar kemudian. Berlian dan kereta anda yang sudah dibuka kunci tidak terjejas."
+        ]
+      },
+      {
+        "h": "Adakah saya perlu menonton iklan?",
+        "p": [
+          "Tidak. Iklan hanya dimainkan apabila anda memilihnya, contohnya untuk meneruskan pemanduan selepas perlanggaran atau membuka kunci kereta dan cat tertentu."
+        ]
+      },
+      {
+        "h": "Apakah yang saya dapat dengan “{adFree}”?",
+        "p": [
+          "Anda membayar sekali sahaja, tanpa langganan. Selepas itu anda tidak perlu menonton video untuk kereta Ronin, Scoops dan Interceptor serta cat Emas dan Obsidian, dan tidak akan melihat iklan automatik jika ia ditambah suatu hari nanti. Skor yang diperlukan dan harga berlian kekal sama. Selepas perlanggaran anda masih boleh memilih video untuk meneruskan pemanduan."
+        ]
+      },
+      {
+        "h": "Bagaimanakah saya memulihkan pembelian saya?",
+        "p": [
+          "Dalam permainan, buka “{settings}” dan ketik “{restore}”. Gunakan akaun Apple yang anda gunakan semasa membeli. Apple mengendalikan pembayaran dan bayaran balik."
+        ]
+      },
+      {
+        "h": "Mengapakah permainan bertanya umur saya?",
+        "p": [
+          "Supaya iklan sesuai dengan umur anda. Nombor itu kekal pada peranti anda. Umur tidak boleh ditukar dalam permainan; anda hanya boleh memasukkannya semula dengan memadamkan apl, dan ini turut memadamkan kemajuan anda."
+        ]
+      },
+      {
+        "h": "Bagaimanakah saya menukar pilihan saya tentang iklan?",
+        "p": [
+          "Dalam permainan, buka “{settings}” kemudian “{adPrivacy}”. Pilihan ini muncul di tempat yang mewajibkannya. Tukar kebenaran penjejakan dalam tetapan iOS di “{iosPrivacy}”, “{iosTracking}”."
+        ]
+      },
+      {
+        "h": "Bagaimanakah saya memadamkan data saya?",
+        "p": [
+          "Padamkan apl untuk membuang kemajuan dan tetapan daripada peranti. [Dasar privasi](privacy) menerangkan perkara yang boleh anda lakukan dengan data yang diproses oleh Unity, Google, RevenueCat dan Apple."
+        ]
+      }
+    ],
+    "details": [
+      "Model peranti, contohnya iPhone 14",
+      "Versi iOS atau iPadOS",
+      "Versi permainan, tertera di bahagian paling bawah tetapan"
+    ]
+  },
+  "privacy": {
+    "description": "Dasar privasi permainan Driftario: Endless Drift pada iPhone dan iPad.",
+    "intro": "Dasar ini menerangkan data yang diproses apabila anda menggunakan Driftario: Endless Drift pada iPhone dan iPad.",
+    "short": [
+      "Anda tidak memerlukan akaun dan tidak perlu mendaftar.",
+      "Skor, kemajuan, tetapan dan umur yang anda masukkan kekal pada peranti anda.",
+      "Iklan datang daripada Unity dan hanya dimainkan apabila anda memilihnya. Untuk itu Unity memproses data, termasuk semasa iklan dimuatkan lebih awal.",
+      "Apple mengendalikan pembelian pilihan. RevenueCat menyemaknya dengan pengecam rawak.",
+      "Jika dikehendaki undang-undang, anda ditanya dahulu, dan anda boleh menukar pilihan pada bila-bila masa. Di bawah 16 tahun tiada iklan diperibadikan."
+    ],
+    "sections": [
+      {
+        "h": "Data yang disimpan pada peranti anda",
+        "p": [
+          "Rekod, kemajuan, kereta dan cat yang dibuka kunci, berlian, tugasan harian, tetapan dan umur yang anda masukkan hanya disimpan pada peranti anda. Data itu tidak dihantar kepada kami dan kami tidak dapat mengaksesnya. Penyimpanan ini perlu untuk menyediakan permainan (Perkara 6(1)(b) GDPR, Seksyen 25(2) No. 2 undang-undang Jerman TDDDG).",
+          "Data kekal sehingga anda memadamkan apl. Jika anda membuat sandaran peranti, salinannya mungkin ada di dalamnya; anda mengurus sandaran ini melalui Apple."
+        ]
+      },
+      {
+        "h": "Umur anda",
+        "p": [
+          "Semasa dibuka kali pertama, permainan bertanya umur anda sekali supaya iklan sesuai. Nombor itu kekal pada peranti anda. Perkhidmatan iklan hanya mengetahui sama ada iklan mesti sesuai untuk kanak-kanak.",
+          "Jika anda berumur bawah 16 tahun, permainan tidak memaparkan mesej persetujuan mahupun soalan penjejakan daripada Apple. Di Kawasan Ekonomi Eropah, United Kingdom dan Switzerland anda tidak menerima iklan langsung. Di tempat lain iklan ditandakan sesuai untuk kanak-kanak dan tidak diperibadikan, dan penjualan data anda ditolak. Asas undang-undangnya ialah kepentingan sah kami untuk melindungi golongan bawah umur (Perkara 6(1)(f) GDPR).",
+          "Jika dikehendaki undang-undang, contohnya di beberapa negeri AS, mulai iOS 26.2 permainan juga meminta julat umur anda daripada Apple. Julat itu hanya boleh meletakkan anda dalam kumpulan yang lebih muda. Kami tidak menyimpannya dan tidak menyerahkannya kepada pihak lain."
+        ]
+      },
+      {
+        "h": "Iklan melalui Unity",
+        "p": [
+          "Iklan ialah video yang anda mainkan sendiri untuk mendapat ganjaran. Permainan menggunakan Unity LevelPlay (ironSource) untuk memilihnya dan Unity Ads untuk memaparkannya. Supaya sedia, video dimuatkan lebih awal. Penyedianya ialah Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, Amerika Syarikat. Hubungan di EU ialah Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, Denmark.",
+          "Semasa memuatkan dan memaparkan iklan, Unity mungkin memproses data berikut:",
+          [
+            "Alamat IP dan anggaran lokasi yang diperoleh daripadanya",
+            "Pengecam peranti dan apl; pengecam pengiklanan Apple (IDFA) hanya jika anda membenarkan penjejakan",
+            "Iklan yang dipaparkan dan cara ia digunakan",
+            "Interaksi dengan apl, seperti apabila dibuka dan video yang ditonton",
+            "Data ranap sistem, prestasi dan diagnostik lain"
+          ],
+          "Unity menggunakan data ini untuk memilih, memaparkan dan mengukur iklan, mengehadkan kekerapannya, mencegah penipuan dan menambah baik perkhidmatannya. Unity sendiri bertanggungjawab atas pemprosesan ini. Kami hanya melihat statistik terkumpul, contohnya bilangan iklan yang dipaparkan dan hasilnya.",
+          "Permainan juga mengandungi perisian rangkaian iklan Google AdMob, Liftoff Monetize dan Moloco. Perisian itu dimatikan dan tidak memaparkan iklan. Kami akan mengemas kini dasar ini sebelum perkara itu berubah.",
+          "Maklumat lanjut: [dasar privasi Unity](unity)."
+        ]
+      },
+      {
+        "h": "Persetujuan untuk iklan",
+        "p": [
+          "Apabila permainan bermula, User Messaging Platform (UMP) Google menyemak sama ada persetujuan anda diperlukan. Untuk itu sambungan dibuat ke Google; pilihan anda disimpan pada peranti anda. Ini perlu untuk mendapatkan dan mematuhi persetujuan yang dikehendaki undang-undang (Perkara 6(1)(c) dan (f) GDPR, Seksyen 25(2) No. 2 TDDDG).",
+          "Di tempat yang memerlukan persetujuan, terutamanya di Kawasan Ekonomi Eropah, United Kingdom dan Switzerland, mesej Google muncul sebelum iklan pertama diminta. Mesej itu menyebut tujuan dan syarikat yang terlibat. Pilihan anda dihantar kepada Unity. Tanpa persetujuan anda atau selepas ditarik balik, tiada iklan dimuatkan di sana. Permainan masih boleh dimainkan.",
+          "Di negara-negara ini persetujuan anda ialah asas undang-undang untuk semua iklan dan akses kepada peranti anda (Perkara 6(1)(a) GDPR, Seksyen 25(1) TDDDG). Di tempat lain kami bergantung pada kepentingan sah kami untuk membiayai permainan percuma dan mencegah penyalahgunaan (Perkara 6(1)(f) GDPR).",
+          "Di negeri-negeri AS yang memberikan hak ini, anda boleh membantah penjualan atau perkongsian data anda serta pengiklanan bersasar di tempat yang sama dalam permainan. Bantahan anda dihantar kepada Unity.",
+          "Mesej persetujuan disediakan oleh Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. Untuk itu Google mungkin memproses alamat IP dan butiran peranti anda; [dasar privasi Google](google) terpakai."
+        ]
+      },
+      {
+        "h": "Kebenaran penjejakan Apple",
+        "p": [
+          "Jika permainan meminta kebenaran untuk menjejak melalui tetingkap sistem Apple (App Tracking Transparency), anda memutuskan sama ada pengecam pengiklanan boleh digunakan. Tanpa kebenaran, permainan tidak menerimanya. Anda boleh bermain dalam kedua-dua keadaan."
+        ]
+      },
+      {
+        "h": "Menukar atau menarik balik pilihan anda",
+        "p": [
+          "Anda boleh menukar pilihan pada bila-bila masa untuk masa hadapan:",
+          [
+            "Dalam permainan: “{settings}”, kemudian “{adPrivacy}”. Pilihan ini muncul di tempat yang mewajibkannya.",
+            "Pada peranti: tetapan iOS, “{iosPrivacy}”, “{iosTracking}”.",
+            "Dalam iklan Unity: melalui ikon privasi dalam iklan."
+          ],
+          "Pemprosesan sebelum penarikan balik kekal sah. Permainan juga boleh dimainkan tanpa persetujuan."
+        ]
+      },
+      {
+        "h": "Pembelian “{adFree}”",
+        "p": [
+          "Pembelian ini adalah pilihan. Apple mengendalikan pembayaran; kami tidak menerima nama, alamat e-mel atau butiran pembayaran anda.",
+          "Untuk mengenali dan memulihkan pembelian, permainan menggunakan RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, Amerika Syarikat. RevenueCat memproses data bagi pihak kami (Perkara 28 GDPR). Permainan menghubungi RevenueCat setiap kali dibuka, walaupun anda tidak membeli apa-apa. Data berikut diproses:",
+          [
+            "Pengecam rawak yang tidak mengandungi nama atau alamat e-mel anda",
+            "Resit pembelian Apple dan sejarah pembelian dalam permainan ini",
+            "Alamat IP, jenis peranti, sistem pengendalian dan versi permainan",
+            "Masa hubungan terakhir"
+          ],
+          "Asas undang-undangnya ialah pelaksanaan kontrak pembelian dan penyediaan fungsi pembelian (Perkara 6(1)(b) GDPR, Seksyen 25(2) No. 2 TDDDG). Maklumat lanjut: [dasar privasi RevenueCat](revenuecat)."
+        ]
+      },
+      {
+        "h": "Pemindahan ke negara di luar EU",
+        "p": [
+          "Unity dan RevenueCat juga memproses data di luar Kawasan Ekonomi Eropah, terutamanya di Amerika Syarikat, dan Unity juga di Israel. Kedua-duanya bergantung pada klausa kontrak standard Suruhanjaya Eropah (Perkara 46 GDPR). Bagi Israel terdapat keputusan kecukupan Suruhanjaya (Perkara 45 GDPR).",
+          "Google juga mungkin memproses data di Amerika Syarikat. Google LLC diperakui di bawah EU-U.S. Data Privacy Framework, yang untuknya Suruhanjaya telah membuat keputusan kecukupan."
+        ]
+      },
+      {
+        "h": "Berapa lama data disimpan",
+        "p": [
+          "Data pada peranti anda kekal sehingga anda memadamkan apl. Unity menentukan berapa lama data iklan disimpan; menurut Unity, pengecam peranti dan alamat IP boleh disimpan sehingga 24 bulan untuk pengebilan dan pencegahan penipuan. Bagi Google, lihat [cara Google menyimpan data](retention). RevenueCat menyimpan data pembelian selagi diperlukan untuk mengenali dan memulihkan pembelian."
+        ]
+      },
+      {
+        "h": "Muat turun melalui App Store",
+        "p": [
+          "Apple bertanggungjawab atas pemprosesan data semasa anda memuat turun permainan; [dasar privasi Apple](apple) terpakai. Apple memberi kami angka terkumpul tentang muat turun dan penggunaan. Jika anda telah bersetuju pada peranti anda untuk berkongsi analitis dengan pembangun apl, kami juga mungkin menerima laporan ranap sistem. Laporan itu tidak mendedahkan identiti anda kepada kami."
+        ]
+      },
+      {
+        "h": "Kanak-kanak",
+        "p": [
+          "Permainan ini tidak ditawarkan dalam kategori kanak-kanak App Store. Bagi pemain bawah 16 tahun, perlindungan yang diterangkan dalam “Umur anda” terpakai. Ibu bapa dan penjaga boleh menulis kepada kami pada bila-bila masa."
+        ]
+      }
+    ],
+    "rightsNote": "Kami tidak mempunyai akses kepada data pada peranti anda dan tidak dapat mengaitkan data iklan yang diproses oleh Unity dan Google dengan anda. Untuk data ini, hubungi juga syarikat tersebut secara terus; Unity boleh dihubungi di DPO@unity3d.com.",
+    "changes": {
+      "h": "Perubahan",
+      "p": [
+        "Kami mengemas kini dasar ini apabila fungsi permainan atau keperluan undang-undang berubah. Versi yang diterbitkan di sini ialah versi yang terpakai."
+      ]
+    }
+  }
+}

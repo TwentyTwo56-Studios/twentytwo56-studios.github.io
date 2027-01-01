@@ -1,0 +1,122 @@
+{
+  "name": "Lietuvių",
+  "ui": {
+    "skip": "Pereiti prie turinio",
+    "apps": "Programėlės",
+    "contact": "Kontaktai",
+    "language": "Kalba",
+    "offer": "Skaityti šį puslapį lietuviškai",
+    "privacy": "Privatumo politika",
+    "support": "Pagalba",
+    "imprint": "Teisinė informacija",
+    "sitePrivacy": "Svetainės privatumas",
+    "about": "Apie žaidimą",
+    "soon": "Netrukus „App Store“",
+    "store": "Žiūrėti „App Store“",
+    "updated": "Paskutinį kartą atnaujinta: {date}",
+    "home": "Pradžia",
+    "footer": "Poraštė",
+    "lostTitle": "Tokio puslapio nėra",
+    "lostText": "Galbūt adresas parašytas su klaida arba puslapis perkeltas.",
+    "lostLink": "Eiti į pradžios puslapį",
+    "pause": "Pristabdyti vaizdo įrašą",
+    "play": "Leisti vaizdo įrašą"
+  },
+  "home": {
+    "description": "„TwentyTwo56 Studios“ yra nepriklausoma telefonams ir planšetėms skirtų žaidimų ir programėlių kūrėja.",
+    "lead": "Kuriame žaidimus ir programėles telefonams ir planšetėms.",
+    "more": "Susipažinkite su žaidimu",
+    "contactTitle": "Parašykite mums",
+    "contactText": "Klausimai, problemos ar idėjos apie kurią nors mūsų programėlę: perskaitome kiekvieną laišką."
+  },
+  "support": {
+    "faq": "Dažni klausimai",
+    "writeTitle": "Vis dar reikia pagalbos?",
+    "write": "Atsiųskite mums el. laišką ir trumpai aprašykite, kas nutiko. Šie duomenys padeda greičiau rasti priežastį:"
+  },
+  "imprint": {
+    "description": "„TwentyTwo56 Studios“ teikėjo ir kontaktiniai duomenys.",
+    "law": "Informacija pagal Vokietijos skaitmeninių paslaugų įstatymo (DDG) 5 straipsnį",
+    "provider": "Teikėjas",
+    "contact": "Kontaktai",
+    "email": "El. paštas",
+    "phone": "Telefonas",
+    "vat": "PVM mokėtojo kodas",
+    "bizid": "Įmonės identifikavimo numeris"
+  },
+  "legal": {
+    "controller": {
+      "h": "Kas atsakingas",
+      "p": [
+        "Duomenų valdytojas pagal Bendrąjį duomenų apsaugos reglamentą (BDAR):",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Kai su mumis susisiekiate",
+      "p": [
+        "Jei atsiunčiate el. laišką, tvarkome jūsų adresą ir laiško turinį, kad galėtume atsakyti. Teisinis pagrindas yra mūsų teisėtas interesas atsakyti į užklausas (BDAR 6 str. 1 d. f p.) arba, jei užklausa susijusi su sutartimi, BDAR 6 str. 1 d. b p. Susirašinėjimą ištriname, kai klausimas išspręstas, nebent įstatyme nustatytos saugojimo pareigos reikalauja saugoti ilgiau.",
+        "Mūsų pašto dėžutę tvarko „Google“ („Gmail“). Todėl jūsų laišką tvarko ir „Google“, galbūt JAV; taikoma [„Google“ privatumo politika](google). Jei mums paskambinate, tuo pačiu tikslu tvarkome jūsų telefono numerį ir tai, ką mums pasakote."
+      ]
+    },
+    "rights": {
+      "h": "Jūsų teisės",
+      "p": [
+        "Pagal BDAR turite teisę:",
+        [
+          "susipažinti su savo duomenimis (15 str.)",
+          "reikalauti ištaisyti netikslius duomenis (16 str.)",
+          "reikalauti ištrinti savo duomenis (17 str.)",
+          "reikalauti apriboti tvarkymą (18 str.)",
+          "gauti savo pateiktus duomenis perkeliamu formatu (20 str.)",
+          "bet kada atšaukti sutikimą ateičiai (7 str. 3 d.)",
+          "pateikti skundą duomenų apsaugos institucijai, pavyzdžiui, gyvenamojoje, darbo ar įtariamo pažeidimo vietoje (77 str.)"
+        ],
+        "Pakanka laisvos formos žinutės aukščiau nurodytu adresu."
+      ]
+    },
+    "object": {
+      "h": "Teisė nesutikti",
+      "p": [
+        "Jei tvarkymas grindžiamas teisėtais interesais (BDAR 6 str. 1 d. f p.), galite bet kada nesutikti dėl su jūsų konkrečia padėtimi susijusių priežasčių (BDAR 21 str.). Su tvarkymu tiesioginės rinkodaros tikslais galite nesutikti bet kada, nenurodydami priežasčių."
+      ]
+    },
+    "duty": {
+      "h": "Jokios pareigos, jokių automatinių sprendimų",
+      "p": [
+        "Nei įstatymas, nei sutartis neįpareigoja jūsų pateikti mums asmens duomenų. Automatizuotų sprendimų, kaip apibrėžta BDAR 22 str., nepriimame."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Kaip „TwentyTwo56 Studios“ elgiasi su duomenimis šioje svetainėje.",
+    "intro": "Ši politika taikoma šiai svetainei. Kiekviena programėlė turi savo privatumo politiką.",
+    "short": [
+      "Ši svetainė nenaudoja slapukų, analitikos, reklamos ar trečiųjų šalių turinio.",
+      "Šriftai ir paveikslėliai siunčiami iš to paties serverio kaip ir puslapiai.",
+      "Atidarius puslapį, mūsų prieglobos teikėja „GitHub“ tvarko jūsų IP adresą."
+    ],
+    "sections": [
+      {
+        "h": "Priegloba „GitHub Pages“",
+        "p": [
+          "Ši svetainė talpinama „GitHub Pages“, kurią teikia „GitHub, Inc.“, 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, JAV. Europoje galima kreiptis ir į „GitHub B.V.“, Prins Bernhardplein 200, 1097 JB Amsterdamas, Nyderlandai.",
+          "Kad puslapis būtų pateiktas, jūsų įrenginys siunčia techniškai būtinus duomenis, tokius kaip IP adresas, užklaustas adresas, laikas ir naršyklės duomenys. „GitHub“ teigimu, lankytojų IP adresai saugumo tikslais registruojami ir saugomi. Prieigos prie šių įrašų neturime.",
+          "Teisinis pagrindas yra mūsų teisėtas interesas turėti saugią ir patikimą svetainę (BDAR 6 str. 1 d. f p.). Kiek laiko duomenys saugomi, sprendžia „GitHub“. Išsamiau rašoma [„GitHub“ privatumo pareiškime](github)."
+        ]
+      },
+      {
+        "h": "Perdavimas į JAV",
+        "p": [
+          "Duomenys gali būti tvarkomi JAV. „GitHub“ sertifikuota pagal „EU-U.S. Data Privacy Framework“, dėl kurios Europos Komisija priėmė sprendimą dėl tinkamumo (BDAR 45 str.), ir papildomai remiasi Komisijos standartinėmis sutarčių sąlygomis (BDAR 46 str.)."
+        ]
+      },
+      {
+        "h": "Kalbos pasirinkimas",
+        "p": [
+          "Pradžios puslapis nuskaito pageidaujamą jūsų naršyklės kalbą, kad parodytų tinkamą versiją. Tai vyksta tik jūsų įrenginyje. Jei kalbą pasirenkate patys, naršyklė šį pasirinkimą įsimena vietinėje saugykloje, kol ištrinate svetainės duomenis. Mums jis neperduodamas. Tai būtina jūsų pasirinktai funkcijai (Vokietijos TDDDG 25 str. 2 d. 2 p.)."
+        ]
+      }
+    ]
+  }
+}

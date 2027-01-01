@@ -1,0 +1,122 @@
+{
+  "name": "Türkçe",
+  "ui": {
+    "skip": "İçeriğe geç",
+    "apps": "Uygulamalar",
+    "contact": "İletişim",
+    "language": "Dil",
+    "offer": "Bu sayfayı Türkçe oku",
+    "privacy": "Gizlilik politikası",
+    "support": "Destek",
+    "imprint": "Yasal bilgiler",
+    "sitePrivacy": "Web sitesi gizliliği",
+    "about": "Oyun hakkında",
+    "soon": "Çok yakında App Store’da",
+    "store": "App Store’da görüntüle",
+    "updated": "Son güncelleme: {date}",
+    "home": "Ana sayfa",
+    "footer": "Alt bilgi",
+    "lostTitle": "Bu sayfa mevcut değil",
+    "lostText": "Adres yanlış yazılmış veya sayfa taşınmış olabilir.",
+    "lostLink": "Ana sayfaya git",
+    "pause": "Videoyu duraklat",
+    "play": "Videoyu oynat"
+  },
+  "home": {
+    "description": "TwentyTwo56 Studios, telefonlar ve tabletler için oyun ve uygulama geliştiren bağımsız bir stüdyodur.",
+    "lead": "Telefonlar ve tabletler için oyunlar ve uygulamalar yapıyoruz.",
+    "more": "Oyunu keşfet",
+    "contactTitle": "Bize yazın",
+    "contactText": "Uygulamalarımızdan biriyle ilgili soru, sorun veya fikirler: her mesajı okuyoruz."
+  },
+  "support": {
+    "faq": "Sık sorulan sorular",
+    "writeTitle": "Hâlâ yardıma mı ihtiyacınız var?",
+    "write": "Bize bir e-posta gönderin ve ne olduğunu kısaca anlatın. Şu bilgiler nedeni daha hızlı bulmamıza yardımcı olur:"
+  },
+  "imprint": {
+    "description": "TwentyTwo56 Studios sağlayıcı ve iletişim bilgileri.",
+    "law": "Alman Dijital Hizmetler Yasası (DDG) madde 5 uyarınca bilgiler",
+    "provider": "Sağlayıcı",
+    "contact": "İletişim",
+    "email": "E-posta",
+    "phone": "Telefon",
+    "vat": "KDV kimlik numarası",
+    "bizid": "İşletme kimlik numarası"
+  },
+  "legal": {
+    "controller": {
+      "h": "Kim sorumlu",
+      "p": [
+        "Genel Veri Koruma Tüzüğü (GDPR) kapsamında veri sorumlusu:",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Bizimle iletişime geçtiğinizde",
+      "p": [
+        "Bize e-posta gönderirseniz yanıt verebilmek için adresinizi ve mesajınızın içeriğini işleriz. Hukuki dayanak, soruları yanıtlamadaki meşru menfaatimizdir (GDPR madde 6(1)(f)); sorunuz bir sözleşmeyle ilgiliyse GDPR madde 6(1)(b)’dir. Yasal saklama yükümlülükleri daha uzun süre gerektirmedikçe yazışmayı konu çözüldüğünde sileriz.",
+        "Posta kutumuz Google (Gmail) tarafından işletilir. Bu nedenle mesajınızı Google da, muhtemelen ABD’de, işler; [Google gizlilik politikası](google) geçerlidir. Bizi ararsanız telefon numaranızı ve anlattıklarınızı aynı amaçla işleriz."
+      ]
+    },
+    "rights": {
+      "h": "Haklarınız",
+      "p": [
+        "GDPR kapsamında şu haklara sahipsiniz:",
+        [
+          "verilerinize erişmek (madde 15)",
+          "yanlış verilerin düzeltilmesini istemek (madde 16)",
+          "verilerinizin silinmesini istemek (madde 17)",
+          "işlemenin kısıtlanmasını istemek (madde 18)",
+          "sağladığınız verileri taşınabilir bir biçimde almak (madde 20)",
+          "onayı istediğiniz zaman ileriye dönük olarak geri çekmek (madde 7(3))",
+          "örneğin yaşadığınız, çalıştığınız veya ihlalin gerçekleştiği iddia edilen yerdeki bir veri koruma makamına şikâyette bulunmak (madde 77)"
+        ],
+        "Yukarıdaki adrese resmî olmayan bir mesaj yeterlidir."
+      ]
+    },
+    "object": {
+      "h": "İtiraz hakkı",
+      "p": [
+        "İşleme meşru menfaatlere dayanıyorsa (GDPR madde 6(1)(f)), özel durumunuzla ilgili nedenlerle istediğiniz zaman itiraz edebilirsiniz (GDPR madde 21). Doğrudan pazarlama amaçlı işlemeye istediğiniz zaman neden belirtmeden itiraz edebilirsiniz."
+      ]
+    },
+    "duty": {
+      "h": "Zorunluluk yok, otomatik karar yok",
+      "p": [
+        "Ne yasa ne de bir sözleşme bize kişisel veri vermenizi zorunlu kılar. GDPR madde 22 anlamında otomatik kararlar almayız."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "TwentyTwo56 Studios bu web sitesinde verileri nasıl ele alır.",
+    "intro": "Bu politika bu web sitesi için geçerlidir. Her uygulamanın kendi gizlilik politikası vardır.",
+    "short": [
+      "Bu web sitesi çerez yerleştirmez; analiz, reklam veya üçüncü taraf içeriği kullanmaz.",
+      "Yazı tipleri ve görseller sayfalarla aynı sunucudan gelir.",
+      "Bir sayfa açıldığında barındırma sağlayıcımız GitHub IP adresinizi işler."
+    ],
+    "sections": [
+      {
+        "h": "GitHub Pages ile barındırma",
+        "p": [
+          "Bu web sitesi, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, ABD hizmeti olan GitHub Pages üzerinde barındırılır. Avrupa’da GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Hollanda da başvuru noktasıdır.",
+          "Bir sayfayı sunmak için cihazınız IP adresi, istenen adres, saat ve tarayıcı bilgileri gibi teknik olarak gerekli verileri iletir. GitHub’a göre ziyaretçilerin IP adresleri güvenlik amacıyla kaydedilir ve saklanır. Bu kayıtlara erişimimiz yoktur.",
+          "Hukuki dayanak, güvenli ve güvenilir bir web sitesindeki meşru menfaatimizdir (GDPR madde 6(1)(f)). Verilerin ne kadar saklanacağına GitHub karar verir. Ayrıntılar [GitHub gizlilik bildiriminde](github) yer alır."
+        ]
+      },
+      {
+        "h": "ABD’ye aktarım",
+        "p": [
+          "Veriler ABD’de işlenebilir. GitHub, Avrupa Komisyonu’nun yeterlilik kararı aldığı (GDPR madde 45) EU-U.S. Data Privacy Framework kapsamında sertifikalıdır ve ayrıca Komisyon’un standart sözleşme maddelerine dayanır (GDPR madde 46)."
+        ]
+      },
+      {
+        "h": "Dil seçimi",
+        "p": [
+          "Ana sayfa, doğru sürümü göstermek için tarayıcınızın tercih ettiği dili okur. Bu yalnızca cihazınızda gerçekleşir. Kendiniz bir dil seçerseniz tarayıcınız, web sitesi verilerini silene kadar bu seçimi yerel depolama alanında tutar. Bize iletilmez. Bu, seçtiğiniz işlev için gereklidir (Alman TDDDG madde 25(2) no. 2)."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "tagline": "Pindutin ang kaliwa, pindutin ang kanan, bitawan.",
+  "teaser": "Isang walang katapusang kalsada na pinakamasarap daanan nang patagilid. Ang Driftario ay drift game para sa isang hinlalaki.",
+  "description": "Ang Driftario: Endless Drift ay drift game na nilalaro gamit ang isang hinlalaki sa iPhone at iPad, may labindalawang kotse, anim na tanawin at pabago-bagong panahon.",
+  "features": [
+    {
+      "h": "Sapat na ang isang hinlalaki",
+      "p": "Pindutin nang matagal ang kaliwa o kanang kalahati ng screen at dudulas ang kotse. Bitawan at didiretso ito. Ang iba pa ay nasa tamang tiyempo."
+    },
+    {
+      "h": "Bagong kalsada sa bawat biyahe",
+      "p": "Iba-iba ang pagkakasunod ng mga kurba, chicane at matatalim na liko sa bawat biyahe. Pinapataas ng sunod-sunod na malinis na drift ang iyong multiplier."
+    },
+    {
+      "h": "Labindalawang kotse",
+      "p": "Mangolekta ng mga diyamante o abutin ang kinakailangang iskor, i-unlock ang mga kotse at pumili ng pintura sa garahe. Walang kotseng mas mabilis kaysa sa iba: ang pagmamaneho mo lang ang mahalaga."
+    },
+    {
+      "h": "Anim na tanawin, araw, gabi at ulan",
+      "p": "Mula sa maliwanag na baybayin hanggang sa maniyebeng daan sa bundok. Nagbabago ang liwanag habang nagmamaneho ka at may namumuong tubig sa kalsada."
+    }
+  ],
+  "shots": {
+    "autumn": "Drift sa lambak sa taglagas na may usok ng gulong",
+    "night": "Pagmamaneho sa gabi na may headlight sa gitna ng gubat",
+    "garage": "Garahe na may lahat ng labindalawang kotse, isang pula sa umiikot na entablado",
+    "snow": "Drift sa daan sa bundok na balot ng niyebe",
+    "desert": "Kurba sa disyerto sa gitna ng mga kaktus",
+    "rain": "Basang kalsada na may mga sanaw sa ulan"
+  },
+  "scene": "Pulang kotseng nagdi-drift sa kurba na may usok ng gulong sa likod",
+  "factsTitle": "Magandang malaman",
+  "facts": [
+    [
+      "Presyo",
+      "Libre, may mga video ad na ikaw ang pipili"
+    ],
+    [
+      "Mga device",
+      "iPhone at iPad na may iOS o iPadOS 15 o mas bago"
+    ],
+    [
+      "Mga wika sa laro",
+      "44, lahat ay magagamit offline"
+    ],
+    [
+      "In-app na pagbili",
+      "“{adFree}”: isang beses na pagbili, walang subscription"
+    ],
+    [
+      "Koneksyon",
+      "Nalalaro offline; kailangan ng koneksyon para sa mga video at pagbili"
+    ],
+    [
+      "Account",
+      "Hindi kailangan"
+    ]
+  ],
+  "support": {
+    "description": "Tulong at contact para sa Driftario: Endless Drift.",
+    "faq": [
+      {
+        "h": "Saan naka-save ang progreso ko?",
+        "p": [
+          "Sa device mo lang. Walang account at wala kaming kopya. Kung buburahin mo ang app, mabubura rin ang progreso mo. Nakadepende sa mga setting mo sa Apple kung kasama ito sa backup ng device."
+        ]
+      },
+      {
+        "h": "Makakapaglaro ba ako nang walang internet?",
+        "p": [
+          "Oo. Ang mga video na may gantimpala, pagbili ng “{adFree}” at pag-restore nito lang ang nangangailangan ng koneksyon."
+        ]
+      },
+      {
+        "h": "Napanood ko ang video pero wala ang gantimpala.",
+        "p": [
+          "Idinadagdag ang gantimpala kapag napanood hanggang dulo ang video. Kung nagsara ang laro sa gitna nito, idadagdag ito sa susunod na pagbukas. Kung wala pa rin, sumulat sa amin."
+        ]
+      },
+      {
+        "h": "Bakit walang available na video?",
+        "p": [
+          "Minsan walang akmang ad o masyadong mahina ang koneksyon. Subukan ulit pagkaraan ng ilang sandali. Hindi apektado ang mga diyamante at na-unlock mong kotse."
+        ]
+      },
+      {
+        "h": "Kailangan ko bang manood ng mga ad?",
+        "p": [
+          "Hindi. Tumatakbo lang ang ad kapag pinili mo ito, halimbawa para ituloy ang biyahe pagkatapos ng banggaan o i-unlock ang ilang kotse at pintura."
+        ]
+      },
+      {
+        "h": "Ano ang makukuha ko sa “{adFree}”?",
+        "p": [
+          "Isang beses kang magbabayad, walang subscription. Pagkatapos nito, hindi mo na kailangan ng mga video para sa mga kotseng Ronin, Scoops at Interceptor at sa mga pinturang Ginto at Obsidian, at hindi ka makakakita ng mga awtomatikong ad kung sakaling idagdag ang mga ito. Hindi nagbabago ang mga kinakailangang iskor at presyo sa diyamante. Pagkatapos ng banggaan, maaari ka pa ring pumili ng video para ituloy ang biyahe."
+        ]
+      },
+      {
+        "h": "Paano ko ire-restore ang binili ko?",
+        "p": [
+          "Sa laro, buksan ang “{settings}” at i-tap ang “{restore}”. Gamitin ang Apple account na ginamit mo sa pagbili. Ang Apple ang humahawak sa bayad at mga refund."
+        ]
+      },
+      {
+        "h": "Bakit tinatanong ng laro ang edad ko?",
+        "p": [
+          "Para bumagay ang mga ad sa edad mo. Nananatili ang numero sa device mo. Hindi mababago ang edad sa laro; maipapasok mo lang ito ulit kung buburahin mo ang app, at mabubura rin nito ang progreso mo."
+        ]
+      },
+      {
+        "h": "Paano ko babaguhin ang pinili ko tungkol sa mga ad?",
+        "p": [
+          "Sa laro, buksan ang “{settings}” at pagkatapos ay ang “{adPrivacy}”. Lumalabas ito kung saan kinakailangan ang ganitong pagpili. Baguhin ang pahintulot sa pag-track sa mga setting ng iOS sa “{iosPrivacy}”, “{iosTracking}”."
+        ]
+      },
+      {
+        "h": "Paano ko buburahin ang data ko?",
+        "p": [
+          "Burahin ang app para alisin ang progreso at mga setting sa device. Ipinapaliwanag ng [patakaran sa privacy](privacy) kung ano ang magagawa mo sa data na pinoproseso ng Unity, Google, RevenueCat at Apple."
+        ]
+      }
+    ],
+    "details": [
+      "Modelo ng device, halimbawa iPhone 14",
+      "Bersyon ng iOS o iPadOS",
+      "Bersyon ng laro, nakasulat sa pinakaibaba ng mga setting"
+    ]
+  },
+  "privacy": {
+    "description": "Patakaran sa privacy ng larong Driftario: Endless Drift sa iPhone at iPad.",
+    "intro": "Ipinapaliwanag ng patakarang ito kung anong data ang pinoproseso kapag ginagamit mo ang Driftario: Endless Drift sa iPhone at iPad.",
+    "short": [
+      "Hindi mo kailangan ng account o pagpaparehistro.",
+      "Nananatili sa device mo ang mga iskor, progreso, setting at edad na inilagay mo.",
+      "Galing sa Unity ang mga ad at tumatakbo lang kapag pinili mo. Pinoproseso ng Unity ang data para rito, kahit kapag maagang nilo-load ang ad.",
+      "Ang Apple ang humahawak sa opsyonal na pagbili. Sinusuri ito ng RevenueCat gamit ang random na identifier.",
+      "Kung saan hinihingi ng batas, tatanungin ka muna, at maaari mong baguhin ang pinili mo anumang oras. Walang personalized na ad para sa mga wala pang 16 taong gulang."
+    ],
+    "sections": [
+      {
+        "h": "Data na nakaimbak sa device mo",
+        "p": [
+          "Sa device mo lang naka-save ang mga rekord, progreso, na-unlock na kotse at pintura, diyamante, pang-araw-araw na gawain, setting at edad na inilagay mo. Hindi ito ipinapadala sa amin at hindi namin ito maa-access. Kailangan ang pag-iimbak na ito para maibigay ang laro (Art. 6(1)(b) GDPR, Seksyon 25(2) Blg. 2 ng German TDDDG).",
+          "Nananatili ang data hanggang burahin mo ang app. Kung bina-backup mo ang device, maaaring may kopya roon; pinamamahalaan mo ang mga backup na ito sa pamamagitan ng Apple."
+        ]
+      },
+      {
+        "h": "Ang iyong edad",
+        "p": [
+          "Sa unang pagbukas, isang beses na tatanungin ng laro ang edad mo para bumagay ang mga ad. Nananatili ang numero sa device mo. Ang nalalaman lang ng serbisyo ng ad ay kung kailangang angkop sa mga bata ang mga ad.",
+          "Kung wala ka pang 16 taong gulang, hindi ipinapakita ng laro ang mensahe sa pahintulot o ang tanong ng Apple sa pag-track. Sa European Economic Area, United Kingdom at Switzerland, wala kang matatanggap na ad. Sa ibang lugar, minamarkahan ang mga ad na angkop sa mga bata at hindi pine-personalize, at tinatanggihan ang pagbebenta ng data mo. Ang legal na batayan ay ang aming lehitimong interes na protektahan ang mga menor de edad (Art. 6(1)(f) GDPR).",
+          "Kung saan hinihingi ng batas, gaya sa ilang estado ng US, tinatanong din ng laro sa Apple ang saklaw ng edad mo simula iOS 26.2. Ang magagawa lang nito ay ilagay ka sa mas batang grupo. Hindi namin ito iniimbak o ipinapasa."
+        ]
+      },
+      {
+        "h": "Mga ad sa pamamagitan ng Unity",
+        "p": [
+          "Ang mga ad ay mga video na ikaw mismo ang nagpapatakbo para sa gantimpala. Ginagamit ng laro ang Unity LevelPlay (ironSource) para pumili ng mga ito at ang Unity Ads para ipakita ang mga ito. Para handa na, maagang nilo-load ang video. Ang provider ay Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, Estados Unidos. Ang contact sa EU ay Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, Denmark.",
+          "Kapag nilo-load at ipinapakita ang mga ad, maaaring iproseso ng Unity ang sumusunod na data:",
+          [
+            "IP address at ang tinatayang lokasyong nakuha mula rito",
+            "Mga identifier ng device at app; ang advertising identifier ng Apple (IDFA) kung pinayagan mo lang ang pag-track",
+            "Mga ipinakitang ad at kung paano ginamit ang mga ito",
+            "Mga interaksyon sa app, gaya ng pagbukas at mga napanood na video",
+            "Data tungkol sa pag-crash, performance at iba pang diagnostic"
+          ],
+          "Ginagamit ng Unity ang data na ito para pumili, magpakita at sumukat ng mga ad, limitahan ang dalas ng mga ito, pigilan ang panloloko at pahusayin ang mga serbisyo nito. Ang Unity mismo ang responsable sa pagprosesong ito. Pinagsama-samang estadistika lang ang nakikita namin, halimbawa ang bilang ng ipinakitang ad at ang kita.",
+          "Naglalaman din ang laro ng software ng mga ad network na Google AdMob, Liftoff Monetize at Moloco. Naka-off ito at hindi nagpapakita ng mga ad. Ia-update namin ang patakarang ito bago iyon magbago.",
+          "Higit pang impormasyon: [patakaran sa privacy ng Unity](unity)."
+        ]
+      },
+      {
+        "h": "Pahintulot sa mga ad",
+        "p": [
+          "Kapag nagsimula ang laro, sinusuri ng User Messaging Platform (UMP) ng Google kung kailangan ang pahintulot mo. Kumokonekta ito sa Google; naka-save sa device mo ang pinili mo. Kailangan ito para makuha at sundin ang pahintulot na hinihingi ng batas (Art. 6(1)(c) at (f) GDPR, Seksyon 25(2) Blg. 2 TDDDG).",
+          "Kung saan kailangan ang pahintulot, lalo na sa European Economic Area, United Kingdom at Switzerland, lumalabas ang mensahe ng Google bago hilingin ang unang ad. Nakasaad dito ang mga layunin at ang mga kumpanyang kasangkot. Ipinapasa sa Unity ang pinili mo. Kung wala ang pahintulot mo o pagkatapos itong bawiin, walang nilo-load na ad doon. Nalalaro pa rin ang laro.",
+          "Sa mga bansang ito, ang pahintulot mo ang legal na batayan ng lahat ng ad at ng pag-access sa device mo (Art. 6(1)(a) GDPR, Seksyon 25(1) TDDDG). Sa ibang lugar, umaasa kami sa aming lehitimong interes na pondohan ang libreng laro at pigilan ang pang-aabuso (Art. 6(1)(f) GDPR).",
+          "Sa mga estado ng US na nagbibigay ng karapatang ito, maaari kang tumutol sa parehong lugar sa laro sa pagbebenta o pagbabahagi ng data mo at sa naka-target na ads. Ipinapasa sa Unity ang pagtutol mo.",
+          "Ang mensahe sa pahintulot ay galing sa Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. Maaaring iproseso ng Google ang IP address at mga detalye ng device mo para rito; nalalapat ang [patakaran sa privacy ng Google](google)."
+        ]
+      },
+      {
+        "h": "Pahintulot ng Apple sa pag-track",
+        "p": [
+          "Kung hihingi ang laro ng pahintulot na mag-track sa pamamagitan ng window ng system ng Apple (App Tracking Transparency), ikaw ang magpapasya kung maaaring gamitin ang advertising identifier. Kung walang pahintulot, hindi ito matatanggap ng laro. Makakapaglaro ka sa alinmang kaso."
+        ]
+      },
+      {
+        "h": "Pagbago o pagbawi sa pinili mo",
+        "p": [
+          "Maaari mong baguhin ang pinili mo anumang oras para sa hinaharap:",
+          [
+            "Sa laro: “{settings}”, pagkatapos ay “{adPrivacy}”. Lumalabas ito kung saan kinakailangan ang ganitong pagpili.",
+            "Sa device: mga setting ng iOS, “{iosPrivacy}”, “{iosTracking}”.",
+            "Sa ad ng Unity: sa pamamagitan ng icon ng privacy sa ad."
+          ],
+          "Nananatiling legal ang pagprosesong nangyari bago ang pagbawi. Nalalaro rin ang laro nang walang pahintulot."
+        ]
+      },
+      {
+        "h": "Pagbili ng “{adFree}”",
+        "p": [
+          "Opsyonal ang pagbili. Ang Apple ang humahawak sa bayad; hindi namin natatanggap ang pangalan, email address o mga detalye ng pagbabayad mo.",
+          "Para makilala at ma-restore ang pagbili, ginagamit ng laro ang RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, Estados Unidos. Pinoproseso ng RevenueCat ang data para sa amin (Art. 28 GDPR). Kumokonekta ang laro sa RevenueCat sa bawat pagbukas, kahit wala kang binili. Pinoproseso ang sumusunod na data:",
+          [
+            "Random na identifier na walang pangalan o email address mo",
+            "Resibo ng pagbili mula sa Apple at kasaysayan ng pagbili sa larong ito",
+            "IP address, uri ng device, operating system at bersyon ng laro",
+            "Oras ng huling koneksyon"
+          ],
+          "Ang legal na batayan ay ang pagtupad sa kontrata ng pagbili at ang pagbibigay ng function sa pagbili (Art. 6(1)(b) GDPR, Seksyon 25(2) Blg. 2 TDDDG). Higit pang impormasyon: [patakaran sa privacy ng RevenueCat](revenuecat)."
+        ]
+      },
+      {
+        "h": "Paglipat sa mga bansa sa labas ng EU",
+        "p": [
+          "Pinoproseso rin ng Unity at RevenueCat ang data sa labas ng European Economic Area, lalo na sa Estados Unidos, at ang Unity ay sa Israel din. Parehong umaasa ang mga ito sa mga standard contractual clause ng European Commission (Art. 46 GDPR). Para sa Israel, may desisyon ang Komisyon na sapat ang proteksyon (Art. 45 GDPR).",
+          "Maaari ring iproseso ng Google ang data sa Estados Unidos. Sertipikado ang Google LLC sa ilalim ng EU-U.S. Data Privacy Framework, na may desisyon ng Komisyon na sapat ang proteksyon."
+        ]
+      },
+      {
+        "h": "Gaano katagal iniimbak ang data",
+        "p": [
+          "Nananatili ang data sa device mo hanggang burahin mo ang app. Ang Unity ang nagpapasya kung gaano katagal iniimbak ang data ng ad; ayon sa Unity, maaaring itago ang mga identifier ng device at IP address nang hanggang 24 na buwan para sa pagsingil at pag-iwas sa panloloko. Para sa Google, tingnan ang [kung paano nag-iimbak ng data ang Google](retention). Itinatago ng RevenueCat ang data ng pagbili hangga't kailangan ito para makilala at ma-restore ang mga pagbili."
+        ]
+      },
+      {
+        "h": "Pag-download sa App Store",
+        "p": [
+          "Ang Apple ang responsable sa pagproseso ng data kapag dina-download mo ang laro; nalalapat ang [patakaran sa privacy ng Apple](apple). Nagbibigay sa amin ang Apple ng pinagsama-samang bilang ng mga pag-download at paggamit. Kung pumayag ka sa device mo na ibahagi ang analytics sa mga developer ng app, maaari rin kaming makatanggap ng mga ulat ng pag-crash. Hindi ka nito ipinakikilala sa amin."
+        ]
+      },
+      {
+        "h": "Mga bata",
+        "p": [
+          "Hindi inaalok ang laro sa kategoryang pambata ng App Store. Para sa mga manlalarong wala pang 16 taong gulang, nalalapat ang proteksyong inilarawan sa “Ang iyong edad”. Maaaring sumulat sa amin ang mga magulang at tagapag-alaga anumang oras."
+        ]
+      }
+    ],
+    "rightsNote": "Wala kaming access sa data sa device mo at hindi namin maiuugnay sa iyo ang data ng ad na pinoproseso ng Unity at Google. Para sa data na ito, direktang makipag-ugnayan din sa mga kumpanyang ito; makokontak ang Unity sa DPO@unity3d.com.",
+    "changes": {
+      "h": "Mga pagbabago",
+      "p": [
+        "Ina-update namin ang patakarang ito kapag nagbago ang mga function ng laro o ang mga legal na kinakailangan. Ang bersyong nakalathala rito ang nalalapat."
+      ]
+    }
+  }
+}

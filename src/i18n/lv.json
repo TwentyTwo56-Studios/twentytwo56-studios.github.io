@@ -1,0 +1,122 @@
+{
+  "name": "Latviešu",
+  "ui": {
+    "skip": "Pāriet uz saturu",
+    "apps": "Lietotnes",
+    "contact": "Saziņa",
+    "language": "Valoda",
+    "offer": "Lasīt šo lapu latviešu valodā",
+    "privacy": "Privātuma politika",
+    "support": "Atbalsts",
+    "imprint": "Juridiskā informācija",
+    "sitePrivacy": "Vietnes privātums",
+    "about": "Par spēli",
+    "soon": "Drīzumā App Store",
+    "store": "Skatīt App Store",
+    "updated": "Pēdējoreiz atjaunināts: {date}",
+    "home": "Sākums",
+    "footer": "Kājene",
+    "lostTitle": "Šādas lapas nav",
+    "lostText": "Iespējams, adrese ir uzrakstīta kļūdaini vai lapa ir pārvietota.",
+    "lostLink": "Doties uz sākumlapu",
+    "pause": "Pauzēt video",
+    "play": "Atskaņot video"
+  },
+  "home": {
+    "description": "TwentyTwo56 Studios ir neatkarīgs spēļu un lietotņu izstrādātājs tālruņiem un planšetdatoriem.",
+    "lead": "Mēs veidojam spēles un lietotnes tālruņiem un planšetdatoriem.",
+    "more": "Iepazīt spēli",
+    "contactTitle": "Rakstiet mums",
+    "contactText": "Jautājumi, problēmas vai idejas par kādu no mūsu lietotnēm: mēs izlasām katru ziņu."
+  },
+  "support": {
+    "faq": "Biežāk uzdotie jautājumi",
+    "writeTitle": "Vai vēl vajadzīga palīdzība?",
+    "write": "Nosūtiet mums e-pastu un īsi aprakstiet, kas notika. Šie dati palīdz ātrāk atrast cēloni:"
+  },
+  "imprint": {
+    "description": "TwentyTwo56 Studios pakalpojumu sniedzēja un saziņas dati.",
+    "law": "Informācija saskaņā ar Vācijas Digitālo pakalpojumu likuma (DDG) 5. pantu",
+    "provider": "Pakalpojumu sniedzējs",
+    "contact": "Saziņa",
+    "email": "E-pasts",
+    "phone": "Tālrunis",
+    "vat": "PVN identifikācijas numurs",
+    "bizid": "Uzņēmuma identifikācijas numurs"
+  },
+  "legal": {
+    "controller": {
+      "h": "Kas ir atbildīgs",
+      "p": [
+        "Par datu apstrādi Vispārīgās datu aizsardzības regulas (GDPR) izpratnē ir atbildīgs:",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Kad jūs ar mums sazināties",
+      "p": [
+        "Ja nosūtāt mums e-pastu, mēs apstrādājam jūsu adresi un ziņas saturu, lai atbildētu. Juridiskais pamats ir mūsu leģitīmās intereses atbildēt uz jautājumiem (GDPR 6. panta 1. punkta f) apakšpunkts) vai, ja jautājums attiecas uz līgumu, GDPR 6. panta 1. punkta b) apakšpunkts. Saraksti dzēšam, kad jautājums ir atrisināts, ja vien likumā noteiktie glabāšanas pienākumi neprasa ilgāku laiku.",
+        "Mūsu pastkasti uztur Google (Gmail). Tāpēc arī Google apstrādā jūsu ziņu, iespējams, ASV; ir spēkā [Google konfidencialitātes politika](google). Ja mums piezvanāt, tam pašam mērķim apstrādājam jūsu tālruņa numuru un to, ko mums pastāstāt."
+      ]
+    },
+    "rights": {
+      "h": "Jūsu tiesības",
+      "p": [
+        "Saskaņā ar GDPR jums ir tiesības:",
+        [
+          "piekļūt saviem datiem (15. pants)",
+          "panākt neprecīzu datu labošanu (16. pants)",
+          "panākt savu datu dzēšanu (17. pants)",
+          "panākt apstrādes ierobežošanu (18. pants)",
+          "saņemt jūsu sniegtos datus pārnesamā formātā (20. pants)",
+          "jebkurā laikā atsaukt piekrišanu ar spēku uz priekšu (7. panta 3. punkts)",
+          "iesniegt sūdzību datu aizsardzības iestādē, piemēram, dzīvesvietā, darbavietā vai iespējamā pārkāpuma vietā (77. pants)"
+        ],
+        "Pietiek ar brīvas formas ziņu uz iepriekš norādīto adresi."
+      ]
+    },
+    "object": {
+      "h": "Tiesības iebilst",
+      "p": [
+        "Ja apstrādes pamatā ir leģitīmas intereses (GDPR 6. panta 1. punkta f) apakšpunkts), varat jebkurā laikā iebilst, pamatojoties uz savu īpašo situāciju (GDPR 21. pants). Pret apstrādi tiešās tirgvedības nolūkā varat iebilst jebkurā laikā, nenorādot iemeslu."
+      ]
+    },
+    "duty": {
+      "h": "Nav pienākuma, nav automatizētu lēmumu",
+      "p": [
+        "Ne likums, ne līgums neuzliek jums pienākumu sniegt mums personas datus. Mēs nepieņemam automatizētus lēmumus GDPR 22. panta izpratnē."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Kā TwentyTwo56 Studios rīkojas ar datiem šajā vietnē.",
+    "intro": "Šī politika attiecas uz šo vietni. Katrai lietotnei ir sava privātuma politika.",
+    "short": [
+      "Šī vietne neizmanto sīkdatnes, analītiku, reklāmas vai trešo pušu saturu.",
+      "Fonti un attēli nāk no tā paša servera, kur lapas.",
+      "Atverot lapu, mūsu mitinātājs GitHub apstrādā jūsu IP adresi."
+    ],
+    "sections": [
+      {
+        "h": "Mitināšana pakalpojumā GitHub Pages",
+        "p": [
+          "Šī vietne tiek mitināta GitHub Pages, ko nodrošina GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, ASV. Eiropā saziņas punkts ir arī GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdama, Nīderlande.",
+          "Lai piegādātu lapu, jūsu ierīce nosūta tehniski nepieciešamus datus, piemēram, IP adresi, pieprasīto adresi, laiku un pārlūka datus. Saskaņā ar GitHub teikto apmeklētāju IP adreses drošības nolūkos tiek reģistrētas un glabātas. Mums nav piekļuves šiem žurnāliem.",
+          "Juridiskais pamats ir mūsu leģitīmās intereses uzturēt drošu un uzticamu vietni (GDPR 6. panta 1. punkta f) apakšpunkts). Glabāšanas ilgumu nosaka GitHub. Sīkāka informācija ir [GitHub privātuma paziņojumā](github)."
+        ]
+      },
+      {
+        "h": "Nosūtīšana uz ASV",
+        "p": [
+          "Dati var tikt apstrādāti ASV. GitHub ir sertificēts saskaņā ar EU-U.S. Data Privacy Framework, par ko Eiropas Komisija ir pieņēmusi lēmumu par aizsardzības līmeņa pietiekamību (GDPR 45. pants), un papildus izmanto Komisijas līguma standartklauzulas (GDPR 46. pants)."
+        ]
+      },
+      {
+        "h": "Valodas izvēle",
+        "p": [
+          "Sākumlapa nolasa jūsu pārlūka vēlamo valodu, lai parādītu pareizo versiju. Tas notiek tikai jūsu ierīcē. Ja izvēlaties valodu pats, pārlūks šo izvēli atceras lokālajā krātuvē, līdz izdzēšat vietnes datus. Mums tā netiek nosūtīta. Tas ir nepieciešams jūsu izvēlētajai funkcijai (Vācijas TDDDG 25. panta 2. punkta 2. apakšpunkts)."
+        ]
+      }
+    ]
+  }
+}

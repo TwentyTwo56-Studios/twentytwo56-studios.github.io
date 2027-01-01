@@ -1,0 +1,122 @@
+{
+  "name": "Tiếng Việt",
+  "ui": {
+    "skip": "Chuyển đến nội dung",
+    "apps": "Ứng dụng",
+    "contact": "Liên hệ",
+    "language": "Ngôn ngữ",
+    "offer": "Đọc trang này bằng tiếng Việt",
+    "privacy": "Chính sách quyền riêng tư",
+    "support": "Hỗ trợ",
+    "imprint": "Thông tin pháp lý",
+    "sitePrivacy": "Quyền riêng tư của trang web",
+    "about": "Về trò chơi",
+    "soon": "Sắp có trên App Store",
+    "store": "Xem trong App Store",
+    "updated": "Cập nhật lần cuối: {date}",
+    "home": "Trang chủ",
+    "footer": "Chân trang",
+    "lostTitle": "Trang này không tồn tại",
+    "lostText": "Có thể địa chỉ bị gõ sai hoặc trang đã được chuyển đi.",
+    "lostLink": "Về trang chủ",
+    "pause": "Tạm dừng video",
+    "play": "Phát video"
+  },
+  "home": {
+    "description": "TwentyTwo56 Studios là nhà phát triển độc lập về trò chơi và ứng dụng cho điện thoại và máy tính bảng.",
+    "lead": "Chúng tôi làm trò chơi và ứng dụng cho điện thoại và máy tính bảng.",
+    "more": "Xem trò chơi",
+    "contactTitle": "Viết cho chúng tôi",
+    "contactText": "Câu hỏi, sự cố hay ý tưởng về một ứng dụng của chúng tôi: chúng tôi đọc mọi tin nhắn."
+  },
+  "support": {
+    "faq": "Câu hỏi thường gặp",
+    "writeTitle": "Vẫn cần trợ giúp?",
+    "write": "Hãy gửi email cho chúng tôi và mô tả ngắn gọn điều đã xảy ra. Những thông tin này giúp chúng tôi tìm ra nguyên nhân nhanh hơn:"
+  },
+  "imprint": {
+    "description": "Thông tin nhà cung cấp và liên hệ của TwentyTwo56 Studios.",
+    "law": "Thông tin theo Điều 5 Đạo luật Dịch vụ Kỹ thuật số của Đức (DDG)",
+    "provider": "Nhà cung cấp",
+    "contact": "Liên hệ",
+    "email": "Email",
+    "phone": "Điện thoại",
+    "vat": "Mã số thuế giá trị gia tăng",
+    "bizid": "Mã số doanh nghiệp"
+  },
+  "legal": {
+    "controller": {
+      "h": "Ai chịu trách nhiệm",
+      "p": [
+        "Bên kiểm soát việc xử lý dữ liệu theo Quy định chung về bảo vệ dữ liệu (GDPR):",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Khi bạn liên hệ với chúng tôi",
+      "p": [
+        "Nếu bạn gửi email cho chúng tôi, chúng tôi xử lý địa chỉ và nội dung tin nhắn của bạn để trả lời. Cơ sở pháp lý là lợi ích hợp pháp của chúng tôi trong việc trả lời các câu hỏi (Điều 6(1)(f) GDPR) hoặc, nếu câu hỏi liên quan đến hợp đồng, Điều 6(1)(b) GDPR. Chúng tôi xóa thư từ khi vấn đề đã được giải quyết, trừ khi nghĩa vụ lưu giữ theo luật đòi hỏi lâu hơn.",
+        "Hộp thư của chúng tôi do Google (Gmail) vận hành. Vì vậy Google cũng xử lý tin nhắn của bạn, có thể tại Hoa Kỳ; áp dụng [chính sách quyền riêng tư của Google](google). Nếu bạn gọi điện cho chúng tôi, chúng tôi xử lý số điện thoại và những gì bạn cho biết với cùng mục đích."
+      ]
+    },
+    "rights": {
+      "h": "Quyền của bạn",
+      "p": [
+        "Theo GDPR, bạn có quyền:",
+        [
+          "truy cập dữ liệu của mình (Điều 15)",
+          "yêu cầu sửa dữ liệu không chính xác (Điều 16)",
+          "yêu cầu xóa dữ liệu của mình (Điều 17)",
+          "yêu cầu hạn chế việc xử lý (Điều 18)",
+          "nhận dữ liệu bạn đã cung cấp ở định dạng có thể chuyển (Điều 20)",
+          "rút lại sự đồng ý bất cứ lúc nào, có hiệu lực cho tương lai (Điều 7(3))",
+          "khiếu nại với cơ quan bảo vệ dữ liệu, ví dụ tại nơi bạn sống, làm việc hoặc nơi xảy ra vi phạm bị cáo buộc (Điều 77)"
+        ],
+        "Chỉ cần một tin nhắn thông thường đến địa chỉ ở trên."
+      ]
+    },
+    "object": {
+      "h": "Quyền phản đối",
+      "p": [
+        "Khi việc xử lý dựa trên lợi ích hợp pháp (Điều 6(1)(f) GDPR), bạn có thể phản đối bất cứ lúc nào vì lý do liên quan đến hoàn cảnh cụ thể của mình (Điều 21 GDPR). Bạn có thể phản đối việc xử lý cho tiếp thị trực tiếp bất cứ lúc nào mà không cần nêu lý do."
+      ]
+    },
+    "duty": {
+      "h": "Không bắt buộc, không quyết định tự động",
+      "p": [
+        "Không có luật hay hợp đồng nào buộc bạn cung cấp dữ liệu cá nhân cho chúng tôi. Chúng tôi không đưa ra quyết định tự động theo nghĩa của Điều 22 GDPR."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Cách TwentyTwo56 Studios xử lý dữ liệu trên trang web này.",
+    "intro": "Chính sách này áp dụng cho trang web này. Mỗi ứng dụng có chính sách quyền riêng tư riêng.",
+    "short": [
+      "Trang web này không đặt cookie và không dùng công cụ phân tích, quảng cáo hay nội dung của bên thứ ba.",
+      "Phông chữ và hình ảnh đến từ cùng máy chủ với các trang.",
+      "Khi một trang được mở, nhà cung cấp lưu trữ GitHub xử lý địa chỉ IP của bạn."
+    ],
+    "sections": [
+      {
+        "h": "Lưu trữ trên GitHub Pages",
+        "p": [
+          "Trang web này được lưu trữ trên GitHub Pages, một dịch vụ của GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Hoa Kỳ. Tại châu Âu, bạn cũng có thể liên hệ GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Hà Lan.",
+          "Để hiển thị một trang, thiết bị của bạn gửi dữ liệu cần thiết về kỹ thuật như địa chỉ IP, địa chỉ được yêu cầu, thời gian và thông tin trình duyệt. Theo GitHub, địa chỉ IP của khách truy cập được ghi lại và lưu trữ vì lý do bảo mật. Chúng tôi không có quyền truy cập các nhật ký này.",
+          "Cơ sở pháp lý là lợi ích hợp pháp của chúng tôi trong việc có một trang web an toàn và đáng tin cậy (Điều 6(1)(f) GDPR). GitHub quyết định dữ liệu được lưu bao lâu. Xem chi tiết trong [tuyên bố về quyền riêng tư của GitHub](github)."
+        ]
+      },
+      {
+        "h": "Chuyển dữ liệu sang Hoa Kỳ",
+        "p": [
+          "Dữ liệu có thể được xử lý tại Hoa Kỳ. GitHub được chứng nhận theo EU-U.S. Data Privacy Framework, khuôn khổ được Ủy ban Châu Âu ra quyết định công nhận mức bảo vệ thỏa đáng (Điều 45 GDPR), và còn dựa vào các điều khoản hợp đồng tiêu chuẩn của Ủy ban (Điều 46 GDPR)."
+        ]
+      },
+      {
+        "h": "Chọn ngôn ngữ",
+        "p": [
+          "Trang chủ đọc ngôn ngữ ưu tiên của trình duyệt để hiển thị phiên bản phù hợp. Việc này chỉ diễn ra trên thiết bị của bạn. Nếu bạn tự chọn ngôn ngữ, trình duyệt ghi nhớ trong bộ nhớ cục bộ cho đến khi bạn xóa dữ liệu trang web. Lựa chọn này không được gửi cho chúng tôi. Nó cần thiết cho chức năng bạn đã chọn (Điều 25(2) số 2 của luật TDDDG của Đức)."
+        ]
+      }
+    ]
+  }
+}

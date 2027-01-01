@@ -1,0 +1,354 @@
+{
+  "en": {
+    "settings": "Settings",
+    "adPrivacy": "Ad privacy options",
+    "restore": "Restore purchases",
+    "adFree": "Ad-free",
+    "iosPrivacy": "Privacy & Security",
+    "iosTracking": "Tracking"
+  },
+  "de": {
+    "settings": "Einstellungen",
+    "adPrivacy": "Datenschutzoptionen für Werbung",
+    "restore": "Käufe wiederherstellen",
+    "adFree": "Werbefrei",
+    "iosPrivacy": "Datenschutz & Sicherheit",
+    "iosTracking": "Tracking"
+  },
+  "fr": {
+    "settings": "Réglages",
+    "adPrivacy": "Options de confidentialité des pubs",
+    "restore": "Restaurer les achats",
+    "adFree": "Sans pub",
+    "iosPrivacy": "Confidentialité et sécurité",
+    "iosTracking": "Suivi"
+  },
+  "es": {
+    "settings": "Ajustes",
+    "adPrivacy": "Opciones de privacidad de anuncios",
+    "restore": "Restaurar compras",
+    "adFree": "Sin anuncios",
+    "iosPrivacy": "Privacidad y seguridad",
+    "iosTracking": "Rastreo"
+  },
+  "es-419": {
+    "settings": "Configuración",
+    "adPrivacy": "Opciones de privacidad de anuncios",
+    "restore": "Restaurar compras",
+    "adFree": "Sin anuncios",
+    "iosPrivacy": "Privacidad y seguridad",
+    "iosTracking": "Rastreo"
+  },
+  "it": {
+    "settings": "Impostazioni",
+    "adPrivacy": "Opzioni privacy per la pubblicità",
+    "restore": "Ripristina acquisti",
+    "adFree": "Senza pubblicità",
+    "iosPrivacy": "Privacy e sicurezza",
+    "iosTracking": "Tracciamento"
+  },
+  "pt": {
+    "settings": "Definições",
+    "adPrivacy": "Opções de privacidade dos anúncios",
+    "restore": "Restaurar compras",
+    "adFree": "Sem anúncios",
+    "iosPrivacy": "Privacidade e segurança",
+    "iosTracking": "Seguimento"
+  },
+  "pt-BR": {
+    "settings": "Configurações",
+    "adPrivacy": "Opções de privacidade de anúncios",
+    "restore": "Restaurar compras",
+    "adFree": "Sem anúncios",
+    "iosPrivacy": "Privacidade e Segurança",
+    "iosTracking": "Rastreamento"
+  },
+  "nl": {
+    "settings": "Instellingen",
+    "adPrivacy": "Privacyopties voor advertenties",
+    "restore": "Aankopen herstellen",
+    "adFree": "Reclamevrij",
+    "iosPrivacy": "Privacy en beveiliging",
+    "iosTracking": "Tracking"
+  },
+  "pl": {
+    "settings": "Ustawienia",
+    "adPrivacy": "Opcje prywatności reklam",
+    "restore": "Przywróć zakupy",
+    "adFree": "Bez reklam",
+    "iosPrivacy": "Prywatność i ochrona",
+    "iosTracking": "Śledzenie"
+  },
+  "cs": {
+    "settings": "Nastavení",
+    "adPrivacy": "Možnosti soukromí reklam",
+    "restore": "Obnovit nákupy",
+    "adFree": "Bez reklam",
+    "iosPrivacy": "Soukromí a zabezpečení",
+    "iosTracking": "Sledování"
+  },
+  "sk": {
+    "settings": "Nastavenia",
+    "adPrivacy": "Možnosti súkromia reklám",
+    "restore": "Obnoviť nákupy",
+    "adFree": "Bez reklám",
+    "iosPrivacy": "Súkromie a bezpečnosť",
+    "iosTracking": "Sledovanie"
+  },
+  "hu": {
+    "settings": "Beállítások",
+    "adPrivacy": "Hirdetések adatvédelmi beállításai",
+    "restore": "Vásárlások visszaállítása",
+    "adFree": "Reklámmentes",
+    "iosPrivacy": "Adatvédelem és biztonság",
+    "iosTracking": "Követés"
+  },
+  "ro": {
+    "settings": "Setări",
+    "adPrivacy": "Opțiuni de confidențialitate pentru reclame",
+    "restore": "Restabilește achizițiile",
+    "adFree": "Fără reclame",
+    "iosPrivacy": "Intimitate și securitate",
+    "iosTracking": "Urmărire"
+  },
+  "bg": {
+    "settings": "Настройки",
+    "adPrivacy": "Поверителност на рекламите",
+    "restore": "Възстановяване на покупки",
+    "adFree": "Без реклами",
+    "iosPrivacy": "Privacy & Security",
+    "iosTracking": "Tracking"
+  },
+  "hr": {
+    "settings": "Postavke",
+    "adPrivacy": "Opcije privatnosti oglasa",
+    "restore": "Obnovi kupnje",
+    "adFree": "Bez oglasa",
+    "iosPrivacy": "Privatnost i sigurnost",
+    "iosTracking": "Praćenje"
+  },
+  "sr": {
+    "settings": "Подешавања",
+    "adPrivacy": "Опције приватности огласа",
+    "restore": "Обнови куповине",
+    "adFree": "Без огласа",
+    "iosPrivacy": "Privacy & Security",
+    "iosTracking": "Tracking"
+  },
+  "sl": {
+    "settings": "Nastavitve",
+    "adPrivacy": "Možnosti zasebnosti oglasov",
+    "restore": "Obnovi nakupe",
+    "adFree": "Brez oglasov",
+    "iosPrivacy": "Privacy & Security",
+    "iosTracking": "Tracking"
+  },
+  "el": {
+    "settings": "Ρυθμίσεις",
+    "adPrivacy": "Επιλογές απορρήτου διαφημίσεων",
+    "restore": "Επαναφορά αγορών",
+    "adFree": "Χωρίς διαφημίσεις",
+    "iosPrivacy": "Απόρρητο και ασφάλεια",
+    "iosTracking": "Καταγραφή"
+  },
+  "da": {
+    "settings": "Indstillinger",
+    "adPrivacy": "Privatlivsvalg for reklamer",
+    "restore": "Gendan køb",
+    "adFree": "Reklamefri",
+    "iosPrivacy": "Anonymitet & sikkerhed",
+    "iosTracking": "Sporing"
+  },
+  "sv": {
+    "settings": "Inställningar",
+    "adPrivacy": "Sekretessval för annonser",
+    "restore": "Återställ köp",
+    "adFree": "Reklamfritt",
+    "iosPrivacy": "Integritet och säkerhet",
+    "iosTracking": "Spårning"
+  },
+  "nb": {
+    "settings": "Innstillinger",
+    "adPrivacy": "Personvernvalg for annonser",
+    "restore": "Gjenopprett kjøp",
+    "adFree": "Reklamefritt",
+    "iosPrivacy": "Personvern og sikkerhet",
+    "iosTracking": "Sporing"
+  },
+  "fi": {
+    "settings": "Asetukset",
+    "adPrivacy": "Mainosten tietosuoja-asetukset",
+    "restore": "Palauta ostokset",
+    "adFree": "Mainokseton",
+    "iosPrivacy": "Tietosuoja ja suojaus",
+    "iosTracking": "Seuranta"
+  },
+  "et": {
+    "settings": "Seaded",
+    "adPrivacy": "Reklaamide privaatsusvalikud",
+    "restore": "Taasta ostud",
+    "adFree": "Reklaamivaba",
+    "iosPrivacy": "Privacy & Security",
+    "iosTracking": "Tracking"
+  },
+  "lv": {
+    "settings": "Iestatījumi",
+    "adPrivacy": "Reklāmu privātuma iespējas",
+    "restore": "Atjaunot pirkumus",
+    "adFree": "Bez reklāmām",
+    "iosPrivacy": "Privacy & Security",
+    "iosTracking": "Tracking"
+  },
+  "lt": {
+    "settings": "Nustatymai",
+    "adPrivacy": "Reklamų privatumo parinktys",
+    "restore": "Atkurti pirkinius",
+    "adFree": "Be reklamų",
+    "iosPrivacy": "Privacy & Security",
+    "iosTracking": "Tracking"
+  },
+  "tr": {
+    "settings": "Ayarlar",
+    "adPrivacy": "Reklam gizlilik seçenekleri",
+    "restore": "Satın alımları geri yükle",
+    "adFree": "Reklamsız",
+    "iosPrivacy": "Gizlilik ve Güvenlik",
+    "iosTracking": "Takip"
+  },
+  "uk": {
+    "settings": "Налаштування",
+    "adPrivacy": "Параметри приватності реклами",
+    "restore": "Відновити покупки",
+    "adFree": "Без реклами",
+    "iosPrivacy": "Приватність і безпека",
+    "iosTracking": "Відстеження"
+  },
+  "ru": {
+    "settings": "Настройки",
+    "adPrivacy": "Параметры конфиденциальности рекламы",
+    "restore": "Восстановить покупки",
+    "adFree": "Без рекламы",
+    "iosPrivacy": "Конфиденциальность и безопасность",
+    "iosTracking": "Отслеживание"
+  },
+  "ar": {
+    "settings": "الإعدادات",
+    "adPrivacy": "خيارات خصوصية الإعلانات",
+    "restore": "استعادة المشتريات",
+    "adFree": "بلا إعلانات",
+    "iosPrivacy": "الخصوصية والأمان",
+    "iosTracking": "التتبع"
+  },
+  "he": {
+    "settings": "הגדרות",
+    "adPrivacy": "אפשרויות פרטיות לפרסומות",
+    "restore": "שחזור רכישות",
+    "adFree": "ללא פרסומות",
+    "iosPrivacy": "פרטיות ואבטחה",
+    "iosTracking": "מעקב"
+  },
+  "fa": {
+    "settings": "تنظیمات",
+    "adPrivacy": "گزینه‌های حریم خصوصی تبلیغات",
+    "restore": "بازیابی خریدها",
+    "adFree": "بدون تبلیغ",
+    "iosPrivacy": "Privacy & Security",
+    "iosTracking": "Tracking"
+  },
+  "hi": {
+    "settings": "सेटिंग्स",
+    "adPrivacy": "विज्ञापन के गोपनीयता विकल्प",
+    "restore": "खरीदारी बहाल करें",
+    "adFree": "बिना विज्ञापन",
+    "iosPrivacy": "गोपनीयता और सुरक्षा",
+    "iosTracking": "ट्रैकिंग"
+  },
+  "bn": {
+    "settings": "সেটিংস",
+    "adPrivacy": "বিজ্ঞাপনের গোপনীয়তা বিকল্প",
+    "restore": "কেনাকাটা পুনরুদ্ধার করুন",
+    "adFree": "বিজ্ঞাপনমুক্ত",
+    "iosPrivacy": "Privacy & Security",
+    "iosTracking": "Tracking"
+  },
+  "ur": {
+    "settings": "سیٹنگز",
+    "adPrivacy": "اشتہارات کی پرائیویسی کے اختیارات",
+    "restore": "خریداریاں بحال کریں",
+    "adFree": "اشتہارات کے بغیر",
+    "iosPrivacy": "Privacy & Security",
+    "iosTracking": "Tracking"
+  },
+  "th": {
+    "settings": "การตั้งค่า",
+    "adPrivacy": "ตัวเลือกความเป็นส่วนตัวของโฆษณา",
+    "restore": "กู้คืนการซื้อ",
+    "adFree": "ไม่มีโฆษณา",
+    "iosPrivacy": "ความเป็นส่วนตัวและความปลอดภัย",
+    "iosTracking": "การติดตาม"
+  },
+  "vi": {
+    "settings": "Cài đặt",
+    "adPrivacy": "Tùy chọn quyền riêng tư quảng cáo",
+    "restore": "Khôi phục giao dịch mua",
+    "adFree": "Không quảng cáo",
+    "iosPrivacy": "Quyền riêng tư & Bảo mật",
+    "iosTracking": "Theo dõi"
+  },
+  "id": {
+    "settings": "Pengaturan",
+    "adPrivacy": "Opsi privasi iklan",
+    "restore": "Pulihkan pembelian",
+    "adFree": "Bebas iklan",
+    "iosPrivacy": "Privasi & Keamanan",
+    "iosTracking": "Pelacakan"
+  },
+  "ms": {
+    "settings": "Tetapan",
+    "adPrivacy": "Pilihan privasi iklan",
+    "restore": "Pulihkan pembelian",
+    "adFree": "Tanpa iklan",
+    "iosPrivacy": "Privasi & Keselamatan",
+    "iosTracking": "Penjejakan"
+  },
+  "fil": {
+    "settings": "Mga setting",
+    "adPrivacy": "Mga opsyon sa privacy ng ad",
+    "restore": "I-restore ang mga binili",
+    "adFree": "Walang ad",
+    "iosPrivacy": "Privacy & Security",
+    "iosTracking": "Tracking"
+  },
+  "ja": {
+    "settings": "設定",
+    "adPrivacy": "広告のプライバシー設定",
+    "restore": "購入を復元",
+    "adFree": "広告なし",
+    "iosPrivacy": "プライバシーとセキュリティ",
+    "iosTracking": "トラッキング"
+  },
+  "ko": {
+    "settings": "설정",
+    "adPrivacy": "광고 개인정보 옵션",
+    "restore": "구매 복원",
+    "adFree": "광고 제거",
+    "iosPrivacy": "개인정보 보호 및 보안",
+    "iosTracking": "추적"
+  },
+  "zh-Hans": {
+    "settings": "设置",
+    "adPrivacy": "广告隐私选项",
+    "restore": "恢复购买",
+    "adFree": "去除广告",
+    "iosPrivacy": "隐私与安全性",
+    "iosTracking": "跟踪"
+  },
+  "zh-Hant": {
+    "settings": "設定",
+    "adPrivacy": "廣告隱私權選項",
+    "restore": "回復購買",
+    "adFree": "移除廣告",
+    "iosPrivacy": "隱私權與安全性",
+    "iosTracking": "追蹤"
+  }
+}

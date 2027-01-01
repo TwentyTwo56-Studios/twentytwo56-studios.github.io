@@ -1,7 +1,7 @@
 {
   "tagline": "Hold til venstre, hold til høyre, slipp.",
   "teaser": "En endeløs vei som er best å kjøre sidelengs. Driftario er et driftspill for én tommel.",
-  "description": "Driftario: Endless Drift er et driftspill for én tommel på iPhone og iPad, med tretten biler, seks landskap og skiftende vær.",
+  "description": "Driftario: Endless Drift er et driftspill for én tommel til iPhone og iPad, med tolv biler, seks landskap og skiftende vær.",
   "features": [
     {
       "h": "Én tommel er nok",
@@ -12,8 +12,8 @@
       "p": "Svinger, sjikaner og hårnålssvinger følger hverandre på nye måter hver gang. Rene drifter på rad øker multiplikatoren din."
     },
     {
-      "h": "Tretten biler",
-      "p": "Samle diamanter, lås opp biler og velg lakk i garasjen. Ingen bil er raskere enn en annen: Det er bare kjøringen din som teller."
+      "h": "Tolv biler",
+      "p": "Samle diamanter eller nå poengsummen som kreves, lås opp biler og velg lakk i garasjen. Ingen bil er raskere enn en annen: Det er bare kjøringen din som teller."
     },
     {
       "h": "Seks landskap, dag, natt og regn",
@@ -23,7 +23,7 @@
   "shots": {
     "autumn": "Drift gjennom en høstdal med dekkrøyk",
     "night": "Nattkjøring med frontlys gjennom en skog",
-    "garage": "Garasje med en hvit rallybil på dreieskiven",
+    "garage": "Garasje med alle tolv bilene, en rød på dreieskiven",
     "snow": "Drift på et snødekt pass",
     "desert": "Sving i ørkenen mellom kaktuser",
     "rain": "Våt vei med vanndammer i regnet"
@@ -33,7 +33,7 @@
   "facts": [
     [
       "Pris",
-      "Gratis, med reklame"
+      "Gratis, med frivillig videoreklame"
     ],
     [
       "Enheter",
@@ -41,11 +41,15 @@
     ],
     [
       "Språk i spillet",
-      "Engelsk og tysk"
+      "44, alle tilgjengelige uten nett"
+    ],
+    [
+      "Kjøp i appen",
+      "«{adFree}»: engangskjøp, ikke abonnement"
     ],
     [
       "Tilkobling",
-      "Kan spilles uten nett; bare reklame krever tilkobling"
+      "Kan spilles uten nett; videoer og kjøp krever tilkobling"
     ],
     [
       "Konto",
@@ -64,7 +68,7 @@
       {
         "h": "Kan jeg spille uten internettforbindelse?",
         "p": [
-          "Ja. Bare reklame krever tilkobling, også videoene du kan se mot en belønning."
+          "Ja. Bare videoer mot belønning, kjøp av «{adFree}» og gjenoppretting av kjøpet krever tilkobling."
         ]
       },
       {
@@ -80,15 +84,39 @@
         ]
       },
       {
+        "h": "Må jeg se reklame?",
+        "p": [
+          "Nei. Reklame spilles bare av når du selv velger det, for eksempel for å fortsette en kjøretur etter en krasj eller for å låse opp bestemte biler og lakker."
+        ]
+      },
+      {
+        "h": "Hva får jeg med «{adFree}»?",
+        "p": [
+          "Du betaler én gang, uten abonnement. Etterpå trenger du ikke videoer for bilene Ronin, Scoops og Interceptor eller for lakkene gull og obsidian, og du ville ikke sett automatisk reklame om den en dag ble innført. Poengkrav og diamantpriser er de samme. Etter en krasj kan du fortsatt velge en video for å fortsette kjøreturen."
+        ]
+      },
+      {
+        "h": "Hvordan gjenoppretter jeg kjøpet mitt?",
+        "p": [
+          "Åpne «{settings}» i spillet og trykk på «{restore}». Bruk Apple-kontoen du kjøpte med. Apple tar seg av betaling og refusjon."
+        ]
+      },
+      {
+        "h": "Hvorfor spør spillet om alderen min?",
+        "p": [
+          "For at reklamen skal passe til alderen din. Tallet blir på enheten din. Alderen kan ikke endres i spillet; du kan bare oppgi den på nytt ved å slette appen, og da slettes også fremgangen din."
+        ]
+      },
+      {
         "h": "Hvordan endrer jeg valget mitt om reklame?",
         "p": [
-          "Åpne «Settings» i spillet og deretter «Ad privacy options». Punktet vises overalt der et slikt valg er påkrevd. Sporingstillatelsen endrer du i iOS-innstillingene under «Personvern og sikkerhet», «Sporing»."
+          "Åpne «{settings}» i spillet og deretter «{adPrivacy}». Punktet vises overalt der et slikt valg er påkrevd. Sporingstillatelsen endrer du i iOS-innstillingene under «{iosPrivacy}», «{iosTracking}»."
         ]
       },
       {
         "h": "Hvordan sletter jeg opplysningene mine?",
         "p": [
-          "Slett appen for å fjerne fremgang og innstillinger fra enheten. I [personvernerklæringen](privacy) står det hva du kan gjøre med opplysninger som Google behandler."
+          "Slett appen for å fjerne fremgang og innstillinger fra enheten. I [personvernerklæringen](privacy) står det hva du kan gjøre med opplysninger som behandles av Unity, Google, RevenueCat og Apple."
         ]
       }
     ],
@@ -103,23 +131,32 @@
     "intro": "Denne erklæringen beskriver hvilke opplysninger som behandles når du bruker Driftario: Endless Drift på iPhone og iPad.",
     "short": [
       "Du trenger ingen konto og må ikke registrere deg.",
-      "Poeng, fremgang og innstillinger blir på enheten din.",
-      "Spillet finansieres med reklame fra Google AdMob. Google behandler opplysninger for dette formålet.",
-      "Der loven krever det, blir du spurt først og kan når som helst endre valget ditt."
+      "Poeng, fremgang, innstillinger og alderen du oppgir, blir på enheten din.",
+      "Reklamen kommer fra Unity og spilles bare av når du velger den. Unity behandler opplysninger til dette formålet, også når reklame lastes inn på forhånd.",
+      "Apple håndterer det frivillige kjøpet. RevenueCat kontrollerer det med en tilfeldig identifikator.",
+      "Der loven krever det, blir du spurt først og kan endre valget ditt når som helst. Under 16 år vises det ingen tilpasset reklame."
     ],
     "sections": [
       {
         "h": "Opplysninger lagret på enheten din",
         "p": [
-          "Rekorder, fremgang, opplåste biler og lakker, diamanter, daglige oppgaver og innstillinger lagres bare på enheten din. De sendes ikke til oss, og vi har ikke tilgang til dem. Lagringen er nødvendig for å levere spillet (art. 6 nr. 1 bokstav b GDPR, § 25 (2) nr. 2 i den tyske loven TDDDG).",
+          "Rekorder, fremgang, opplåste biler og lakker, diamanter, daglige oppgaver, innstillinger og alderen du oppgir, lagres bare på enheten din. De overføres ikke til oss, og vi har ikke tilgang til dem. Lagringen er nødvendig for å levere spillet (art. 6 nr. 1 bokstav b GDPR, § 25 (2) nr. 2 i den tyske loven TDDDG).",
           "Opplysningene blir værende til du sletter appen. Hvis du sikkerhetskopierer enheten, kan det ligge en kopi der; sikkerhetskopiene administrerer du via Apple."
         ]
       },
       {
-        "h": "Reklame fra Google AdMob",
+        "h": "Alderen din",
         "p": [
-          "Spillet inneholder Google Mobile Ads SDK. Annonser vises mellom kjøringene eller, hvis du velger det, som en video mot en belønning. For brukere i Det europeiske økonomiske samarbeidsområdet og Sveits er tilbyderen Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland; andre steder er det Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA.",
-          "Når annonser lastes inn og vises, kan Google behandle følgende opplysninger:",
+          "Ved første oppstart spør spillet én gang om alderen din, slik at reklamen passer til den. Tallet blir på enheten din. Reklametjenesten får bare vite om reklamen må være egnet for barn.",
+          "Hvis du er under 16 år, viser spillet verken en samtykkemelding eller Apples spørsmål om sporing. I Det europeiske økonomiske samarbeidsområdet, Storbritannia og Sveits får du da ingen reklame i det hele tatt. Andre steder merkes reklamen som egnet for barn og tilpasses ikke, og salg av opplysningene dine avslås. Rettsgrunnlaget er vår berettigede interesse i å beskytte mindreårige (art. 6 nr. 1 bokstav f GDPR).",
+          "Der en lov krever det, som i noen amerikanske delstater, henter spillet fra iOS 26.2 også aldersgruppen din fra Apple. Den kan bare plassere deg i en yngre gruppe. Vi lagrer den ikke og gir den ikke videre."
+        ]
+      },
+      {
+        "h": "Reklame via Unity",
+        "p": [
+          "Reklamen består av videoer som du selv starter mot en belønning. Spillet bruker Unity LevelPlay (ironSource) til å velge dem ut og Unity Ads til å levere dem. For at en video skal være klar, lastes den inn på forhånd. Leverandøren er Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. Kontakten i EU er Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 København, Danmark.",
+          "Når reklame lastes inn og vises, kan Unity behandle følgende opplysninger:",
           [
             "IP-adresse og den omtrentlige posisjonen som utledes av den",
             "enhets- og app-ID-er; Apples annonse-ID (IDFA) bare hvis du har tillatt sporing",
@@ -127,21 +164,19 @@
             "interaksjoner med appen, for eksempel oppstarter og viste videoer",
             "krasj-, ytelses- og andre diagnosedata"
           ],
-          "Google bruker disse opplysningene til å levere og måle annonser, begrense hvor ofte de vises, forhindre svindel og forbedre tjenestene sine. Avhengig av valget ditt kan også andre annonsepartnere som er oppført i samtykkemeldingen, være involvert. Vi og Google er hver for oss selvstendig ansvarlige for egen behandling. Selv ser vi bare samlet statistikk i AdMob, for eksempel antall viste annonser og inntektene.",
-          "Mer informasjon: [Slik bruker Google opplysninger fra partnerapper](partner) og [Googles personvernregler](google)."
+          "Unity bruker opplysningene til å velge ut, levere og måle reklame, begrense hvor ofte den vises, forhindre svindel og forbedre tjenestene sine. Unity er selv ansvarlig for denne behandlingen. Vi ser bare samlet statistikk, for eksempel antall viste annonser og inntektene.",
+          "Spillet inneholder også programvare fra annonsenettverkene Google AdMob, Liftoff Monetize og Moloco. Den er slått av og leverer ingen reklame. Vi oppdaterer denne erklæringen før det endrer seg.",
+          "Mer informasjon: [Unitys personvernerklæring](unity)."
         ]
       },
       {
         "h": "Samtykke til reklame",
         "p": [
           "Når spillet starter, kontrollerer Googles User Messaging Platform (UMP) om samtykket ditt er påkrevd. Da opprettes det en forbindelse til Google; valget ditt lagres på enheten. Dette er nødvendig for å innhente og respektere samtykket som loven krever (art. 6 nr. 1 bokstav c og f GDPR, § 25 (2) nr. 2 TDDDG).",
-          "Der samtykke er påkrevd, særlig i Det europeiske økonomiske samarbeidsområdet, Storbritannia og Sveits, vises en melding før den første annonsen hentes. Avhengig av valget ditt er følgende annonser mulige:",
-          [
-            "Personlig tilpassede annonser: basert på interessene dine, bare med ditt samtykke.",
-            "Ikke-tilpassede annonser: ikke basert på tidligere atferd, men for eksempel på appen og den omtrentlige posisjonen din. ID-er kan fortsatt brukes til å begrense gjentakelser, måle og forhindre svindel. Lagringen og tilgangen på enheten din som dette krever, forutsetter også ditt samtykke.",
-            "Begrensede annonser: uten tilpasning og uten bruk av lokale ID-er. De kan vises hvis du sier nei. Det kan også hende at ingen annonser vises."
-          ],
-          "Samtykke er rettsgrunnlaget for tilpassede og ikke-tilpassede annonser (art. 6 nr. 1 bokstav a GDPR, § 25 (1) TDDDG). Begrensede annonser bygger på vår berettigede interesse i å finansiere et gratis spill og forhindre misbruk (art. 6 nr. 1 bokstav f GDPR)."
+          "Der samtykke er nødvendig, særlig i Det europeiske økonomiske samarbeidsområdet, Storbritannia og Sveits, vises en melding fra Google før den første annonsen hentes. Den oppgir formålene og selskapene som er involvert. Valget ditt formidles til Unity. Uten samtykket ditt, eller etter at du har trukket det tilbake, lastes det ikke inn reklame der. Spillet kan fortsatt spilles.",
+          "I disse landene er samtykket ditt rettsgrunnlaget for all reklame og for tilgangen til enheten din (art. 6 nr. 1 bokstav a GDPR, § 25 (1) TDDDG). Andre steder bygger vi på vår berettigede interesse i å finansiere et gratis spill og forhindre misbruk (art. 6 nr. 1 bokstav f GDPR).",
+          "I amerikanske delstater som gir denne retten, kan du på samme sted i spillet motsette deg salg eller deling av opplysningene dine og målrettet reklame. Innsigelsen din formidles til Unity.",
+          "Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, leverer samtykkemeldingen. Google kan til dette behandle IP-adressen din og opplysninger om enheten; [Googles personvernerklæring](google) gjelder."
         ]
       },
       {
@@ -155,22 +190,38 @@
         "p": [
           "Du kan når som helst endre valget ditt med virkning for fremtiden:",
           [
-            "I spillet: «Settings», deretter «Ad privacy options». Punktet vises overalt der et slikt valg er påkrevd.",
-            "På enheten: iOS-innstillinger, «Personvern og sikkerhet», «Sporing»."
+            "I spillet: «{settings}», deretter «{adPrivacy}». Punktet vises overalt der et slikt valg er påkrevd.",
+            "På enheten: iOS-innstillingene, «{iosPrivacy}», «{iosTracking}».",
+            "I en annonse fra Unity: via personvernikonet i annonsen."
           ],
           "Behandling før tilbaketrekkingen er fortsatt lovlig. Spillet kan også spilles uten samtykke."
         ]
       },
       {
+        "h": "Kjøp av «{adFree}»",
+        "p": [
+          "Kjøpet er frivillig. Apple håndterer betalingen; vi mottar verken navnet ditt, e-postadressen din eller betalingsopplysningene dine.",
+          "For å gjenkjenne og gjenopprette kjøpet bruker spillet RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA. RevenueCat behandler opplysningene på våre vegne (art. 28 GDPR). Spillet kontakter RevenueCat ved hver oppstart, også om du ikke har kjøpt noe. Følgende opplysninger behandles:",
+          [
+            "en tilfeldig identifikator som verken inneholder navnet ditt eller e-postadressen din",
+            "Apples kjøpskvittering og kjøpshistorikken i dette spillet",
+            "IP-adresse, enhetstype, operativsystem og spillets versjon",
+            "tidspunktet for siste kontakt"
+          ],
+          "Rettsgrunnlaget er oppfyllelsen av kjøpsavtalen og leveringen av kjøpsfunksjonen (art. 6 nr. 1 bokstav b GDPR, § 25 (2) nr. 2 TDDDG). Mer informasjon: [RevenueCats personvernerklæring](revenuecat)."
+        ]
+      },
+      {
         "h": "Overføring til land utenfor EU",
         "p": [
-          "Google kan også behandle opplysninger utenfor Det europeiske økonomiske samarbeidsområdet, særlig i USA. Google LLC er sertifisert under rammeverket for personvern mellom EU og USA (Data Privacy Framework), som Europakommisjonen har truffet en beslutning om tilstrekkelig beskyttelsesnivå for (art. 45 GDPR). For andre overføringer bygger Google blant annet på kommisjonens standard personvernbestemmelser (art. 46 GDPR)."
+          "Unity og RevenueCat behandler også opplysninger utenfor Det europeiske økonomiske samarbeidsområdet, særlig i USA, og Unity også i Israel. Begge bygger på EU-kommisjonens standard personvernbestemmelser (art. 46 GDPR). For Israel finnes det en beslutning fra Kommisjonen om tilstrekkelig beskyttelsesnivå (art. 45 GDPR).",
+          "Også Google kan behandle opplysninger i USA. Google LLC er sertifisert under EU-U.S. Data Privacy Framework, som Kommisjonen har truffet en beslutning om tilstrekkelig beskyttelsesnivå for."
         ]
       },
       {
         "h": "Hvor lenge opplysninger lagres",
         "p": [
-          "Opplysningene på enheten din blir værende til du sletter appen. Google bestemmer hvor lenge annonsedata lagres; se [Slik oppbevarer Google opplysninger](retention). Selv lagrer vi ingen personopplysninger fra bruken av spillet."
+          "Opplysninger på enheten din blir værende til du sletter appen. Unity bestemmer hvor lenge reklameopplysninger lagres; ifølge Unity kan enhetsidentifikatorer og IP-adresser lagres i opptil 24 måneder for fakturering og forebygging av svindel. For Google, se [hvordan Google lagrer opplysninger](retention). RevenueCat lagrer kjøpsopplysninger så lenge de trengs for å gjenkjenne og gjenopprette kjøp."
         ]
       },
       {
@@ -182,11 +233,11 @@
       {
         "h": "Barn",
         "p": [
-          "Spillet tilbys ikke i kategorien Barn i App Store. Barn bør ta stilling til reklame sammen med foreldre eller foresatte."
+          "Spillet tilbys ikke i kategorien Barn i App Store. For spillere under 16 år gjelder beskyttelsen som er beskrevet under «Alderen din». Foreldre og foresatte kan skrive til oss når som helst."
         ]
       }
     ],
-    "rightsNote": "Vi har ikke tilgang til opplysningene på enheten din og kan ikke knytte annonsedataene som Google behandler, til deg. Ta også direkte kontakt med Google om disse opplysningene.",
+    "rightsNote": "Vi har ikke tilgang til opplysningene på enheten din og kan ikke knytte reklameopplysningene som Unity og Google behandler, til deg. Kontakt også disse selskapene direkte om slike opplysninger; du når Unity på DPO@unity3d.com.",
     "changes": {
       "h": "Endringer",
       "p": [

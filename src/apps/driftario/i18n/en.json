@@ -1,45 +1,248 @@
 {
   "tagline": "Hold left, hold right, let go.",
   "teaser": "An endless road that is best driven sideways. Driftario is a drift game for one thumb.",
-  "description": "Driftario: Endless Drift is a one-thumb drift game for iPhone and iPad with thirteen cars, six landscapes and changing weather.",
+  "description": "Driftario: Endless Drift is a one-thumb drift game for iPhone and iPad with twelve cars, six landscapes and changing weather.",
   "features": [
-    { "h": "One thumb is enough", "p": "Hold the left or right half of the screen and the car slides. Let go and it straightens up. Everything else is timing." },
-    { "h": "A new road every run", "p": "Bends, chicanes and hairpins line up differently each time. Clean drifts in a row raise your multiplier." },
-    { "h": "Thirteen cars", "p": "Collect diamonds, unlock cars and choose your paint in the garage. No car is faster than another: only your driving counts." },
-    { "h": "Six landscapes, day, night and rain", "p": "From the pale coast to the snow pass. The light changes as you drive, and puddles form on the asphalt." }
+    {
+      "h": "One thumb is enough",
+      "p": "Hold the left or right half of the screen and the car slides. Let go and it straightens up. Everything else is timing."
+    },
+    {
+      "h": "A new road every run",
+      "p": "Bends, chicanes and hairpins line up differently each time. Clean drifts in a row raise your multiplier."
+    },
+    {
+      "h": "Twelve cars",
+      "p": "Collect diamonds or reach the required score, unlock cars and choose your paint in the garage. No car is faster than another: only your driving counts."
+    },
+    {
+      "h": "Six landscapes, day, night and rain",
+      "p": "From the pale coast to the snow pass. The light changes as you drive, and puddles form on the asphalt."
+    }
   ],
-  "shots": { "autumn": "Drift through an autumn valley with tyre smoke", "night": "Night run with headlights through a forest", "garage": "Garage with a white rally car on the turntable", "snow": "Drift on a snow-covered pass", "desert": "Bend in the desert between cacti", "rain": "Wet road with puddles in the rain" },
+  "shots": {
+    "autumn": "Drift through an autumn valley with tyre smoke",
+    "night": "Night run with headlights through a forest",
+    "garage": "Garage with all twelve cars, a red one on the turntable",
+    "snow": "Drift on a snow-covered pass",
+    "desert": "Bend in the desert between cacti",
+    "rain": "Wet road with puddles in the rain"
+  },
   "scene": "Red car drifting through a bend, tyre smoke behind it",
   "factsTitle": "Good to know",
-  "facts": [ ["Price", "Free, with ads"], ["Devices", "iPhone and iPad with iOS or iPadOS 15 or later"], ["Languages in the game", "English and German"], ["Connection", "Playable offline; ads need a connection"], ["Account", "None needed"] ],
+  "facts": [
+    [
+      "Price",
+      "Free, with voluntary video ads"
+    ],
+    [
+      "Devices",
+      "iPhone and iPad with iOS or iPadOS 15 or later"
+    ],
+    [
+      "Languages in the game",
+      "44, all available offline"
+    ],
+    [
+      "In-app purchase",
+      "“{adFree}”: one-time purchase, no subscription"
+    ],
+    [
+      "Connection",
+      "Playable offline; videos and purchases need a connection"
+    ],
+    [
+      "Account",
+      "None needed"
+    ]
+  ],
   "support": {
     "description": "Help and contact for Driftario: Endless Drift.",
     "faq": [
-      { "h": "Where is my progress stored?", "p": ["Only on your device. There is no account and no copy with us. If you delete the app, your progress is deleted too. Whether a device backup contains it depends on your Apple settings."] },
-      { "h": "Can I play without an internet connection?", "p": ["Yes. Only ads need a connection, including the videos you can watch for a reward."] },
-      { "h": "I watched a video but the reward is missing.", "p": ["The reward is added once the video has been watched to the end. If the game was closed in between, it is added the next time you start it. If it is still missing, write to us."] },
-      { "h": "Why is no video available?", "p": ["Sometimes no suitable ad is available or the connection is too weak. Try again a little later. Your diamonds and unlocked cars are not affected."] },
-      { "h": "How do I change my choice about ads?", "p": ["In the game, open “Settings” and then “Ad privacy options”. The entry appears wherever such a choice is required. You can change the tracking permission in the iOS Settings under “Privacy & Security”, “Tracking”."] },
-      { "h": "How do I delete my data?", "p": ["Delete the app to remove your progress and settings from the device. The [privacy policy](privacy) explains how to handle data processed by Google."] }
+      {
+        "h": "Where is my progress stored?",
+        "p": [
+          "Only on your device. There is no account and no copy with us. If you delete the app, your progress is deleted too. Whether a device backup contains it depends on your Apple settings."
+        ]
+      },
+      {
+        "h": "Can I play without an internet connection?",
+        "p": [
+          "Yes. Only videos for a reward, buying “{adFree}” and restoring that purchase need a connection."
+        ]
+      },
+      {
+        "h": "I watched a video but the reward is missing.",
+        "p": [
+          "The reward is added once the video has been watched to the end. If the game was closed in between, it is added the next time you start it. If it is still missing, write to us."
+        ]
+      },
+      {
+        "h": "Why is no video available?",
+        "p": [
+          "Sometimes no suitable ad is available or the connection is too weak. Try again a little later. Your diamonds and unlocked cars are not affected."
+        ]
+      },
+      {
+        "h": "Do I have to watch ads?",
+        "p": [
+          "No. An ad only plays when you choose it yourself, for example to continue a run after a crash or to unlock certain cars and paints."
+        ]
+      },
+      {
+        "h": "What do I get with “{adFree}”?",
+        "p": [
+          "You pay once; there is no subscription. You then no longer need videos for the cars Ronin, Scoops and Interceptor or for the Gold and Obsidian paints, and you would not see automatic ads if they were ever introduced. Required scores and diamond prices stay the same. After a crash you can still choose a video to continue the run."
+        ]
+      },
+      {
+        "h": "How do I restore my purchase?",
+        "p": [
+          "In the game, open “{settings}” and tap “{restore}”. Use the Apple account you bought it with. Payment and refunds are handled by Apple."
+        ]
+      },
+      {
+        "h": "Why does the game ask for my age?",
+        "p": [
+          "So that ads suit your age. The number stays on your device. The age cannot be changed in the game; you can only enter it again after deleting the app, and that also deletes your progress."
+        ]
+      },
+      {
+        "h": "How do I change my choice about ads?",
+        "p": [
+          "In the game, open “{settings}” and then “{adPrivacy}”. The entry appears wherever such a choice is required. You can change the tracking permission in the iOS Settings under “{iosPrivacy}”, “{iosTracking}”."
+        ]
+      },
+      {
+        "h": "How do I delete my data?",
+        "p": [
+          "Delete the app to remove your progress and settings from the device. The [privacy policy](privacy) explains how to handle data processed by Unity, Google, RevenueCat and Apple."
+        ]
+      }
     ],
-    "details": ["Device model, for example iPhone 14", "iOS or iPadOS version", "Version of the game, shown at the bottom of the settings"]
+    "details": [
+      "Device model, for example iPhone 14",
+      "iOS or iPadOS version",
+      "Version of the game, shown at the bottom of the settings"
+    ]
   },
   "privacy": {
     "description": "Privacy policy for the game Driftario: Endless Drift on iPhone and iPad.",
     "intro": "This policy explains which data is processed when you use Driftario: Endless Drift on iPhone and iPad.",
-    "short": ["You need no account and do not register.", "Scores, progress and settings stay on your device.", "The game is funded by ads from Google AdMob. Google processes data for this purpose.", "Where the law requires it, you are asked first and can change your choice at any time."],
-    "sections": [
-      { "h": "Data stored on your device", "p": ["High scores, progress, unlocked cars and paints, diamonds, daily tasks and settings are stored only on your device. They are not transmitted to us and we cannot access them. Storing them is necessary to provide the game (Art. 6(1)(b) GDPR, section 25(2) no. 2 of the German TDDDG).", "The data remains until you delete the app. If you use device backups, a copy may be included there; you manage these backups through Apple."] },
-      { "h": "Ads by Google AdMob", "p": ["The game contains the Google Mobile Ads SDK. Ads appear between runs or, if you choose, as a video in return for a reward. For users in the European Economic Area and Switzerland, the provider is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland; elsewhere it is Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA.", "When ads are loaded and shown, Google may process the following data:", ["IP address and the approximate location derived from it", "device and app identifiers; Apple’s advertising identifier (IDFA) only if you have allowed tracking", "ads shown and how they are used", "interactions with the app, such as launches and video views", "crash, performance and other diagnostic data"], "Google uses this data to deliver and measure ads, limit how often they appear, prevent fraud and improve its services. Depending on your choice, other advertising partners listed in the consent message may also be involved. We and Google are each independently responsible for our own processing. We ourselves only see aggregated statistics in AdMob, for example the number of ads shown and the revenue.", "More information: [How Google uses data from partner apps](partner) and [Google privacy policy](google)."] },
-      { "h": "Consent to ads", "p": ["When the game starts, Google’s User Messaging Platform (UMP) checks whether your consent is required. This involves a connection to Google; your choice is stored on your device. This is needed in order to obtain and respect consent as required by law (Art. 6(1)(c) and (f) GDPR, section 25(2) no. 2 TDDDG).", "Where consent is required, in particular in the European Economic Area, the United Kingdom and Switzerland, a message appears before the first ad is requested. Depending on your choice, the following ads are possible:", ["Personalised ads: based on your interests, only with your consent.", "Non-personalised ads: not based on your past behaviour, but for example on the app and your approximate location. Identifiers may still be used to limit repetition, to measure and to prevent fraud. Storage on and access to your device for this also require your consent.", "Limited ads: without personalisation and without the use of local identifiers. They may appear if you refuse. It is also possible that no ads are shown."], "Consent is the legal basis for personalised and non-personalised ads (Art. 6(1)(a) GDPR, section 25(1) TDDDG). Limited ads are based on our legitimate interest in funding a free game and preventing abuse (Art. 6(1)(f) GDPR)."] },
-      { "h": "Apple’s tracking permission", "p": ["If the game asks for permission to track through Apple’s system dialog (App Tracking Transparency), you decide whether the advertising identifier may be used. Without permission the game does not receive it. The game can be played either way."] },
-      { "h": "Changing or withdrawing your choice", "p": ["You can change your choice at any time with effect for the future:", ["In the game: “Settings”, then “Ad privacy options”. The entry appears wherever such a choice is required.", "On the device: iOS Settings, “Privacy & Security”, “Tracking”."], "Processing carried out before the withdrawal remains lawful. The game remains playable without consent."] },
-      { "h": "Transfer to countries outside the EU", "p": ["Google may also process data outside the European Economic Area, in particular in the USA. Google LLC is certified under the EU-U.S. Data Privacy Framework, for which the European Commission has adopted an adequacy decision (Art. 45 GDPR). For other transfers, Google relies on the Commission’s standard contractual clauses, among other safeguards (Art. 46 GDPR)."] },
-      { "h": "How long data is stored", "p": ["Data on your device remains until you delete the app. Google determines how long it stores advertising data; see [How Google retains data](retention). We do not keep any personal data from the use of the game ourselves."] },
-      { "h": "Download through the App Store", "p": ["Apple is responsible for data processing when you download the game; the [Apple privacy policy](apple) applies. Apple provides us with aggregated figures on downloads and use. If you have agreed on your device to share analytics with app developers, we may also receive crash reports. These do not identify you to us."] },
-      { "h": "Children", "p": ["The game is not offered in the Kids category of the App Store. Children should decide about ads together with their parents or guardians."] }
+    "short": [
+      "You need no account and do not register.",
+      "Scores, progress, settings and the age you enter stay on your device.",
+      "Ads come from Unity and only play when you choose them. Unity processes data for this purpose, including when an ad is loaded in advance.",
+      "Apple handles the optional purchase. RevenueCat checks it under a random identifier.",
+      "Where the law requires it, you are asked first and can change your choice at any time. Under the age of 16 there are no personalised ads."
     ],
-    "rightsNote": "We cannot access the data on your device and cannot match the advertising data processed by Google to you. For that data, please also contact Google directly.",
-    "changes": { "h": "Changes", "p": ["We update this policy when the functions of the game or the legal requirements change. The version published here applies."] }
+    "sections": [
+      {
+        "h": "Data stored on your device",
+        "p": [
+          "High scores, progress, unlocked cars and paints, diamonds, daily tasks, settings and the age you enter are stored only on your device. They are not transmitted to us and we cannot access them. Storing them is necessary to provide the game (Art. 6(1)(b) GDPR, section 25(2) no. 2 of the German TDDDG).",
+          "The data remains until you delete the app. If you use device backups, a copy may be included there; you manage these backups through Apple."
+        ]
+      },
+      {
+        "h": "Your age",
+        "p": [
+          "At the first start the game asks for your age once, so that ads suit it. The number stays on your device. The ad service is only told whether ads must be suitable for children.",
+          "If you are under 16, the game shows neither a consent message nor Apple’s tracking prompt. In the European Economic Area, the United Kingdom and Switzerland you then get no ads at all. Elsewhere, ads are marked as suitable for children and are not personalised, and the sale of your data is declined. The legal basis is our legitimate interest in protecting minors (Art. 6(1)(f) GDPR).",
+          "Where a law requires it, as in some US states, the game also asks Apple for your age range from iOS 26.2. This can only place you in a younger group. We neither store it nor pass it on."
+        ]
+      },
+      {
+        "h": "Ads through Unity",
+        "p": [
+          "Ads are videos that you start yourself in return for a reward. The game uses Unity LevelPlay (ironSource) to select them and Unity Ads to deliver them. So that a video is ready, it is loaded in advance. The provider is Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. Its contact in the EU is Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, Denmark.",
+          "When ads are loaded and shown, Unity may process the following data:",
+          [
+            "IP address and the approximate location derived from it",
+            "device and app identifiers; Apple’s advertising identifier (IDFA) only if you have allowed tracking",
+            "ads shown and how they are used",
+            "interactions with the app, such as launches and video views",
+            "crash, performance and other diagnostic data"
+          ],
+          "Unity uses this data to select, deliver and measure ads, limit how often they appear, prevent fraud and improve its services. Unity is itself responsible for this processing. We only see aggregated statistics, for example the number of ads shown and the revenue.",
+          "The game also contains software from the ad networks Google AdMob, Liftoff Monetize and Moloco. They are switched off and deliver no ads. We will update this policy before that changes.",
+          "More information: [Unity privacy policy](unity)."
+        ]
+      },
+      {
+        "h": "Consent to ads",
+        "p": [
+          "When the game starts, Google’s User Messaging Platform (UMP) checks whether your consent is required. This involves a connection to Google; your choice is stored on your device. This is needed in order to obtain and respect consent as required by law (Art. 6(1)(c) and (f) GDPR, section 25(2) no. 2 TDDDG).",
+          "Where consent is required, in particular in the European Economic Area, the United Kingdom and Switzerland, a message from Google appears before the first ad is requested. It names the purposes and the companies involved. Your choice is passed on to Unity. Without your consent, or after you withdraw it, no ads are loaded there. The game remains playable.",
+          "In these countries your consent is the legal basis for all ads and for access to your device (Art. 6(1)(a) GDPR, section 25(1) TDDDG). Elsewhere we rely on our legitimate interest in funding a free game and preventing abuse (Art. 6(1)(f) GDPR).",
+          "In US states that grant this right, you can object to the sale or sharing of your data and to targeted advertising in the same place in the game. Your objection is passed on to Unity.",
+          "Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland, provides the consent message. Google may process your IP address and device details for it; the [Google privacy policy](google) applies."
+        ]
+      },
+      {
+        "h": "Apple’s tracking permission",
+        "p": [
+          "If the game asks for permission to track through Apple’s system dialog (App Tracking Transparency), you decide whether the advertising identifier may be used. Without permission the game does not receive it. The game can be played either way."
+        ]
+      },
+      {
+        "h": "Changing or withdrawing your choice",
+        "p": [
+          "You can change your choice at any time with effect for the future:",
+          [
+            "In the game: “{settings}”, then “{adPrivacy}”. The entry appears wherever such a choice is required.",
+            "On the device: iOS Settings, “{iosPrivacy}”, “{iosTracking}”.",
+            "In an ad from Unity: through the data privacy icon in the ad."
+          ],
+          "Processing carried out before the withdrawal remains lawful. The game remains playable without consent."
+        ]
+      },
+      {
+        "h": "Purchase of “{adFree}”",
+        "p": [
+          "The purchase is voluntary. Apple handles the payment; we receive neither your name nor your e-mail address or payment details.",
+          "To recognise and restore the purchase, the game uses RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA. RevenueCat processes the data on our behalf (Art. 28 GDPR). The game contacts RevenueCat at every start, even if you have bought nothing. The following data is processed:",
+          [
+            "a random identifier that contains neither your name nor your e-mail address",
+            "Apple’s purchase receipt and purchase history in this game",
+            "IP address, device type, operating system and version of the game",
+            "the time of the last contact"
+          ],
+          "The legal basis is the performance of the purchase contract and the provision of the purchase function (Art. 6(1)(b) GDPR, section 25(2) no. 2 TDDDG). More information: [RevenueCat privacy policy](revenuecat)."
+        ]
+      },
+      {
+        "h": "Transfer to countries outside the EU",
+        "p": [
+          "Unity and RevenueCat also process data outside the European Economic Area, in particular in the USA, and Unity also in Israel. Both rely on the European Commission’s standard contractual clauses (Art. 46 GDPR). For Israel there is an adequacy decision of the Commission (Art. 45 GDPR).",
+          "Google may also process data in the USA. Google LLC is certified under the EU-U.S. Data Privacy Framework, for which the Commission has adopted an adequacy decision."
+        ]
+      },
+      {
+        "h": "How long data is stored",
+        "p": [
+          "Data on your device remains until you delete the app. Unity determines how long it stores advertising data; according to Unity, device identifiers and IP addresses may be kept for up to 24 months for billing and to prevent fraud. For Google, see [How Google retains data](retention). RevenueCat stores purchase data for as long as it is needed to recognise and restore purchases."
+        ]
+      },
+      {
+        "h": "Download through the App Store",
+        "p": [
+          "Apple is responsible for data processing when you download the game; the [Apple privacy policy](apple) applies. Apple provides us with aggregated figures on downloads and use. If you have agreed on your device to share analytics with app developers, we may also receive crash reports. These do not identify you to us."
+        ]
+      },
+      {
+        "h": "Children",
+        "p": [
+          "The game is not offered in the Kids category of the App Store. For players under 16, the protection described under “Your age” applies. Parents and guardians can write to us at any time."
+        ]
+      }
+    ],
+    "rightsNote": "We cannot access the data on your device and cannot match the advertising data processed by Unity and Google to you. For that data, please also contact these companies directly; you can reach Unity at DPO@unity3d.com.",
+    "changes": {
+      "h": "Changes",
+      "p": [
+        "We update this policy when the functions of the game or the legal requirements change. The version published here applies."
+      ]
+    }
   }
 }

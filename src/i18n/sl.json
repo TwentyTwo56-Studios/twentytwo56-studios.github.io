@@ -1,0 +1,122 @@
+{
+  "name": "Slovenščina",
+  "ui": {
+    "skip": "Preskoči na vsebino",
+    "apps": "Aplikacije",
+    "contact": "Stik",
+    "language": "Jezik",
+    "offer": "Preberite to stran v slovenščini",
+    "privacy": "Pravilnik o zasebnosti",
+    "support": "Podpora",
+    "imprint": "Pravno obvestilo",
+    "sitePrivacy": "Zasebnost spletnega mesta",
+    "about": "O igri",
+    "soon": "Kmalu v trgovini App Store",
+    "store": "Oglejte si v trgovini App Store",
+    "updated": "Zadnja posodobitev: {date}",
+    "home": "Domov",
+    "footer": "Noga strani",
+    "lostTitle": "Ta stran ne obstaja",
+    "lostText": "Morda je naslov napačno vnesen ali pa je stran premaknjena.",
+    "lostLink": "Na domačo stran",
+    "pause": "Začasno ustavi videoposnetek",
+    "play": "Predvajaj videoposnetek"
+  },
+  "home": {
+    "description": "TwentyTwo56 Studios je neodvisen razvijalec iger in aplikacij za telefone in tablice.",
+    "lead": "Ustvarjamo igre in aplikacije za telefone in tablice.",
+    "more": "Spoznajte igro",
+    "contactTitle": "Pišite nam",
+    "contactText": "Vprašanja, težave ali zamisli o kateri od naših aplikacij: preberemo vsako sporočilo."
+  },
+  "support": {
+    "faq": "Pogosta vprašanja",
+    "writeTitle": "Še potrebujete pomoč?",
+    "write": "Pošljite nam e-pošto in na kratko opišite, kaj se je zgodilo. Ti podatki nam pomagajo hitreje najti vzrok:"
+  },
+  "imprint": {
+    "description": "Podatki o ponudniku in stik s studiem TwentyTwo56 Studios.",
+    "law": "Informacije v skladu s § 5 nemškega zakona o digitalnih storitvah (DDG)",
+    "provider": "Ponudnik",
+    "contact": "Stik",
+    "email": "E-pošta",
+    "phone": "Telefon",
+    "vat": "Identifikacijska številka za DDV",
+    "bizid": "Identifikacijska številka podjetja"
+  },
+  "legal": {
+    "controller": {
+      "h": "Kdo je odgovoren",
+      "p": [
+        "Upravljavec podatkov v smislu Splošne uredbe o varstvu podatkov (GDPR):",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Ko stopite v stik z nami",
+      "p": [
+        "Če nam pošljete e-pošto, obdelamo vaš naslov in vsebino sporočila, da lahko odgovorimo. Pravna podlaga je naš zakoniti interes za odgovarjanje na vprašanja (člen 6(1)(f) GDPR) ali, če se vprašanje nanaša na pogodbo, člen 6(1)(b) GDPR. Dopisovanje izbrišemo, ko je zadeva rešena, razen če nam zakonske obveznosti hrambe nalagajo daljši rok.",
+        "Naš poštni predal upravlja Google (Gmail). Zato vaše sporočilo obdeluje tudi Google, morda v ZDA; velja [Googlov pravilnik o zasebnosti](google). Če nas pokličete, za isti namen obdelamo vašo telefonsko številko in to, kar nam poveste."
+      ]
+    },
+    "rights": {
+      "h": "Vaše pravice",
+      "p": [
+        "V skladu z GDPR imate pravico:",
+        [
+          "do dostopa do svojih podatkov (člen 15)",
+          "do popravka netočnih podatkov (člen 16)",
+          "do izbrisa svojih podatkov (člen 17)",
+          "do omejitve obdelave (člen 18)",
+          "prejeti podatke, ki ste jih posredovali, v prenosljivi obliki (člen 20)",
+          "kadar koli preklicati privolitev z učinkom za naprej (člen 7(3))",
+          "vložiti pritožbo pri organu za varstvo podatkov, na primer v kraju bivanja, dela ali domnevne kršitve (člen 77)"
+        ],
+        "Zadošča neformalno sporočilo na zgornji naslov."
+      ]
+    },
+    "object": {
+      "h": "Pravica do ugovora",
+      "p": [
+        "Če obdelava temelji na zakonitih interesih (člen 6(1)(f) GDPR), lahko kadar koli ugovarjate iz razlogov, povezanih z vašim posebnim položajem (člen 21 GDPR). Obdelavi za neposredno trženje lahko ugovarjate kadar koli brez navedbe razlogov."
+      ]
+    },
+    "duty": {
+      "h": "Brez obveznosti, brez avtomatiziranih odločitev",
+      "p": [
+        "Niti zakon niti pogodba vas ne zavezujeta, da nam posredujete osebne podatke. Ne sprejemamo avtomatiziranih odločitev v smislu člena 22 GDPR."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Kako TwentyTwo56 Studios ravna s podatki na tem spletnem mestu.",
+    "intro": "Ta pravilnik velja za to spletno mesto. Vsaka aplikacija ima svoj pravilnik o zasebnosti.",
+    "short": [
+      "To spletno mesto ne nastavlja piškotkov ter ne uporablja analitike, oglasov ali vsebin tretjih oseb.",
+      "Pisave in slike prihajajo z istega strežnika kot strani.",
+      "Ko odprete stran, naš ponudnik gostovanja GitHub obdela vaš naslov IP."
+    ],
+    "sections": [
+      {
+        "h": "Gostovanje na GitHub Pages",
+        "p": [
+          "To spletno mesto gostuje na GitHub Pages, storitvi družbe GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, ZDA. V Evropi je kontaktna točka tudi GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Nizozemska.",
+          "Za dostavo strani vaša naprava pošlje tehnično nujne podatke, kot so naslov IP, zahtevani naslov, čas in podatki o brskalniku. Po navedbah GitHuba se naslovi IP obiskovalcev beležijo in hranijo iz varnostnih razlogov. Do teh zapisov nimamo dostopa.",
+          "Pravna podlaga je naš zakoniti interes za varno in zanesljivo spletno mesto (člen 6(1)(f) GDPR). O trajanju hrambe odloča GitHub. Podrobnosti so v [GitHubovi izjavi o zasebnosti](github)."
+        ]
+      },
+      {
+        "h": "Prenos v ZDA",
+        "p": [
+          "Podatki se lahko obdelujejo v ZDA. GitHub je certificiran v okviru EU-U.S. Data Privacy Framework, za katerega je Evropska komisija sprejela sklep o ustreznosti (člen 45 GDPR), poleg tega pa se opira na standardna pogodbena določila Komisije (člen 46 GDPR)."
+        ]
+      },
+      {
+        "h": "Izbira jezika",
+        "p": [
+          "Domača stran prebere želeni jezik vašega brskalnika, da prikaže pravo različico. To se zgodi samo v vaši napravi. Če jezik izberete sami, si brskalnik izbiro zapomni v lokalni shrambi, dokler ne izbrišete podatkov spletnega mesta. Nam se ne posreduje. To je potrebno za funkcijo, ki ste jo izbrali (§ 25(2) št. 2 nemškega zakona TDDDG)."
+        ]
+      }
+    ]
+  }
+}

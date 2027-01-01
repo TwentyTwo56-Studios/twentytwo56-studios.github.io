@@ -1,7 +1,7 @@
 {
   "tagline": "Držte vlevo, držte vpravo, pusťte.",
   "teaser": "Nekonečná silnice, po které se nejlépe jezdí bokem. Driftario je driftovací hra pro jeden palec.",
-  "description": "Driftario: Endless Drift je driftovací hra pro jeden palec na iPhone a iPad s třinácti auty, šesti krajinami a proměnlivým počasím.",
+  "description": "Driftario: Endless Drift je driftovací hra na jeden palec pro iPhone a iPad s dvanácti auty, šesti krajinami a proměnlivým počasím.",
   "features": [
     {
       "h": "Stačí jeden palec",
@@ -12,8 +12,8 @@
       "p": "Zatáčky, šikany a vracečky na sebe pokaždé navazují jinak. Čisté drifty za sebou zvyšují násobitel."
     },
     {
-      "h": "Třináct aut",
-      "p": "Sbírejte diamanty, odemykejte auta a v garáži vybírejte lak. Žádné auto není rychlejší než jiné: rozhoduje jen vaše jízda."
+      "h": "Dvanáct aut",
+      "p": "Sbírejte diamanty nebo dosáhněte potřebného skóre, odemykejte auta a v garáži vybírejte lak. Žádné auto není rychlejší než jiné: rozhoduje jen vaše jízda."
     },
     {
       "h": "Šest krajin, den, noc a déšť",
@@ -23,7 +23,7 @@
   "shots": {
     "autumn": "Drift podzimním údolím s kouřem od pneumatik",
     "night": "Noční jízda se světlomety lesem",
-    "garage": "Garáž s bílým rallye autem na točně",
+    "garage": "Garáž se všemi dvanácti auty, červené stojí na otočné plošině",
     "snow": "Drift v zasněženém průsmyku",
     "desert": "Zatáčka v poušti mezi kaktusy",
     "rain": "Mokrá silnice s kalužemi v dešti"
@@ -33,7 +33,7 @@
   "facts": [
     [
       "Cena",
-      "Zdarma, s reklamami"
+      "Zdarma, s dobrovolnými videoreklamami"
     ],
     [
       "Zařízení",
@@ -41,11 +41,15 @@
     ],
     [
       "Jazyky hry",
-      "Angličtina a němčina"
+      "44, všechny dostupné offline"
+    ],
+    [
+      "Nákup v aplikaci",
+      "„{adFree}“: jednorázový nákup, žádné předplatné"
     ],
     [
       "Připojení",
-      "Lze hrát offline; připojení vyžadují jen reklamy"
+      "Lze hrát offline; videa a nákupy vyžadují připojení"
     ],
     [
       "Účet",
@@ -64,7 +68,7 @@
       {
         "h": "Mohu hrát bez připojení k internetu?",
         "p": [
-          "Ano. Připojení vyžadují jen reklamy, včetně videí, která můžete zhlédnout za odměnu."
+          "Ano. Připojení vyžadují jen videa za odměnu, nákup „{adFree}“ a jeho obnovení."
         ]
       },
       {
@@ -80,15 +84,39 @@
         ]
       },
       {
+        "h": "Musím sledovat reklamy?",
+        "p": [
+          "Ne. Reklama se přehraje jen tehdy, když si ji sami vyberete, například abyste po havárii pokračovali v jízdě nebo odemkli některá auta a laky."
+        ]
+      },
+      {
+        "h": "Co získám s nákupem „{adFree}“?",
+        "p": [
+          "Zaplatíte jednou, bez předplatného. Poté už nepotřebujete videa pro auta Ronin, Scoops a Interceptor ani pro laky zlatá a obsidián a neviděli byste automatické reklamy, pokud by se někdy zavedly. Potřebná skóre a ceny v diamantech zůstávají stejné. Po havárii si můžete i nadále zvolit video a pokračovat v jízdě."
+        ]
+      },
+      {
+        "h": "Jak obnovím svůj nákup?",
+        "p": [
+          "Ve hře otevřete „{settings}“ a klepněte na „{restore}“. Použijte účet Apple, kterým jste nakoupili. Platbu i vrácení peněz vyřizuje Apple."
+        ]
+      },
+      {
+        "h": "Proč se hra ptá na můj věk?",
+        "p": [
+          "Aby reklamy odpovídaly vašemu věku. Číslo zůstává ve vašem zařízení. Věk nelze ve hře změnit; znovu jej můžete zadat jen po smazání aplikace, čímž se smaže i váš postup."
+        ]
+      },
+      {
         "h": "Jak změním svou volbu ohledně reklam?",
         "p": [
-          "Ve hře otevřete „Settings“ a potom „Ad privacy options“. Položka se zobrazuje všude, kde je taková volba povinná. Povolení ke sledování změníte v nastavení iOS v části „Soukromí a zabezpečení“, „Sledování“."
+          "Ve hře otevřete „{settings}“ a potom „{adPrivacy}“. Položka se zobrazuje všude, kde je taková volba povinná. Povolení ke sledování změníte v nastavení iOS v části „{iosPrivacy}“, „{iosTracking}“."
         ]
       },
       {
         "h": "Jak smažu své údaje?",
         "p": [
-          "Smazáním aplikace odstraníte ze zařízení postup i nastavení. [Zásady ochrany osobních údajů](privacy) vysvětlují, jak postupovat u údajů, které zpracovává Google."
+          "Smazáním aplikace odstraníte ze zařízení svůj postup a nastavení. [Zásady ochrany osobních údajů](privacy) vysvětlují, jak naložit s údaji, které zpracovávají Unity, Google, RevenueCat a Apple."
         ]
       }
     ],
@@ -103,23 +131,32 @@
     "intro": "Tyto zásady popisují, jaké údaje se zpracovávají, když používáte Driftario: Endless Drift na iPhonu a iPadu.",
     "short": [
       "Nepotřebujete účet ani registraci.",
-      "Skóre, postup a nastavení zůstávají ve vašem zařízení.",
-      "Hra je financována reklamami Google AdMob. Google za tímto účelem zpracovává údaje.",
-      "Tam, kde to vyžaduje zákon, se vás nejprve zeptáme a svou volbu můžete kdykoli změnit."
+      "Skóre, postup, nastavení a zadaný věk zůstávají ve vašem zařízení.",
+      "Reklamy pocházejí od Unity a přehrají se jen tehdy, když si je vyberete. Unity k tomu zpracovává údaje, i když se reklama načítá předem.",
+      "Dobrovolný nákup vyřizuje Apple. RevenueCat jej ověřuje pod náhodným identifikátorem.",
+      "Kde to zákon vyžaduje, nejprve se vás zeptáme a svou volbu můžete kdykoli změnit. Do 16 let se nezobrazují žádné personalizované reklamy."
     ],
     "sections": [
       {
         "h": "Údaje uložené ve vašem zařízení",
         "p": [
-          "Rekordy, postup, odemčená auta a laky, diamanty, denní úkoly a nastavení se ukládají jen do vašeho zařízení. Neodesílají se nám a nemáme k nim přístup. Uložení je nezbytné pro poskytování hry (čl. 6 odst. 1 písm. b) GDPR, § 25 odst. 2 č. 2 německého zákona TDDDG).",
+          "Rekordy, postup, odemčená auta a laky, diamanty, denní úkoly, nastavení a zadaný věk se ukládají pouze do vašeho zařízení. Nepřenášejí se k nám a nemáme k nim přístup. Jejich uložení je nezbytné k poskytování hry (čl. 6 odst. 1 písm. b) GDPR, § 25 odst. 2 č. 2 německého zákona TDDDG).",
           "Údaje zůstávají uloženy, dokud aplikaci nesmažete. Pokud zařízení zálohujete, může záloha obsahovat jejich kopii; tyto zálohy spravujete prostřednictvím Applu."
         ]
       },
       {
-        "h": "Reklamy Google AdMob",
+        "h": "Váš věk",
         "p": [
-          "Hra obsahuje sadu Google Mobile Ads SDK. Reklamy se zobrazují mezi jízdami nebo, pokud si to zvolíte, jako video za odměnu. Pro uživatele v Evropském hospodářském prostoru a ve Švýcarsku je poskytovatelem Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irsko; jinde je to Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA.",
-          "Při načítání a zobrazování reklam může Google zpracovávat tyto údaje:",
+          "Při prvním spuštění se hra jednou zeptá na váš věk, aby mu reklamy odpovídaly. Číslo zůstává ve vašem zařízení. Reklamní služba se dozví jen to, zda musí být reklamy vhodné pro děti.",
+          "Pokud je vám méně než 16 let, hra nezobrazí ani zprávu o souhlasu, ani dotaz společnosti Apple na sledování. V Evropském hospodářském prostoru, ve Spojeném království a ve Švýcarsku pak nedostáváte vůbec žádné reklamy. Jinde jsou reklamy označeny jako vhodné pro děti a nejsou personalizované a prodej vašich údajů je odmítnut. Právním základem je náš oprávněný zájem na ochraně nezletilých (čl. 6 odst. 1 písm. f) GDPR).",
+          "Kde to vyžaduje zákon, například v některých státech USA, zjišťuje hra od iOS 26.2 také vaše věkové rozmezí u společnosti Apple. Může vás zařadit jen do mladší skupiny. Neukládáme je ani nepředáváme dál."
+        ]
+      },
+      {
+        "h": "Reklamy prostřednictvím Unity",
+        "p": [
+          "Reklamy jsou videa, která sami spouštíte výměnou za odměnu. Hra používá Unity LevelPlay (ironSource) k jejich výběru a Unity Ads k jejich doručení. Aby bylo video připravené, načítá se předem. Poskytovatelem je Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. Kontaktem v EU je Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kodaň, Dánsko.",
+          "Při načítání a zobrazování reklam může Unity zpracovávat tyto údaje:",
           [
             "IP adresu a z ní odvozenou přibližnou polohu",
             "identifikátory zařízení a aplikace; reklamní identifikátor Applu (IDFA) jen tehdy, když jste povolili sledování",
@@ -127,21 +164,19 @@
             "interakce s aplikací, například spuštění a zhlédnutá videa",
             "údaje o pádech, výkonu a další diagnostické údaje"
           ],
-          "Google tyto údaje používá k zobrazování a měření reklam, omezení jejich četnosti, předcházení podvodům a zlepšování svých služeb. Podle vaší volby se mohou zapojit i další reklamní partneři uvedení ve zprávě o souhlasu. My i Google odpovídáme každý samostatně za vlastní zpracování. Sami vidíme v AdMobu jen souhrnné statistiky, například počet zobrazených reklam a příjmy.",
-          "Další informace: [Jak Google používá údaje z partnerských aplikací](partner) a [zásady ochrany soukromí Googlu](google)."
+          "Unity tyto údaje používá k výběru, doručování a měření reklam, k omezení jejich četnosti, k předcházení podvodům a ke zlepšování svých služeb. Za toto zpracování odpovídá samo Unity. My vidíme jen souhrnné statistiky, například počet zobrazených reklam a výnosy.",
+          "Hra obsahuje také software reklamních sítí Google AdMob, Liftoff Monetize a Moloco. Je vypnutý a žádné reklamy nedoručuje. Než se to změní, tyto zásady upravíme.",
+          "Další informace: [zásady ochrany osobních údajů Unity](unity)."
         ]
       },
       {
         "h": "Souhlas s reklamami",
         "p": [
           "Při spuštění hry zjišťuje platforma User Messaging Platform (UMP) od Googlu, zda je nutný váš souhlas. Přitom se naváže spojení s Googlem; vaše volba se uloží ve vašem zařízení. Je to nezbytné k získání a dodržení souhlasu, který vyžaduje zákon (čl. 6 odst. 1 písm. c) a f) GDPR, § 25 odst. 2 č. 2 TDDDG).",
-          "Tam, kde je souhlas nutný, zejména v Evropském hospodářském prostoru, ve Spojeném království a ve Švýcarsku, se před vyžádáním první reklamy zobrazí zpráva. Podle vaší volby jsou možné tyto reklamy:",
-          [
-            "Personalizované reklamy: vycházejí z vašich zájmů, jen s vaším souhlasem.",
-            "Nepersonalizované reklamy: nevycházejí z vašeho předchozího chování, ale například z aplikace a vaší přibližné polohy. Identifikátory se i tak mohou používat k omezení opakování, měření a předcházení podvodům. Také ukládání a čtení údajů ve vašem zařízení, které je k tomu potřeba, vyžaduje váš souhlas.",
-            "Omezené reklamy: bez personalizace a bez použití místních identifikátorů. Mohou se zobrazit, pokud odmítnete. Je také možné, že se žádné reklamy nezobrazí."
-          ],
-          "Souhlas je právním základem personalizovaných a nepersonalizovaných reklam (čl. 6 odst. 1 písm. a) GDPR, § 25 odst. 1 TDDDG). Omezené reklamy jsou založeny na našem oprávněném zájmu financovat bezplatnou hru a předcházet zneužití (čl. 6 odst. 1 písm. f) GDPR)."
+          "Kde je nutný souhlas, zejména v Evropském hospodářském prostoru, ve Spojeném království a ve Švýcarsku, zobrazí se před vyžádáním první reklamy zpráva od společnosti Google. Uvádí účely a zapojené společnosti. Vaše volba se předává Unity. Bez vašeho souhlasu nebo po jeho odvolání se tam žádné reklamy nenačítají. Hru lze hrát dál.",
+          "V těchto zemích je váš souhlas právním základem všech reklam a přístupu k vašemu zařízení (čl. 6 odst. 1 písm. a) GDPR, § 25 odst. 1 TDDDG). Jinde se opíráme o svůj oprávněný zájem financovat bezplatnou hru a předcházet zneužití (čl. 6 odst. 1 písm. f) GDPR).",
+          "Ve státech USA, které toto právo přiznávají, můžete na stejném místě ve hře vznést námitku proti prodeji nebo sdílení svých údajů a proti cílené reklamě. Vaše námitka se předává Unity.",
+          "Zprávu o souhlasu poskytuje Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irsko. Google k tomu může zpracovávat vaši IP adresu a údaje o zařízení; platí [zásady ochrany soukromí společnosti Google](google)."
         ]
       },
       {
@@ -155,22 +190,38 @@
         "p": [
           "Svou volbu můžete kdykoli změnit s účinkem do budoucna:",
           [
-            "Ve hře: „Settings“, potom „Ad privacy options“. Položka se zobrazuje všude, kde je taková volba povinná.",
-            "V zařízení: nastavení iOS, „Soukromí a zabezpečení“, „Sledování“."
+            "Ve hře: „{settings}“, potom „{adPrivacy}“. Položka se zobrazuje všude, kde je taková volba povinná.",
+            "V zařízení: nastavení iOS, „{iosPrivacy}“, „{iosTracking}“.",
+            "V reklamě od Unity: pomocí ikony ochrany soukromí v reklamě."
           ],
           "Zpracování před odvoláním zůstává zákonné. Hru lze hrát i bez souhlasu."
         ]
       },
       {
+        "h": "Nákup „{adFree}“",
+        "p": [
+          "Nákup je dobrovolný. Platbu vyřizuje Apple; nedostáváme vaše jméno, e-mailovou adresu ani platební údaje.",
+          "K rozpoznání a obnovení nákupu hra používá službu RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA. RevenueCat zpracovává údaje naším jménem (čl. 28 GDPR). Hra se k RevenueCat připojuje při každém spuštění, i když jste nic nekoupili. Zpracovávají se tyto údaje:",
+          [
+            "náhodný identifikátor, který neobsahuje vaše jméno ani e-mailovou adresu",
+            "potvrzení o nákupu od společnosti Apple a historie nákupů v této hře",
+            "IP adresa, typ zařízení, operační systém a verze hry",
+            "čas posledního kontaktu"
+          ],
+          "Právním základem je plnění kupní smlouvy a poskytování funkce nákupu (čl. 6 odst. 1 písm. b) GDPR, § 25 odst. 2 č. 2 TDDDG). Další informace: [zásady ochrany osobních údajů RevenueCat](revenuecat)."
+        ]
+      },
+      {
         "h": "Předávání do zemí mimo EU",
         "p": [
-          "Google může údaje zpracovávat i mimo Evropský hospodářský prostor, zejména v USA. Google LLC je certifikována podle rámce ochrany údajů mezi EU a USA (Data Privacy Framework), pro který Evropská komise přijala rozhodnutí o odpovídající ochraně (čl. 45 GDPR). U ostatních předání používá Google mimo jiné standardní smluvní doložky Komise (čl. 46 GDPR)."
+          "Unity a RevenueCat zpracovávají údaje i mimo Evropský hospodářský prostor, zejména v USA, a Unity také v Izraeli. Obě společnosti se opírají o standardní smluvní doložky Evropské komise (čl. 46 GDPR). Pro Izrael existuje rozhodnutí Komise o odpovídající ochraně (čl. 45 GDPR).",
+          "Také Google může zpracovávat údaje v USA. Společnost Google LLC je certifikována podle rámce EU-U.S. Data Privacy Framework, pro který Komise přijala rozhodnutí o odpovídající ochraně."
         ]
       },
       {
         "h": "Jak dlouho se údaje uchovávají",
         "p": [
-          "Údaje ve vašem zařízení zůstávají, dokud aplikaci nesmažete. O délce uložení reklamních údajů rozhoduje Google; viz [Jak Google uchovává údaje](retention). My sami žádné osobní údaje z používání hry neuchováváme."
+          "Údaje ve vašem zařízení zůstávají, dokud aplikaci nesmažete. Jak dlouho se uchovávají reklamní údaje, určuje Unity; podle Unity mohou být identifikátory zařízení a IP adresy uchovávány až 24 měsíců pro účely vyúčtování a předcházení podvodům. Pro Google viz [jak Google uchovává údaje](retention). RevenueCat uchovává údaje o nákupech, dokud jsou potřebné k rozpoznání a obnovení nákupů."
         ]
       },
       {
@@ -182,11 +233,11 @@
       {
         "h": "Děti",
         "p": [
-          "Hra se nenabízí v kategorii Děti v App Storu. Děti by měly o reklamách rozhodovat společně s rodiči nebo zákonnými zástupci."
+          "Hra není nabízena v kategorii Děti v App Storu. Pro hráče mladší 16 let platí ochrana popsaná v části „Váš věk“. Rodiče a zákonní zástupci nám mohou kdykoli napsat."
         ]
       }
     ],
-    "rightsNote": "K údajům ve vašem zařízení nemáme přístup a reklamní údaje zpracovávané Googlem s vámi nedokážeme spojit. Ohledně těchto údajů se prosím obraťte také přímo na Google.",
+    "rightsNote": "K údajům ve vašem zařízení nemáme přístup a reklamní údaje zpracovávané společnostmi Unity a Google vám nemůžeme přiřadit. Ohledně těchto údajů se prosím obraťte také přímo na tyto společnosti; Unity zastihnete na adrese DPO@unity3d.com.",
     "changes": {
       "h": "Změny",
       "p": [

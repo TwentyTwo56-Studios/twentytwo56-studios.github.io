@@ -1,0 +1,248 @@
+{
+  "tagline": "Laikyk kairėje, laikyk dešinėje, paleisk.",
+  "teaser": "Begalinis kelias, kuriuo geriausia važiuoti šonu. „Driftario“ yra drifto žaidimas vienam nykščiui.",
+  "description": "„Driftario: Endless Drift“ yra vienu nykščiu žaidžiamas drifto žaidimas „iPhone“ ir „iPad“ su dvylika automobilių, šešiais kraštovaizdžiais ir kintančiu oru.",
+  "features": [
+    {
+      "h": "Užtenka vieno nykščio",
+      "p": "Laikykite kairiąją arba dešiniąją ekrano pusę ir automobilis slysta. Paleiskite ir jis išsitiesina. Visa kita yra tinkamas momentas."
+    },
+    {
+      "h": "Kaskart naujas kelias",
+      "p": "Posūkiai, šikanos ir serpantinai kiekvieną kartą išsidėsto kitaip. Švarūs driftai iš eilės didina jūsų daugiklį."
+    },
+    {
+      "h": "Dvylika automobilių",
+      "p": "Rinkite deimantus arba pasiekite reikiamą rezultatą, atrakinkite automobilius ir garaže rinkitės dažus. Nė vienas automobilis nėra greitesnis už kitą: svarbu tik tai, kaip vairuojate."
+    },
+    {
+      "h": "Šeši kraštovaizdžiai, diena, naktis ir lietus",
+      "p": "Nuo šviesios pakrantės iki snieguotos perėjos. Važiuojant keičiasi šviesa, o ant asfalto susidaro balos."
+    }
+  ],
+  "shots": {
+    "autumn": "Driftas per rudenišką slėnį su padangų dūmais",
+    "night": "Naktinis važiavimas su žibintais per mišką",
+    "garage": "Garažas su visais dvylika automobilių, raudonas stovi ant sukamosios platformos",
+    "snow": "Driftas snieguotoje kalnų perėjoje",
+    "desert": "Posūkis dykumoje tarp kaktusų",
+    "rain": "Šlapias kelias su balomis lyjant"
+  },
+  "scene": "Raudonas automobilis driftuoja posūkyje, už jo padangų dūmai",
+  "factsTitle": "Naudinga žinoti",
+  "facts": [
+    [
+      "Kaina",
+      "Nemokamai, su savanoriškomis vaizdo reklamomis"
+    ],
+    [
+      "Įrenginiai",
+      "„iPhone“ ir „iPad“ su „iOS“ arba „iPadOS“ 15 ar naujesne versija"
+    ],
+    [
+      "Žaidimo kalbos",
+      "44, visos prieinamos neprisijungus"
+    ],
+    [
+      "Pirkimas programėlėje",
+      "„{adFree}“: vienkartinis pirkimas, jokios prenumeratos"
+    ],
+    [
+      "Ryšys",
+      "Galima žaisti neprisijungus; vaizdo įrašams ir pirkimams reikia ryšio"
+    ],
+    [
+      "Paskyra",
+      "Nereikalinga"
+    ]
+  ],
+  "support": {
+    "description": "Pagalba ir kontaktai dėl „Driftario: Endless Drift“.",
+    "faq": [
+      {
+        "h": "Kur saugoma mano pažanga?",
+        "p": [
+          "Tik jūsų įrenginyje. Nėra nei paskyros, nei kopijos pas mus. Ištrynus programėlę, ištrinama ir jūsų pažanga. Ar ji įtraukta į įrenginio atsarginę kopiją, priklauso nuo jūsų „Apple“ nustatymų."
+        ]
+      },
+      {
+        "h": "Ar galiu žaisti be interneto ryšio?",
+        "p": [
+          "Taip. Ryšio reikia tik vaizdo įrašams už atlygį, pirkimui „{adFree}“ ir jo atkūrimui."
+        ]
+      },
+      {
+        "h": "Peržiūrėjau vaizdo įrašą, bet atlygio nėra.",
+        "p": [
+          "Atlygis pridedamas, kai vaizdo įrašas peržiūrimas iki galo. Jei žaidimas tuo metu buvo uždarytas, jis pridedamas kitą kartą paleidus žaidimą. Jei atlygio vis tiek nėra, parašykite mums."
+        ]
+      },
+      {
+        "h": "Kodėl nėra jokio vaizdo įrašo?",
+        "p": [
+          "Kartais nėra tinkamos reklamos arba ryšys per silpnas. Pabandykite dar kartą šiek tiek vėliau. Jūsų deimantams ir atrakintiems automobiliams tai įtakos neturi."
+        ]
+      },
+      {
+        "h": "Ar privalau žiūrėti reklamas?",
+        "p": [
+          "Ne. Reklama rodoma tik tada, kai pasirenkate ją patys, pavyzdžiui, kad tęstumėte važiavimą po avarijos ar atrakintumėte tam tikrus automobilius ir dažus."
+        ]
+      },
+      {
+        "h": "Ką gaunu su „{adFree}“?",
+        "p": [
+          "Mokate vieną kartą, be prenumeratos. Tada nebereikia vaizdo įrašų automobiliams „Ronin“, „Scoops“ ir „Interceptor“ bei aukso ir obsidiano dažams, o automatinių reklamų nematytumėte, jei jos kada nors būtų įdiegtos. Reikalingi rezultatai ir kainos deimantais nesikeičia. Po avarijos vis tiek galite pasirinkti vaizdo įrašą, kad tęstumėte važiavimą."
+        ]
+      },
+      {
+        "h": "Kaip atkurti pirkimą?",
+        "p": [
+          "Žaidime atidarykite „{settings}“ ir bakstelėkite „{restore}“. Naudokite „Apple“ paskyrą, su kuria pirkote. Mokėjimą ir pinigų grąžinimą tvarko „Apple“."
+        ]
+      },
+      {
+        "h": "Kodėl žaidimas klausia mano amžiaus?",
+        "p": [
+          "Kad reklamos atitiktų jūsų amžių. Skaičius lieka jūsų įrenginyje. Amžiaus žaidime pakeisti negalima; iš naujo jį įvesti galite tik ištrynę programėlę, o tada ištrinama ir jūsų pažanga."
+        ]
+      },
+      {
+        "h": "Kaip pakeisti savo pasirinkimą dėl reklamų?",
+        "p": [
+          "Žaidime atidarykite „{settings}“, tada „{adPrivacy}“. Įrašas rodomas visur, kur toks pasirinkimas privalomas. Sekimo leidimą keičiate „iOS“ nustatymuose, skiltyje „{iosPrivacy}“, „{iosTracking}“."
+        ]
+      },
+      {
+        "h": "Kaip ištrinti savo duomenis?",
+        "p": [
+          "Ištrinkite programėlę, kad iš įrenginio pašalintumėte pažangą ir nustatymus. [Privatumo politikoje](privacy) paaiškinta, ką daryti su duomenimis, kuriuos tvarko „Unity“, „Google“, „RevenueCat“ ir „Apple“."
+        ]
+      }
+    ],
+    "details": [
+      "Įrenginio modelis, pavyzdžiui, „iPhone 14“",
+      "„iOS“ arba „iPadOS“ versija",
+      "Žaidimo versija, rodoma nustatymų apačioje"
+    ]
+  },
+  "privacy": {
+    "description": "Žaidimo „Driftario: Endless Drift“ privatumo politika „iPhone“ ir „iPad“.",
+    "intro": "Ši politika paaiškina, kokie duomenys tvarkomi, kai žaidžiate „Driftario: Endless Drift“ „iPhone“ ir „iPad“.",
+    "short": [
+      "Jums nereikia paskyros ir nereikia registruotis.",
+      "Rezultatai, pažanga, nustatymai ir įvestas amžius lieka jūsų įrenginyje.",
+      "Reklamas teikia „Unity“, ir jos rodomos tik tada, kai jas pasirenkate. „Unity“ tam tvarko duomenis, taip pat ir tada, kai reklama įkeliama iš anksto.",
+      "Savanorišką pirkimą tvarko „Apple“. „RevenueCat“ jį tikrina pagal atsitiktinį identifikatorių.",
+      "Kur to reikalauja įstatymas, pirmiausia jūsų paklausiama, o savo pasirinkimą galite bet kada pakeisti. Jaunesniems nei 16 metų personalizuotos reklamos nerodomos."
+    ],
+    "sections": [
+      {
+        "h": "Jūsų įrenginyje saugomi duomenys",
+        "p": [
+          "Rekordai, pažanga, atrakinti automobiliai ir dažai, deimantai, dienos užduotys, nustatymai ir įvestas amžius saugomi tik jūsų įrenginyje. Jie mums neperduodami ir mes negalime jų pasiekti. Saugojimas būtinas žaidimui teikti (BDAR 6 str. 1 d. b p., Vokietijos TDDDG 25 str. 2 d. 2 p.).",
+          "Duomenys lieka, kol ištrinate programėlę. Jei kuriate atsargines įrenginio kopijas, jose gali būti kopija; šias kopijas tvarkote per „Apple“."
+        ]
+      },
+      {
+        "h": "Jūsų amžius",
+        "p": [
+          "Pirmą kartą paleidus, žaidimas vieną kartą paklausia jūsų amžiaus, kad reklamos jį atitiktų. Skaičius lieka jūsų įrenginyje. Reklamos paslauga sužino tik tai, ar reklamos turi būti tinkamos vaikams.",
+          "Jei esate jaunesni nei 16 metų, žaidimas nerodo nei sutikimo pranešimo, nei „Apple“ klausimo dėl sekimo. Europos ekonominėje erdvėje, Jungtinėje Karalystėje ir Šveicarijoje tada apskritai negaunate reklamų. Kitur reklamos pažymimos kaip tinkamos vaikams ir nėra personalizuojamos, o jūsų duomenų pardavimo atsisakoma. Teisinis pagrindas yra mūsų teisėtas interesas apsaugoti nepilnamečius (BDAR 6 str. 1 d. f p.).",
+          "Kur to reikalauja įstatymas, pavyzdžiui, kai kuriose JAV valstijose, nuo „iOS“ 26.2 žaidimas iš „Apple“ sužino ir jūsų amžiaus intervalą. Jis gali priskirti jus tik jaunesnei grupei. Mes jo nesaugome ir neperduodame."
+        ]
+      },
+      {
+        "h": "Reklamos per „Unity“",
+        "p": [
+          "Reklamos yra vaizdo įrašai, kuriuos patys paleidžiate mainais už atlygį. Žaidimas naudoja „Unity LevelPlay“ („ironSource“) joms parinkti ir „Unity Ads“ joms pateikti. Kad vaizdo įrašas būtų paruoštas, jis įkeliamas iš anksto. Teikėja yra „Unity Technologies SF“, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, JAV. Kontaktas ES yra „Unity Technologies ApS“, Niels Hemmingsens Gade 24, 1153 Kopenhaga, Danija.",
+          "Įkeliant ir rodant reklamas, „Unity“ gali tvarkyti šiuos duomenis:",
+          [
+            "IP adresą ir iš jo nustatytą apytikslę vietą",
+            "įrenginio ir programėlės identifikatorius; „Apple“ reklamos identifikatorių (IDFA) tik jei leidote sekti",
+            "rodomas reklamas ir tai, kaip jomis naudojamasi",
+            "veiksmus programėlėje, pavyzdžiui, paleidimus ir peržiūrėtus vaizdo įrašus",
+            "strigčių, našumo ir kitus diagnostikos duomenis"
+          ],
+          "„Unity“ naudoja šiuos duomenis reklamoms parinkti, pateikti ir matuoti, jų dažnumui riboti, sukčiavimo prevencijai ir savo paslaugoms gerinti. Už šį tvarkymą atsako pati „Unity“. Mes matome tik suvestinę statistiką, pavyzdžiui, parodytų reklamų skaičių ir pajamas.",
+          "Žaidime taip pat yra reklamos tinklų „Google AdMob“, „Liftoff Monetize“ ir „Moloco“ programinė įranga. Ji išjungta ir reklamų neteikia. Prieš tai pasikeičiant, atnaujinsime šią politiką.",
+          "Daugiau informacijos: [„Unity“ privatumo politika](unity)."
+        ]
+      },
+      {
+        "h": "Sutikimas dėl reklamų",
+        "p": [
+          "Paleidus žaidimą, „Google“ platforma „User Messaging Platform“ (UMP) patikrina, ar reikia jūsų sutikimo. Tam užmezgamas ryšys su „Google“; jūsų pasirinkimas išsaugomas jūsų įrenginyje. To reikia norint gauti įstatymo reikalaujamą sutikimą ir jo laikytis (BDAR 6 str. 1 d. c ir f p., TDDDG 25 str. 2 d. 2 p.).",
+          "Kur reikia sutikimo, ypač Europos ekonominėje erdvėje, Jungtinėje Karalystėje ir Šveicarijoje, prieš užklausiant pirmą reklamą parodomas „Google“ pranešimas. Jame nurodyti tikslai ir dalyvaujančios įmonės. Jūsų pasirinkimas perduodamas „Unity“. Be jūsų sutikimo arba jį atšaukus, ten reklamos neįkeliamos. Žaidimą vis tiek galima žaisti.",
+          "Šiose šalyse jūsų sutikimas yra visų reklamų ir prieigos prie jūsų įrenginio teisinis pagrindas (BDAR 6 str. 1 d. a p., TDDDG 25 str. 1 d.). Kitur remiamės savo teisėtu interesu finansuoti nemokamą žaidimą ir užkirsti kelią piktnaudžiavimui (BDAR 6 str. 1 d. f p.).",
+          "JAV valstijose, kurios suteikia šią teisę, toje pačioje žaidimo vietoje galite nesutikti su savo duomenų pardavimu ar bendrinimu ir tiksline reklama. Jūsų nesutikimas perduodamas „Unity“.",
+          "Sutikimo pranešimą teikia „Google Ireland Limited“, Gordon House, Barrow Street, Dublin 4, Airija. Tam „Google“ gali tvarkyti jūsų IP adresą ir įrenginio duomenis; taikoma [„Google“ privatumo politika](google)."
+        ]
+      },
+      {
+        "h": "„Apple“ sekimo leidimas",
+        "p": [
+          "Jei žaidimas „Apple“ sistemos lange („App Tracking Transparency“) prašo leidimo sekti, jūs sprendžiate, ar galima naudoti reklamos identifikatorių. Be leidimo žaidimas jo negauna. Žaisti galite abiem atvejais."
+        ]
+      },
+      {
+        "h": "Pasirinkimo keitimas ar atšaukimas",
+        "p": [
+          "Savo pasirinkimą galite bet kada pakeisti ateičiai:",
+          [
+            "Žaidime: „{settings}“, tada „{adPrivacy}“. Įrašas rodomas visur, kur toks pasirinkimas privalomas.",
+            "Įrenginyje: „iOS“ nustatymai, „{iosPrivacy}“, „{iosTracking}“.",
+            "„Unity“ reklamoje: paspaudę privatumo piktogramą reklamoje."
+          ],
+          "Iki atšaukimo atliktas tvarkymas lieka teisėtas. Žaidimą galima žaisti ir be sutikimo."
+        ]
+      },
+      {
+        "h": "Pirkimas „{adFree}“",
+        "p": [
+          "Pirkimas yra savanoriškas. Mokėjimą tvarko „Apple“; mes negauname nei jūsų vardo, nei el. pašto adreso, nei mokėjimo duomenų.",
+          "Kad atpažintų ir atkurtų pirkimą, žaidimas naudoja „RevenueCat, Inc.“, 1032 E Brandon Blvd #3003, Brandon, FL 33511, JAV. „RevenueCat“ tvarko duomenis mūsų pavedimu (BDAR 28 str.). Žaidimas susisiekia su „RevenueCat“ kiekvieną kartą paleidus, net jei nieko nepirkote. Tvarkomi šie duomenys:",
+          [
+            "atsitiktinis identifikatorius, kuriame nėra nei jūsų vardo, nei el. pašto adreso",
+            "„Apple“ pirkimo kvitas ir pirkimų šiame žaidime istorija",
+            "IP adresas, įrenginio tipas, operacinė sistema ir žaidimo versija",
+            "paskutinio ryšio laikas"
+          ],
+          "Teisinis pagrindas yra pirkimo sutarties vykdymas ir pirkimo funkcijos teikimas (BDAR 6 str. 1 d. b p., TDDDG 25 str. 2 d. 2 p.). Daugiau informacijos: [„RevenueCat“ privatumo politika](revenuecat)."
+        ]
+      },
+      {
+        "h": "Perdavimas į šalis už ES ribų",
+        "p": [
+          "„Unity“ ir „RevenueCat“ tvarko duomenis ir už Europos ekonominės erdvės ribų, ypač JAV, o „Unity“ dar ir Izraelyje. Abi remiasi Europos Komisijos standartinėmis sutarčių sąlygomis (BDAR 46 str.). Dėl Izraelio yra Komisijos sprendimas dėl tinkamumo (BDAR 45 str.).",
+          "„Google“ taip pat gali tvarkyti duomenis JAV. „Google LLC“ sertifikuota pagal „EU-U.S. Data Privacy Framework“, dėl kurios Komisija priėmė sprendimą dėl tinkamumo."
+        ]
+      },
+      {
+        "h": "Kiek laiko duomenys saugomi",
+        "p": [
+          "Duomenys jūsų įrenginyje lieka, kol ištrinate programėlę. Kiek laiko saugomi reklamos duomenys, nustato „Unity“; „Unity“ teigimu, įrenginių identifikatoriai ir IP adresai atsiskaitymo ir sukčiavimo prevencijos tikslais gali būti saugomi iki 24 mėnesių. Dėl „Google“ žr. [kaip „Google“ saugo duomenis](retention). „RevenueCat“ saugo pirkimų duomenis tol, kol jų reikia pirkimams atpažinti ir atkurti."
+        ]
+      },
+      {
+        "h": "Atsisiuntimas iš „App Store“",
+        "p": [
+          "Už duomenų tvarkymą atsisiunčiant žaidimą atsako „Apple“; taikoma [„Apple“ privatumo politika](apple). „Apple“ pateikia mums suvestinius atsisiuntimų ir naudojimo skaičius. Jei savo įrenginyje sutikote bendrinti analitiką su programėlių kūrėjais, galime gauti ir strigčių ataskaitas. Jos neatskleidžia mums jūsų tapatybės."
+        ]
+      },
+      {
+        "h": "Vaikai",
+        "p": [
+          "Žaidimas nesiūlomas „App Store“ vaikų kategorijoje. Jaunesniems nei 16 metų žaidėjams taikoma skiltyje „Jūsų amžius“ aprašyta apsauga. Tėvai ir globėjai gali mums bet kada parašyti."
+        ]
+      }
+    ],
+    "rightsNote": "Negalime pasiekti duomenų jūsų įrenginyje ir negalime su jumis susieti „Unity“ ir „Google“ tvarkomų reklamos duomenų. Dėl šių duomenų kreipkitės ir tiesiogiai į šias įmones; su „Unity“ galite susisiekti adresu DPO@unity3d.com.",
+    "changes": {
+      "h": "Pakeitimai",
+      "p": [
+        "Šią politiką atnaujiname, kai keičiasi žaidimo funkcijos ar teisiniai reikalavimai. Galioja čia paskelbta versija."
+      ]
+    }
+  }
+}

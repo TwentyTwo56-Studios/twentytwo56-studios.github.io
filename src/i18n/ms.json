@@ -1,0 +1,122 @@
+{
+  "name": "Bahasa Melayu",
+  "ui": {
+    "skip": "Langkau ke kandungan",
+    "apps": "Apl",
+    "contact": "Hubungi",
+    "language": "Bahasa",
+    "offer": "Baca halaman ini dalam Bahasa Melayu",
+    "privacy": "Dasar privasi",
+    "support": "Sokongan",
+    "imprint": "Maklumat undang-undang",
+    "sitePrivacy": "Privasi laman web",
+    "about": "Tentang permainan",
+    "soon": "Akan datang di App Store",
+    "store": "Lihat di App Store",
+    "updated": "Kemas kini terakhir: {date}",
+    "home": "Laman utama",
+    "footer": "Pengaki",
+    "lostTitle": "Halaman ini tidak wujud",
+    "lostText": "Mungkin alamat tersalah taip atau halaman telah dipindahkan.",
+    "lostLink": "Pergi ke laman utama",
+    "pause": "Jeda video",
+    "play": "Main video"
+  },
+  "home": {
+    "description": "TwentyTwo56 Studios ialah pembangun bebas permainan dan apl untuk telefon dan tablet.",
+    "lead": "Kami membuat permainan dan apl untuk telefon dan tablet.",
+    "more": "Lihat permainan",
+    "contactTitle": "Tulis kepada kami",
+    "contactText": "Soalan, masalah atau idea tentang salah satu apl kami: kami membaca setiap mesej."
+  },
+  "support": {
+    "faq": "Soalan lazim",
+    "writeTitle": "Masih perlukan bantuan?",
+    "write": "Hantar e-mel kepada kami dan terangkan secara ringkas apa yang berlaku. Maklumat ini membantu kami mencari puncanya dengan lebih cepat:"
+  },
+  "imprint": {
+    "description": "Maklumat penyedia dan hubungan TwentyTwo56 Studios.",
+    "law": "Maklumat menurut Seksyen 5 Akta Perkhidmatan Digital Jerman (DDG)",
+    "provider": "Penyedia",
+    "contact": "Hubungi",
+    "email": "E-mel",
+    "phone": "Telefon",
+    "vat": "Nombor pengenalan VAT",
+    "bizid": "Nombor pengenalan perniagaan"
+  },
+  "legal": {
+    "controller": {
+      "h": "Siapa yang bertanggungjawab",
+      "p": [
+        "Pengawal pemprosesan data menurut Peraturan Perlindungan Data Umum (GDPR):",
+        "{controller}"
+      ]
+    },
+    "contact": {
+      "h": "Apabila anda menghubungi kami",
+      "p": [
+        "Jika anda menghantar e-mel, kami memproses alamat dan kandungan mesej anda untuk membalasnya. Asas undang-undangnya ialah kepentingan sah kami untuk menjawab pertanyaan (Perkara 6(1)(f) GDPR) atau, jika pertanyaan anda berkaitan kontrak, Perkara 6(1)(b) GDPR. Kami memadamkan surat-menyurat selepas perkara itu selesai, melainkan kewajipan penyimpanan di sisi undang-undang memerlukan masa yang lebih lama.",
+        "Peti mel kami dikendalikan oleh Google (Gmail). Oleh itu Google juga memproses mesej anda, mungkin di Amerika Syarikat; [dasar privasi Google](google) terpakai. Jika anda menelefon kami, kami memproses nombor telefon dan perkara yang anda sampaikan untuk tujuan yang sama."
+      ]
+    },
+    "rights": {
+      "h": "Hak anda",
+      "p": [
+        "Di bawah GDPR anda berhak untuk:",
+        [
+          "mengakses data anda (Perkara 15)",
+          "meminta data yang tidak tepat dibetulkan (Perkara 16)",
+          "meminta data anda dipadamkan (Perkara 17)",
+          "meminta pemprosesan dihadkan (Perkara 18)",
+          "menerima data yang anda berikan dalam format mudah alih (Perkara 20)",
+          "menarik balik persetujuan pada bila-bila masa untuk masa hadapan (Perkara 7(3))",
+          "membuat aduan kepada pihak berkuasa perlindungan data, contohnya di tempat anda tinggal, bekerja atau tempat pelanggaran yang didakwa (Perkara 77)"
+        ],
+        "Mesej tidak rasmi ke alamat di atas sudah memadai."
+      ]
+    },
+    "object": {
+      "h": "Hak untuk membantah",
+      "p": [
+        "Apabila pemprosesan berdasarkan kepentingan sah (Perkara 6(1)(f) GDPR), anda boleh membantah pada bila-bila masa atas sebab berkaitan keadaan khusus anda (Perkara 21 GDPR). Anda boleh membantah pemprosesan untuk pemasaran langsung pada bila-bila masa tanpa memberi sebab."
+      ]
+    },
+    "duty": {
+      "h": "Tiada kewajipan, tiada keputusan automatik",
+      "p": [
+        "Tiada undang-undang atau kontrak yang mewajibkan anda memberi kami data peribadi. Kami tidak membuat keputusan automatik dalam erti kata Perkara 22 GDPR."
+      ]
+    }
+  },
+  "sitePrivacy": {
+    "description": "Cara TwentyTwo56 Studios mengendalikan data di laman web ini.",
+    "intro": "Dasar ini terpakai untuk laman web ini. Setiap apl mempunyai dasar privasinya sendiri.",
+    "short": [
+      "Laman web ini tidak menetapkan kuki dan tidak menggunakan analitis, iklan atau kandungan pihak ketiga.",
+      "Fon dan imej datang daripada pelayan yang sama dengan halamannya.",
+      "Apabila halaman dibuka, penyedia pengehosan kami GitHub memproses alamat IP anda."
+    ],
+    "sections": [
+      {
+        "h": "Pengehosan di GitHub Pages",
+        "p": [
+          "Laman web ini dihoskan di GitHub Pages, perkhidmatan GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Amerika Syarikat. Di Eropah, GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Belanda, juga boleh dihubungi.",
+          "Untuk memaparkan halaman, peranti anda menghantar data yang perlu dari segi teknikal seperti alamat IP, alamat yang diminta, masa dan butiran pelayar. Menurut GitHub, alamat IP pelawat direkodkan dan disimpan atas sebab keselamatan. Kami tidak mempunyai akses kepada rekod ini.",
+          "Asas undang-undangnya ialah kepentingan sah kami terhadap laman web yang selamat dan boleh dipercayai (Perkara 6(1)(f) GDPR). GitHub menentukan berapa lama data disimpan. Butirannya ada dalam [kenyataan privasi GitHub](github)."
+        ]
+      },
+      {
+        "h": "Pemindahan ke Amerika Syarikat",
+        "p": [
+          "Data mungkin diproses di Amerika Syarikat. GitHub diperakui di bawah EU-U.S. Data Privacy Framework, yang untuknya Suruhanjaya Eropah telah membuat keputusan kecukupan (Perkara 45 GDPR), dan turut bergantung pada klausa kontrak standard Suruhanjaya (Perkara 46 GDPR)."
+        ]
+      },
+      {
+        "h": "Pilihan bahasa",
+        "p": [
+          "Laman utama membaca bahasa pilihan pelayar anda untuk memaparkan versi yang sesuai. Ini hanya berlaku pada peranti anda. Jika anda memilih bahasa sendiri, pelayar mengingatinya dalam storan setempat sehingga anda memadamkan data laman web. Pilihan itu tidak dihantar kepada kami. Ini perlu untuk fungsi yang anda pilih (Seksyen 25(2) No. 2 undang-undang Jerman TDDDG)."
+        ]
+      }
+    ]
+  }
+}

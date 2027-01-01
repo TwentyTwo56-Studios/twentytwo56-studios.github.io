@@ -9,23 +9,29 @@ const root = process.env.OUT || '.';
 const json = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const C = json('src/config.json'), S = C.studio, L = C.languages;
 const T = Object.fromEntries(L.map((l) => [l, json(`src/i18n/${l}.json`)]));
-const apps = C.apps.map((id) => ({ ...json(`src/apps/${id}/app.json`), t: Object.fromEntries(L.map((l) => [l, json(`src/apps/${id}/i18n/${l}.json`)])) })).filter((a) => a.published);
+// {name} in an app's texts stands for a label the reader sees in the app or in iOS: src/apps/<app>/labels.json.
+const filled = (x, labels) => (typeof x === 'string' ? x.replace(/\{(\w+)\}/g, (_, k) => { if (!labels[k]) throw new Error('unknown label ' + k); return labels[k]; }) : Array.isArray(x) ? x.map((y) => filled(y, labels)) : Object.fromEntries(Object.entries(x).map(([k, y]) => [k, filled(y, labels)])));
+const apps = C.apps.map((id) => { const labels = json(`src/apps/${id}/labels.json`); return { ...json(`src/apps/${id}/app.json`), t: Object.fromEntries(L.map((l) => [l, filled(json(`src/apps/${id}/i18n/${l}.json`), labels[l])])) }; }).filter((a) => a.published);
 const hash = (p) => createHash('sha256').update(readFileSync(p)).digest('hex').slice(0, 8);
 const V = { css: hash('assets/site.css'), js: hash('assets/site.js') };
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const dir = (l) => (l === 'en' ? '' : l + '/');
 const url = (l, path) => `${C.origin}/${dir(l)}${path.replace(/(^|\/)index\.html$/, '$1')}`;
-const date = (l, iso) => new Intl.DateTimeFormat({ en: 'en-GB', pt: 'pt-PT' }[l] || l, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso));
-const country = (l) => new Intl.DisplayNames([l], { type: 'region' }).of(S.country);
+const RTL = ['ar', 'he', 'fa', 'ur'], CYRILLIC = ['bg', 'sr', 'uk', 'ru'];
+const script = (l) => (l === 'el' ? 'greek' : CYRILLIC.includes(l) ? 'cyrillic' : 'latin');
+const locale = (l) => ({ en: 'en-GB', pt: 'pt-PT' }[l] || l);
+// Everywhere the Gregorian calendar and the digits used in the rest of the texts.
+const date = (l, iso) => new Intl.DateTimeFormat(locale(l) + '-u-ca-gregory-nu-latn', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso));
+const country = (l) => new Intl.DisplayNames([locale(l)], { type: 'region' }).of(S.country);
 
 function page(l, path, { title, description, body, cls = '', image, extra = '', scripts = true, index = true }) {
   const t = T[l], depth = (dir(l) + path).split('/').length - 1, up = '../'.repeat(depth) || './';
   const to = (p, lang = l) => up + dir(lang) + p;                       // link inside the site, always relative
   const ctx = { l, t, to, up };
-  const others = L.map((o) => `<li><a href="${to(path, o)}" lang="${o}" hreflang="${o}" data-lang="${o}" data-offer="${esc(T[o].ui.offer)}"${o === l ? ' aria-current="true"' : ''}>${T[o].name}</a></li>`).join('');
+  const others = L.map((o) => `<li><a href="${to(path, o)}" lang="${o}" hreflang="${o}" data-lang="${o}" data-offer="${esc(T[o].ui.offer)}"${o === l ? ' aria-current="true"' : ''}><bdi>${T[o].name}</bdi></a></li>`).join('');
   const html = `<!doctype html>
-<html lang="${l}">
+<html lang="${l}"${RTL.includes(l) ? ' dir="rtl"' : ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -46,7 +52,7 @@ ${L.map((o) => `<link rel="alternate" hreflang="${o}" href="${url(o, path)}">`).
 <meta name="theme-color" content="#26292c">
 <link rel="icon" href="${up}assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${up}assets/touch-icon.png">
-<link rel="preload" href="${up}assets/fonts/geologica-${l === 'el' ? 'greek' : 'latin'}-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${up}assets/fonts/geologica-${script(l)}-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${up}assets/site.css?v=${V.css}">
 ${scripts ? `<script src="${up}assets/site.js?v=${V.js}"${path === 'index.html' && l === 'en' ? ' data-start' : ' defer'}></script>\n` : ''}${extra}</head>
 <body class="${cls}">
@@ -54,13 +60,13 @@ ${scripts ? `<script src="${up}assets/site.js?v=${V.js}"${path === 'index.html' 
 <header class="top">
 <a class="brand" href="${to('index.html')}" aria-label="${S.name}">${mark('mark small')}<span>Studios</span></a>
 <nav aria-label="${t.ui.home}"><a href="${to('index.html')}#apps">${t.ui.apps}</a><a href="${to('index.html')}#contact">${t.ui.contact}</a></nav>
-<details class="langs"><summary><span class="vh">${t.ui.language}: </span><span class="long">${t.name}</span><span class="code" aria-hidden="true">${l}</span></summary><ul>${others}</ul></details>
+<details class="langs"><summary><span class="vh">${t.ui.language}: </span><span class="long">${t.name}</span><span class="code" aria-hidden="true">${l.split('-')[0]}</span></summary><ul>${others}</ul></details>
 </header>
 <main id="main">
 ${body(ctx)}
 </main>
 <footer class="foot">
-<p>© ${C.legalDate.slice(0, 4)} ${S.name}</p>
+<p><bdi dir="ltr">© ${C.legalDate.slice(0, 4)} ${S.name}</bdi></p>
 <nav aria-label="${t.ui.footer}"><a href="${to('imprint.html')}">${t.ui.imprint}</a><a href="${to('privacy.html')}">${t.ui.sitePrivacy}</a><a href="mailto:${S.email}">${S.email}</a></nav>
 </footer>
 </body>
@@ -71,9 +77,10 @@ ${body(ctx)}
 }
 
 /* ---- parts ---- */
-const rich = (s, links) => esc(s).replace(/\[([^\]]+)\]\((\w+)\)/g, (_, text, key) => { const h = links[key]; if (!h) throw new Error('unknown link ' + key); return `<a href="${h}">${text}</a>`; });
-const address = (l) => `<address>${[S.owner, S.name, ...S.address, country(l)].map(esc).join('<br>')}</address>`;
-const reach = (l) => { const t = T[l].imprint; return `<dl class="reach"><div><dt>${t.email}</dt><dd><a href="mailto:${S.email}">${S.email}</a></dd></div>${S.phone ? `<div><dt>${t.phone}</dt><dd><a href="tel:${S.phone.replace(/\s/g, '')}">${S.phone}</a></dd></div>` : ''}</dl>`; };
+// References such as 6(1)(f) keep their order in texts that run from right to left.
+const rich = (s, links) => esc(s).replace(/(?<=[\u0590-\u06ff]\s)\d+\(\d\)(?:\([a-f]\))?/g, '<bdi dir="ltr">$&</bdi>').replace(/\[([^\]]+)\]\((\w+)\)/g, (_, text, key) => { const h = links[key]; if (!h) throw new Error('unknown link ' + key); return `<a href="${h}">${text}</a>`; });
+const address = (l) => `<address>${[S.owner, S.name, ...S.address, country(l)].map((x) => (RTL.includes(l) ? `<bdi>${esc(x)}</bdi>` : esc(x))).join('<br>')}</address>`;
+const reach = (l) => { const t = T[l].imprint; return `<dl class="reach"><div><dt>${t.email}</dt><dd><a href="mailto:${S.email}">${S.email}</a></dd></div>${S.phone ? `<div><dt>${t.phone}</dt><dd><a href="tel:${S.phone.replace(/\s/g, '')}"><bdi dir="ltr">${S.phone}</bdi></a></dd></div>` : ''}</dl>`; };
 const paras = (l, list, links) => list.map((p) => (Array.isArray(p) ? `<ul>${p.map((x) => `<li>${rich(x, links)}</li>`).join('')}</ul>` : p === '{controller}' ? address(l) + reach(l) : `<p>${rich(p, links)}</p>`)).join('\n');
 const section = (l, s, links, cls = '') => `<section${cls ? ` class="${cls}"` : ''}><h2>${esc(s.h)}</h2>\n${paras(l, s.p, links)}</section>`;
 const scene = (up, a, name, alt, eager) => `<picture><source media="(max-width:700px)" srcset="${up}${a.assets}/scene-${name}-tall.webp" width="900" height="1000"><img src="${up}${a.assets}/scene-${name}-2000.webp" srcset="${up}${a.assets}/scene-${name}-1000.webp 1000w, ${up}${a.assets}/scene-${name}-2000.webp 2000w" sizes="100vw" width="2000" height="1125" alt="${esc(alt)}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'}></picture>`;
@@ -110,7 +117,7 @@ ${S.vatId ? `<section><h2>${t.imprint.vat}</h2><p>${S.vatId}</p></section>` : ''
     page(l, p + 'index.html', { title: `${a.name} | ${S.name}`, description: x.description, cls: 'product', image: share, body: ({ to, up }) => `${appNav(l, a, to, 'index')}
 <section class="stage on-${a.heroScene}">${scene(up, a, a.heroScene, x.scene, true)}${film(l, up, a)}<div class="over"><h1>${esc(a.name)}</h1><p>${x.tagline}</p>${status(l, a)}</div></section>
 <section class="shots" tabindex="0" role="region" aria-label="${esc(a.name)}">${a.shots.map((s) => `<img src="${up}${a.assets}/play-${s}.webp" width="560" height="1212" alt="${esc(x.shots[s])}" loading="lazy">`).join('')}</section>
-<section class="features">${x.features.map((f) => `<div><h2>${f.h}</h2><p>${f.p}</p></div>`).join('')}</section>
+<section class="features">${x.features.map((f, i) => `<div><h2>${f.h}</h2><p>${f.p}</p>${i === a.cars?.feature ? `<ul class="cars" dir="ltr" lang="en">${a.cars.names.map((n) => `<li>${n}</li>`).join('')}</ul>` : ''}</div>`).join('')}</section>
 <section class="facts"><h2>${x.factsTitle}</h2><dl>${x.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></section>`,
       extra: `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'VideoGame', name: a.name, description: x.description, url: url(l, p + 'index.html'), image: `${C.origin}/${share}`, operatingSystem: a.minimumOS, applicationCategory: 'GameApplication', gamePlatform: ['iPhone', 'iPad'], publisher: { '@type': 'Organization', name: S.name, url: C.origin + '/' } })}</script>\n` });
 

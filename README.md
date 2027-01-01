@@ -17,6 +17,7 @@ Never edit the generated pages (`*.html`, `sitemap.xml`, `robots.txt`, `app-ads.
 | `src/i18n/<language>.json` | Texts used across the site |
 | `src/apps/<app>/app.json` | Settings of one app |
 | `src/apps/<app>/i18n/<language>.json` | Texts of one app, including its privacy policy |
+| `src/apps/<app>/labels.json` | Labels of buttons in the app and in iOS. Texts refer to them as `{name}`, so that they always match |
 | `assets/` | Styles, script, fonts, pictures |
 
 ## Common changes
@@ -29,7 +30,9 @@ Never edit the generated pages (`*.html`, `sitemap.xml`, `robots.txt`, `app-ads.
 
 **Film behind an app's title:** set `heroVideo` in `app.json` and add `<name>-wide.mp4` (16:8.4) and `<name>-tall.mp4` (9:10) without sound to the app's pictures. The still picture stays as fallback.
 
-**New language:** add its code to `languages` in `src/config.json` and to `LANGS` in `assets/site.js`, then add one file in each `i18n` folder.
+**New language:** add its code to `languages` in `src/config.json` and to `LANGS` in `assets/site.js`, then add one file in each `i18n` folder and an entry in each `labels.json`. Languages written from right to left also go into `RTL` in `build.mjs`. `pt` is European and `es` is Castilian Spanish; `assets/site.js` decides which one a visitor gets.
+
+**app-ads.txt:** copy the lines from the dashboard of the ad service into `appAds` in `src/config.json`, never from a generic list.
 
 **New app:** create `src/apps/<app>/` like the existing one, put its pictures in `assets/<app>/` and add it to `apps` in `src/config.json`. Everything in this repository is public, so add an app only once it may be announced. `"published": false` keeps it off the site, not out of the repository.
 

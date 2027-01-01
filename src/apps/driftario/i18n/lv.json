@@ -1,0 +1,248 @@
+{
+  "tagline": "Turi pa kreisi, turi pa labi, atlaid.",
+  "teaser": "Bezgalīgs ceļš, pa kuru vislabāk braukt sāniski. Driftario ir drifta spēle vienam īkšķim.",
+  "description": "Driftario: Endless Drift ir ar vienu īkšķi spēlējama drifta spēle iPhone un iPad ierīcēm ar divpadsmit auto, sešām ainavām un mainīgiem laikapstākļiem.",
+  "features": [
+    {
+      "h": "Pietiek ar vienu īkšķi",
+      "p": "Turiet ekrāna kreiso vai labo pusi, un auto slīd. Atlaidiet, un tas iztaisnojas. Pārējais ir īstā brīža izjūta."
+    },
+    {
+      "h": "Katrā braucienā jauns ceļš",
+      "p": "Līkumi, šikānes un asie pagriezieni ikreiz kārtojas citādi. Tīri drifti pēc kārtas palielina jūsu reizinātāju."
+    },
+    {
+      "h": "Divpadsmit auto",
+      "p": "Krājiet dimantus vai sasniedziet vajadzīgo rezultātu, atbloķējiet auto un garāžā izvēlieties krāsojumu. Neviens auto nav ātrāks par citu: svarīga ir tikai jūsu braukšana."
+    },
+    {
+      "h": "Sešas ainavas, diena, nakts un lietus",
+      "p": "No gaišās piekrastes līdz sniegotai pārejai. Braucot mainās gaisma, un uz asfalta veidojas peļķes."
+    }
+  ],
+  "shots": {
+    "autumn": "Drifts cauri rudens ielejai ar riepu dūmiem",
+    "night": "Nakts brauciens ar lukturiem cauri mežam",
+    "garage": "Garāža ar visiem divpadsmit auto, sarkans uz griežamās platformas",
+    "snow": "Drifts sniegotā kalnu pārejā",
+    "desert": "Līkums tuksnesī starp kaktusiem",
+    "rain": "Slapjš ceļš ar peļķēm lietū"
+  },
+  "scene": "Sarkans auto driftē līkumā, aiz tā riepu dūmi",
+  "factsTitle": "Noderīgi zināt",
+  "facts": [
+    [
+      "Cena",
+      "Bez maksas, ar brīvprātīgām video reklāmām"
+    ],
+    [
+      "Ierīces",
+      "iPhone un iPad ar iOS vai iPadOS 15 vai jaunāku versiju"
+    ],
+    [
+      "Spēles valodas",
+      "44, visas pieejamas bezsaistē"
+    ],
+    [
+      "Pirkums lietotnē",
+      "„{adFree}”: vienreizējs pirkums, bez abonementa"
+    ],
+    [
+      "Savienojums",
+      "Var spēlēt bezsaistē; video un pirkumiem vajadzīgs savienojums"
+    ],
+    [
+      "Konts",
+      "Nav vajadzīgs"
+    ]
+  ],
+  "support": {
+    "description": "Palīdzība un saziņa par Driftario: Endless Drift.",
+    "faq": [
+      {
+        "h": "Kur tiek saglabāts mans progress?",
+        "p": [
+          "Tikai jūsu ierīcē. Nav ne konta, ne kopijas pie mums. Ja izdzēšat lietotni, tiek dzēsts arī jūsu progress. Vai tas ir iekļauts ierīces dublējumā, ir atkarīgs no jūsu Apple iestatījumiem."
+        ]
+      },
+      {
+        "h": "Vai varu spēlēt bez interneta savienojuma?",
+        "p": [
+          "Jā. Savienojums vajadzīgs tikai video par balvu, pirkumam „{adFree}” un tā atjaunošanai."
+        ]
+      },
+      {
+        "h": "Noskatījos video, bet balvas nav.",
+        "p": [
+          "Balva tiek pievienota, kad video noskatīts līdz beigām. Ja spēle pa to laiku tika aizvērta, tā tiek pievienota nākamajā palaišanas reizē. Ja tās joprojām nav, rakstiet mums."
+        ]
+      },
+      {
+        "h": "Kāpēc nav pieejams neviens video?",
+        "p": [
+          "Dažkārt nav piemērotas reklāmas vai savienojums ir pārāk vājš. Mēģiniet vēlreiz nedaudz vēlāk. Jūsu dimantus un atbloķētos auto tas neietekmē."
+        ]
+      },
+      {
+        "h": "Vai man jāskatās reklāmas?",
+        "p": [
+          "Nē. Reklāma tiek rādīta tikai tad, kad pats to izvēlaties, piemēram, lai turpinātu braucienu pēc avārijas vai atbloķētu noteiktus auto un krāsojumus."
+        ]
+      },
+      {
+        "h": "Ko es iegūstu ar „{adFree}”?",
+        "p": [
+          "Jūs maksājat vienreiz, bez abonementa. Pēc tam jums vairs nevajag video auto Ronin, Scoops un Interceptor un zelta un obsidiāna krāsojumam, un jūs neredzētu automātiskas reklāmas, ja tās kādreiz ieviestu. Vajadzīgie rezultāti un cenas dimantos nemainās. Pēc avārijas joprojām varat izvēlēties video, lai turpinātu braucienu."
+        ]
+      },
+      {
+        "h": "Kā atjaunot manu pirkumu?",
+        "p": [
+          "Spēlē atveriet „{settings}” un pieskarieties „{restore}”. Izmantojiet Apple kontu, ar kuru iegādājāties. Maksājumu un atmaksu nodrošina Apple."
+        ]
+      },
+      {
+        "h": "Kāpēc spēle jautā manu vecumu?",
+        "p": [
+          "Lai reklāmas būtu piemērotas jūsu vecumam. Skaitlis paliek jūsu ierīcē. Vecumu spēlē nevar mainīt; to var ievadīt no jauna tikai pēc lietotnes dzēšanas, un tad tiek dzēsts arī jūsu progress."
+        ]
+      },
+      {
+        "h": "Kā mainīt savu izvēli par reklāmām?",
+        "p": [
+          "Spēlē atveriet „{settings}” un pēc tam „{adPrivacy}”. Ieraksts parādās visur, kur šāda izvēle ir obligāta. Izsekošanas atļauju maināt iOS iestatījumos sadaļā „{iosPrivacy}”, „{iosTracking}”."
+        ]
+      },
+      {
+        "h": "Kā izdzēst savus datus?",
+        "p": [
+          "Izdzēsiet lietotni, lai no ierīces noņemtu progresu un iestatījumus. [Privātuma politikā](privacy) paskaidrots, kā rīkoties ar datiem, ko apstrādā Unity, Google, RevenueCat un Apple."
+        ]
+      }
+    ],
+    "details": [
+      "Ierīces modelis, piemēram, iPhone 14",
+      "iOS vai iPadOS versija",
+      "Spēles versija, redzama iestatījumu apakšā"
+    ]
+  },
+  "privacy": {
+    "description": "Spēles Driftario: Endless Drift privātuma politika iPhone un iPad ierīcēs.",
+    "intro": "Šī politika paskaidro, kādi dati tiek apstrādāti, kad spēlējat Driftario: Endless Drift iPhone un iPad ierīcēs.",
+    "short": [
+      "Jums nav vajadzīgs konts un nav jāreģistrējas.",
+      "Rezultāti, progress, iestatījumi un ievadītais vecums paliek jūsu ierīcē.",
+      "Reklāmas nodrošina Unity, un tās tiek rādītas tikai tad, kad tās izvēlaties. Unity šim nolūkam apstrādā datus, arī tad, kad reklāma tiek ielādēta iepriekš.",
+      "Brīvprātīgo pirkumu apstrādā Apple. RevenueCat to pārbauda ar nejaušu identifikatoru.",
+      "Kur to prasa likums, vispirms jums pajautājam, un savu izvēli varat mainīt jebkurā laikā. Jaunākiem par 16 gadiem personalizētas reklāmas netiek rādītas."
+    ],
+    "sections": [
+      {
+        "h": "Jūsu ierīcē glabātie dati",
+        "p": [
+          "Rekordi, progress, atbloķētie auto un krāsojumi, dimanti, dienas uzdevumi, iestatījumi un ievadītais vecums tiek glabāti tikai jūsu ierīcē. Tie netiek nosūtīti mums, un mēs tiem nevaram piekļūt. Glabāšana ir nepieciešama, lai nodrošinātu spēli (GDPR 6. panta 1. punkta b) apakšpunkts, Vācijas TDDDG 25. panta 2. punkta 2. apakšpunkts).",
+          "Dati paliek, līdz izdzēšat lietotni. Ja veidojat ierīces dublējumus, tajos var būt kopija; šos dublējumus pārvaldāt, izmantojot Apple."
+        ]
+      },
+      {
+        "h": "Jūsu vecums",
+        "p": [
+          "Pirmajā palaišanas reizē spēle vienreiz pajautā jūsu vecumu, lai reklāmas būtu tam piemērotas. Skaitlis paliek jūsu ierīcē. Reklāmu pakalpojums uzzina tikai to, vai reklāmām jābūt piemērotām bērniem.",
+          "Ja esat jaunāks par 16 gadiem, spēle nerāda ne piekrišanas ziņojumu, ne Apple jautājumu par izsekošanu. Eiropas Ekonomikas zonā, Apvienotajā Karalistē un Šveicē jūs tad vispār nesaņemat reklāmas. Citur reklāmas tiek atzīmētas kā piemērotas bērniem un netiek personalizētas, un jūsu datu pārdošana tiek atteikta. Juridiskais pamats ir mūsu leģitīmās intereses aizsargāt nepilngadīgos (GDPR 6. panta 1. punkta f) apakšpunkts).",
+          "Kur to prasa likums, piemēram, dažos ASV štatos, spēle, sākot ar iOS 26.2, no Apple pieprasa arī jūsu vecuma diapazonu. Tas var jūs ierindot tikai jaunākā grupā. Mēs to neglabājam un nenododam tālāk."
+        ]
+      },
+      {
+        "h": "Reklāmas ar Unity starpniecību",
+        "p": [
+          "Reklāmas ir video, kurus pats palaižat apmaiņā pret balvu. Spēle izmanto Unity LevelPlay (ironSource), lai tos atlasītu, un Unity Ads, lai tos piegādātu. Lai video būtu gatavs, tas tiek ielādēts iepriekš. Pakalpojumu sniedzējs ir Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, ASV. Saziņa ES: Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kopenhāgena, Dānija.",
+          "Ielādējot un rādot reklāmas, Unity var apstrādāt šādus datus:",
+          [
+            "IP adresi un no tās noteikto aptuveno atrašanās vietu",
+            "ierīces un lietotnes identifikatorus; Apple reklāmas identifikatoru (IDFA) tikai tad, ja esat atļāvis izsekošanu",
+            "rādītās reklāmas un to izmantošanu",
+            "mijiedarbību ar lietotni, piemēram, palaišanas un noskatītos video",
+            "avāriju, veiktspējas un citus diagnostikas datus"
+          ],
+          "Unity izmanto šos datus, lai atlasītu, piegādātu un mērītu reklāmas, ierobežotu to biežumu, novērstu krāpšanu un uzlabotu savus pakalpojumus. Par šo apstrādi atbild pati Unity. Mēs redzam tikai apkopotu statistiku, piemēram, parādīto reklāmu skaitu un ieņēmumus.",
+          "Spēlē ir arī reklāmu tīklu Google AdMob, Liftoff Monetize un Moloco programmatūra. Tā ir izslēgta un nepiegādā reklāmas. Pirms tas mainīsies, mēs atjaunināsim šo politiku.",
+          "Vairāk informācijas: [Unity privātuma politika](unity)."
+        ]
+      },
+      {
+        "h": "Piekrišana reklāmām",
+        "p": [
+          "Palaižot spēli, Google User Messaging Platform (UMP) pārbauda, vai ir vajadzīga jūsu piekrišana. Tam tiek izveidots savienojums ar Google; jūsu izvēle tiek saglabāta jūsu ierīcē. Tas ir nepieciešams, lai iegūtu un ievērotu likumā prasīto piekrišanu (GDPR 6. panta 1. punkta c) un f) apakšpunkts, TDDDG 25. panta 2. punkta 2. apakšpunkts).",
+          "Kur vajadzīga piekrišana, it īpaši Eiropas Ekonomikas zonā, Apvienotajā Karalistē un Šveicē, pirms pirmās reklāmas pieprasīšanas parādās Google ziņojums. Tajā norādīti mērķi un iesaistītie uzņēmumi. Jūsu izvēle tiek nodota Unity. Bez jūsu piekrišanas vai pēc tās atsaukšanas tur reklāmas netiek ielādētas. Spēli joprojām var spēlēt.",
+          "Šajās valstīs jūsu piekrišana ir juridiskais pamats visām reklāmām un piekļuvei jūsu ierīcei (GDPR 6. panta 1. punkta a) apakšpunkts, TDDDG 25. panta 1. punkts). Citur mūsu pamats ir leģitīmās intereses finansēt bezmaksas spēli un novērst ļaunprātīgu izmantošanu (GDPR 6. panta 1. punkta f) apakšpunkts).",
+          "ASV štatos, kas paredz šādas tiesības, tajā pašā spēles vietā varat iebilst pret savu datu pārdošanu vai kopīgošanu un pret mērķētu reklāmu. Jūsu iebildums tiek nodots Unity.",
+          "Piekrišanas ziņojumu nodrošina Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Īrija. Google šim nolūkam var apstrādāt jūsu IP adresi un ierīces datus; ir spēkā [Google konfidencialitātes politika](google)."
+        ]
+      },
+      {
+        "h": "Apple izsekošanas atļauja",
+        "p": [
+          "Ja spēle ar Apple sistēmas logu (App Tracking Transparency) lūdz atļauju izsekot, jūs izlemjat, vai drīkst izmantot reklāmas identifikatoru. Bez atļaujas spēle to nesaņem. Spēlēt varat abos gadījumos."
+        ]
+      },
+      {
+        "h": "Izvēles maiņa vai atsaukšana",
+        "p": [
+          "Savu izvēli varat mainīt jebkurā laikā ar spēku uz priekšu:",
+          [
+            "Spēlē: „{settings}”, pēc tam „{adPrivacy}”. Ieraksts parādās visur, kur šāda izvēle ir obligāta.",
+            "Ierīcē: iOS iestatījumi, „{iosPrivacy}”, „{iosTracking}”.",
+            "Unity reklāmā: ar reklāmā redzamo privātuma ikonu."
+          ],
+          "Apstrāde pirms atsaukšanas paliek likumīga. Spēli var spēlēt arī bez piekrišanas."
+        ]
+      },
+      {
+        "h": "Pirkums „{adFree}”",
+        "p": [
+          "Pirkums ir brīvprātīgs. Maksājumu apstrādā Apple; mēs nesaņemam ne jūsu vārdu, ne e-pasta adresi, ne maksājuma datus.",
+          "Lai atpazītu un atjaunotu pirkumu, spēle izmanto RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, ASV. RevenueCat apstrādā datus mūsu uzdevumā (GDPR 28. pants). Spēle sazinās ar RevenueCat katrā palaišanas reizē, arī tad, ja neko neesat iegādājies. Tiek apstrādāti šādi dati:",
+          [
+            "nejaušs identifikators, kas nesatur ne jūsu vārdu, ne e-pasta adresi",
+            "Apple pirkuma kvīts un pirkumu vēsture šajā spēlē",
+            "IP adrese, ierīces veids, operētājsistēma un spēles versija",
+            "pēdējās saziņas laiks"
+          ],
+          "Juridiskais pamats ir pirkuma līguma izpilde un pirkuma funkcijas nodrošināšana (GDPR 6. panta 1. punkta b) apakšpunkts, TDDDG 25. panta 2. punkta 2. apakšpunkts). Vairāk informācijas: [RevenueCat privātuma politika](revenuecat)."
+        ]
+      },
+      {
+        "h": "Nosūtīšana uz valstīm ārpus ES",
+        "p": [
+          "Unity un RevenueCat apstrādā datus arī ārpus Eiropas Ekonomikas zonas, it īpaši ASV, un Unity arī Izraēlā. Abi izmanto Eiropas Komisijas līguma standartklauzulas (GDPR 46. pants). Par Izraēlu ir Komisijas lēmums par aizsardzības līmeņa pietiekamību (GDPR 45. pants).",
+          "Arī Google var apstrādāt datus ASV. Google LLC ir sertificēts saskaņā ar EU-U.S. Data Privacy Framework, par ko Komisija ir pieņēmusi lēmumu par aizsardzības līmeņa pietiekamību."
+        ]
+      },
+      {
+        "h": "Cik ilgi dati tiek glabāti",
+        "p": [
+          "Dati jūsu ierīcē paliek, līdz izdzēšat lietotni. Reklāmu datu glabāšanas ilgumu nosaka Unity; saskaņā ar Unity teikto ierīču identifikatorus un IP adreses var glabāt līdz 24 mēnešiem norēķiniem un krāpšanas novēršanai. Par Google skatiet [kā Google glabā datus](retention). RevenueCat glabā pirkumu datus tik ilgi, cik tie vajadzīgi pirkumu atpazīšanai un atjaunošanai."
+        ]
+      },
+      {
+        "h": "Lejupielāde no App Store",
+        "p": [
+          "Par datu apstrādi spēles lejupielādes laikā atbild Apple; ir spēkā [Apple privātuma politika](apple). Apple sniedz mums apkopotus skaitļus par lejupielādēm un lietošanu. Ja savā ierīcē esat piekritis kopīgot analītiku ar lietotņu izstrādātājiem, varam saņemt arī avāriju ziņojumus. Tie neļauj mums jūs identificēt."
+        ]
+      },
+      {
+        "h": "Bērni",
+        "p": [
+          "Spēle netiek piedāvāta App Store bērnu kategorijā. Spēlētājiem, kas jaunāki par 16 gadiem, ir spēkā sadaļā „Jūsu vecums” aprakstītā aizsardzība. Vecāki un aizbildņi var mums rakstīt jebkurā laikā."
+        ]
+      }
+    ],
+    "rightsNote": "Mēs nevaram piekļūt datiem jūsu ierīcē un nevaram ar jums saistīt reklāmu datus, ko apstrādā Unity un Google. Par šiem datiem vērsieties arī tieši pie šiem uzņēmumiem; ar Unity var sazināties, rakstot uz DPO@unity3d.com.",
+    "changes": {
+      "h": "Izmaiņas",
+      "p": [
+        "Mēs atjauninām šo politiku, kad mainās spēles funkcijas vai juridiskās prasības. Spēkā ir šeit publicētā versija."
+      ]
+    }
+  }
+}

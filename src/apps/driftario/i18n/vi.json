@@ -1,0 +1,248 @@
+{
+  "tagline": "Giữ trái, giữ phải, thả ra.",
+  "teaser": "Một con đường bất tận, lái ngang là hay nhất. Driftario là trò chơi drift chỉ cần một ngón cái.",
+  "description": "Driftario: Endless Drift là trò chơi drift bằng một ngón cái cho iPhone và iPad, với mười hai chiếc xe, sáu cảnh quan và thời tiết thay đổi.",
+  "features": [
+    {
+      "h": "Một ngón cái là đủ",
+      "p": "Giữ nửa trái hoặc nửa phải màn hình và xe sẽ trượt. Thả ra, xe chạy thẳng lại. Phần còn lại là căn thời điểm."
+    },
+    {
+      "h": "Mỗi lượt một con đường mới",
+      "p": "Khúc cua, đoạn chữ S và cua gấp được ghép khác nhau mỗi lần. Những cú drift gọn gàng liên tiếp sẽ tăng hệ số nhân của bạn."
+    },
+    {
+      "h": "Mười hai chiếc xe",
+      "p": "Thu thập kim cương hoặc đạt số điểm yêu cầu, mở khóa xe và chọn màu sơn trong gara. Không xe nào nhanh hơn xe khác: chỉ cách lái của bạn mới quan trọng."
+    },
+    {
+      "h": "Sáu cảnh quan, ngày, đêm và mưa",
+      "p": "Từ bờ biển rực sáng đến đèo tuyết. Ánh sáng thay đổi khi bạn lái và vũng nước đọng trên mặt đường."
+    }
+  ],
+  "shots": {
+    "autumn": "Drift qua thung lũng mùa thu với khói lốp",
+    "night": "Lái xe ban đêm bật đèn pha qua rừng",
+    "garage": "Gara với đủ mười hai chiếc xe, một chiếc màu đỏ trên bục xoay",
+    "snow": "Drift trên đèo phủ tuyết",
+    "desert": "Khúc cua trong sa mạc giữa những cây xương rồng",
+    "rain": "Đường ướt với vũng nước dưới mưa"
+  },
+  "scene": "Xe màu đỏ drift qua khúc cua, khói lốp phía sau",
+  "factsTitle": "Thông tin cần biết",
+  "facts": [
+    [
+      "Giá",
+      "Miễn phí, có quảng cáo video tự chọn"
+    ],
+    [
+      "Thiết bị",
+      "iPhone và iPad dùng iOS hoặc iPadOS 15 trở lên"
+    ],
+    [
+      "Ngôn ngữ trong trò chơi",
+      "44, tất cả dùng được khi ngoại tuyến"
+    ],
+    [
+      "Mua trong ứng dụng",
+      "“{adFree}”: mua một lần, không đăng ký định kỳ"
+    ],
+    [
+      "Kết nối",
+      "Chơi được khi ngoại tuyến; video và giao dịch mua cần kết nối"
+    ],
+    [
+      "Tài khoản",
+      "Không cần"
+    ]
+  ],
+  "support": {
+    "description": "Trợ giúp và liên hệ cho Driftario: Endless Drift.",
+    "faq": [
+      {
+        "h": "Tiến trình của tôi được lưu ở đâu?",
+        "p": [
+          "Chỉ trên thiết bị của bạn. Không có tài khoản và chúng tôi không giữ bản sao nào. Nếu bạn xóa ứng dụng, tiến trình cũng bị xóa. Việc nó có nằm trong bản sao lưu thiết bị hay không tùy vào cài đặt Apple của bạn."
+        ]
+      },
+      {
+        "h": "Tôi có thể chơi khi không có internet không?",
+        "p": [
+          "Có. Chỉ video có thưởng, việc mua “{adFree}” và khôi phục giao dịch đó cần kết nối."
+        ]
+      },
+      {
+        "h": "Tôi đã xem video nhưng không thấy phần thưởng.",
+        "p": [
+          "Phần thưởng được cộng khi video được xem đến hết. Nếu trò chơi bị đóng giữa chừng, phần thưởng sẽ được cộng ở lần mở tiếp theo. Nếu vẫn thiếu, hãy viết cho chúng tôi."
+        ]
+      },
+      {
+        "h": "Vì sao không có video nào?",
+        "p": [
+          "Đôi khi không có quảng cáo phù hợp hoặc kết nối quá yếu. Hãy thử lại sau một lúc. Kim cương và xe đã mở khóa của bạn không bị ảnh hưởng."
+        ]
+      },
+      {
+        "h": "Tôi có phải xem quảng cáo không?",
+        "p": [
+          "Không. Quảng cáo chỉ phát khi bạn tự chọn, ví dụ để tiếp tục lượt chơi sau va chạm hoặc mở khóa một số xe và màu sơn."
+        ]
+      },
+      {
+        "h": "“{adFree}” mang lại gì?",
+        "p": [
+          "Bạn trả tiền một lần, không đăng ký định kỳ. Sau đó bạn không cần xem video cho các xe Ronin, Scoops và Interceptor cũng như màu sơn Vàng kim và Hắc diện thạch, và sẽ không thấy quảng cáo tự động nếu sau này có thêm. Điểm yêu cầu và giá kim cương vẫn giữ nguyên. Sau va chạm, bạn vẫn có thể chọn xem video để tiếp tục lượt chơi."
+        ]
+      },
+      {
+        "h": "Làm sao để khôi phục giao dịch mua?",
+        "p": [
+          "Trong trò chơi, mở “{settings}” và chạm “{restore}”. Dùng đúng tài khoản Apple mà bạn đã mua. Apple xử lý việc thanh toán và hoàn tiền."
+        ]
+      },
+      {
+        "h": "Vì sao trò chơi hỏi tuổi của tôi?",
+        "p": [
+          "Để quảng cáo phù hợp với tuổi của bạn. Con số này ở lại trên thiết bị của bạn. Không thể đổi tuổi trong trò chơi; bạn chỉ có thể nhập lại bằng cách xóa ứng dụng, và việc đó cũng xóa tiến trình của bạn."
+        ]
+      },
+      {
+        "h": "Làm sao để đổi lựa chọn về quảng cáo?",
+        "p": [
+          "Trong trò chơi, mở “{settings}” rồi “{adPrivacy}”. Mục này xuất hiện ở nơi bắt buộc phải có lựa chọn như vậy. Đổi quyền theo dõi trong cài đặt iOS tại “{iosPrivacy}”, “{iosTracking}”."
+        ]
+      },
+      {
+        "h": "Làm sao để xóa dữ liệu của tôi?",
+        "p": [
+          "Xóa ứng dụng để gỡ tiến trình và cài đặt khỏi thiết bị. [Chính sách quyền riêng tư](privacy) giải thích bạn có thể làm gì với dữ liệu do Unity, Google, RevenueCat và Apple xử lý."
+        ]
+      }
+    ],
+    "details": [
+      "Mẫu thiết bị, ví dụ iPhone 14",
+      "Phiên bản iOS hoặc iPadOS",
+      "Phiên bản trò chơi, ghi ở cuối phần cài đặt"
+    ]
+  },
+  "privacy": {
+    "description": "Chính sách quyền riêng tư của trò chơi Driftario: Endless Drift trên iPhone và iPad.",
+    "intro": "Chính sách này giải thích dữ liệu nào được xử lý khi bạn dùng Driftario: Endless Drift trên iPhone và iPad.",
+    "short": [
+      "Bạn không cần tài khoản và không cần đăng ký.",
+      "Điểm số, tiến trình, cài đặt và tuổi bạn nhập ở lại trên thiết bị của bạn.",
+      "Quảng cáo đến từ Unity và chỉ phát khi bạn chọn. Unity xử lý dữ liệu cho việc này, kể cả khi quảng cáo được tải trước.",
+      "Apple xử lý giao dịch mua tùy chọn. RevenueCat kiểm tra giao dịch đó bằng một mã nhận dạng ngẫu nhiên.",
+      "Ở nơi luật yêu cầu, bạn được hỏi trước và có thể đổi lựa chọn bất cứ lúc nào. Người dưới 16 tuổi không có quảng cáo cá nhân hóa."
+    ],
+    "sections": [
+      {
+        "h": "Dữ liệu lưu trên thiết bị của bạn",
+        "p": [
+          "Kỷ lục, tiến trình, xe và màu sơn đã mở khóa, kim cương, nhiệm vụ hằng ngày, cài đặt và tuổi bạn nhập chỉ được lưu trên thiết bị của bạn. Chúng không được gửi cho chúng tôi và chúng tôi không thể truy cập. Việc lưu này cần thiết để cung cấp trò chơi (Điều 6(1)(b) GDPR, Điều 25(2) số 2 của luật TDDDG của Đức).",
+          "Dữ liệu được giữ cho đến khi bạn xóa ứng dụng. Nếu bạn sao lưu thiết bị, bản sao lưu có thể chứa một bản; bạn quản lý các bản sao lưu này qua Apple."
+        ]
+      },
+      {
+        "h": "Tuổi của bạn",
+        "p": [
+          "Khi mở lần đầu, trò chơi hỏi tuổi của bạn một lần để quảng cáo phù hợp. Con số này ở lại trên thiết bị của bạn. Dịch vụ quảng cáo chỉ biết liệu quảng cáo có phải phù hợp với trẻ em hay không.",
+          "Nếu bạn dưới 16 tuổi, trò chơi không hiện thông báo xin đồng ý lẫn câu hỏi theo dõi của Apple. Tại Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thụy Sĩ, khi đó bạn không nhận quảng cáo nào. Ở nơi khác, quảng cáo được đánh dấu là phù hợp với trẻ em và không được cá nhân hóa, và việc bán dữ liệu của bạn bị từ chối. Cơ sở pháp lý là lợi ích hợp pháp của chúng tôi trong việc bảo vệ trẻ vị thành niên (Điều 6(1)(f) GDPR).",
+          "Ở nơi luật yêu cầu, chẳng hạn tại một số tiểu bang Hoa Kỳ, từ iOS 26.2 trò chơi còn hỏi Apple về khoảng tuổi của bạn. Khoảng tuổi này chỉ có thể xếp bạn vào nhóm nhỏ tuổi hơn. Chúng tôi không lưu cũng không chuyển tiếp."
+        ]
+      },
+      {
+        "h": "Quảng cáo qua Unity",
+        "p": [
+          "Quảng cáo là các video bạn tự phát để nhận thưởng. Trò chơi dùng Unity LevelPlay (ironSource) để chọn và Unity Ads để hiển thị. Để sẵn sàng, video được tải trước. Nhà cung cấp là Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, Hoa Kỳ. Đầu mối liên hệ tại EU là Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, Đan Mạch.",
+          "Khi tải và hiển thị quảng cáo, Unity có thể xử lý các dữ liệu sau:",
+          [
+            "Địa chỉ IP và vị trí gần đúng suy ra từ đó",
+            "Mã nhận dạng thiết bị và ứng dụng; mã quảng cáo của Apple (IDFA) chỉ khi bạn cho phép theo dõi",
+            "Quảng cáo đã hiển thị và cách chúng được sử dụng",
+            "Tương tác với ứng dụng, như số lần mở và video đã xem",
+            "Dữ liệu sự cố, hiệu năng và dữ liệu chẩn đoán khác"
+          ],
+          "Unity dùng các dữ liệu này để chọn, hiển thị và đo lường quảng cáo, giới hạn tần suất, ngăn gian lận và cải thiện dịch vụ của mình. Unity tự chịu trách nhiệm về việc xử lý này. Chúng tôi chỉ thấy số liệu tổng hợp, ví dụ số quảng cáo đã hiển thị và doanh thu.",
+          "Trò chơi cũng chứa phần mềm của các mạng quảng cáo Google AdMob, Liftoff Monetize và Moloco. Phần mềm này đang tắt và không hiển thị quảng cáo. Chúng tôi sẽ cập nhật chính sách này trước khi điều đó thay đổi.",
+          "Thông tin thêm: [chính sách quyền riêng tư của Unity](unity)."
+        ]
+      },
+      {
+        "h": "Đồng ý với quảng cáo",
+        "p": [
+          "Khi trò chơi khởi động, User Messaging Platform (UMP) của Google kiểm tra xem có cần sự đồng ý của bạn không. Việc này tạo một kết nối đến Google; lựa chọn của bạn được lưu trên thiết bị. Điều này cần thiết để xin và tôn trọng sự đồng ý mà luật yêu cầu (Điều 6(1)(c) và (f) GDPR, Điều 25(2) số 2 TDDDG).",
+          "Ở nơi cần sự đồng ý, đặc biệt tại Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thụy Sĩ, một thông báo của Google xuất hiện trước khi yêu cầu quảng cáo đầu tiên. Thông báo nêu các mục đích và công ty liên quan. Lựa chọn của bạn được chuyển cho Unity. Khi không có sự đồng ý của bạn hoặc sau khi rút lại, không quảng cáo nào được tải ở đó. Trò chơi vẫn chơi được.",
+          "Tại các nước này, sự đồng ý của bạn là cơ sở pháp lý cho mọi quảng cáo và việc truy cập thiết bị của bạn (Điều 6(1)(a) GDPR, Điều 25(1) TDDDG). Ở nơi khác, chúng tôi dựa vào lợi ích hợp pháp trong việc tài trợ một trò chơi miễn phí và ngăn lạm dụng (Điều 6(1)(f) GDPR).",
+          "Tại các tiểu bang Hoa Kỳ có quyền này, ở cùng vị trí trong trò chơi bạn có thể phản đối việc bán hoặc chia sẻ dữ liệu của mình và quảng cáo nhắm mục tiêu. Phản đối của bạn được chuyển cho Unity.",
+          "Thông báo xin đồng ý do Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland cung cấp. Google có thể xử lý địa chỉ IP và thông tin thiết bị của bạn cho việc này; áp dụng [chính sách quyền riêng tư của Google](google)."
+        ]
+      },
+      {
+        "h": "Quyền theo dõi của Apple",
+        "p": [
+          "Nếu trò chơi xin quyền theo dõi qua hộp thoại hệ thống của Apple (App Tracking Transparency), bạn quyết định mã quảng cáo có được dùng hay không. Không có quyền, trò chơi không nhận được mã này. Cả hai trường hợp bạn đều chơi được."
+        ]
+      },
+      {
+        "h": "Thay đổi hoặc rút lại lựa chọn",
+        "p": [
+          "Bạn có thể đổi lựa chọn bất cứ lúc nào, có hiệu lực cho tương lai:",
+          [
+            "Trong trò chơi: “{settings}”, rồi “{adPrivacy}”. Mục này xuất hiện ở nơi bắt buộc phải có lựa chọn như vậy.",
+            "Trên thiết bị: cài đặt iOS, “{iosPrivacy}”, “{iosTracking}”.",
+            "Trong quảng cáo của Unity: qua biểu tượng quyền riêng tư trong quảng cáo."
+          ],
+          "Việc xử lý trước khi rút lại vẫn hợp pháp. Trò chơi vẫn chơi được khi không đồng ý."
+        ]
+      },
+      {
+        "h": "Mua “{adFree}”",
+        "p": [
+          "Việc mua là tùy chọn. Apple xử lý thanh toán; chúng tôi không nhận tên, địa chỉ email hay thông tin thanh toán của bạn.",
+          "Để nhận ra và khôi phục giao dịch mua, trò chơi dùng RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, Hoa Kỳ. RevenueCat thay mặt chúng tôi xử lý dữ liệu (Điều 28 GDPR). Trò chơi liên hệ RevenueCat mỗi lần mở, kể cả khi bạn chưa mua gì. Các dữ liệu sau được xử lý:",
+          [
+            "Một mã nhận dạng ngẫu nhiên không chứa tên hay địa chỉ email của bạn",
+            "Biên nhận mua hàng của Apple và lịch sử mua trong trò chơi này",
+            "Địa chỉ IP, loại thiết bị, hệ điều hành và phiên bản trò chơi",
+            "Thời điểm liên hệ gần nhất"
+          ],
+          "Cơ sở pháp lý là thực hiện hợp đồng mua và cung cấp chức năng mua (Điều 6(1)(b) GDPR, Điều 25(2) số 2 TDDDG). Thông tin thêm: [chính sách quyền riêng tư của RevenueCat](revenuecat)."
+        ]
+      },
+      {
+        "h": "Chuyển dữ liệu sang các nước ngoài EU",
+        "p": [
+          "Unity và RevenueCat cũng xử lý dữ liệu bên ngoài Khu vực Kinh tế Châu Âu, đặc biệt tại Hoa Kỳ, và Unity còn ở Israel. Cả hai dựa vào các điều khoản hợp đồng tiêu chuẩn của Ủy ban Châu Âu (Điều 46 GDPR). Đối với Israel, có quyết định của Ủy ban công nhận mức bảo vệ thỏa đáng (Điều 45 GDPR).",
+          "Google cũng có thể xử lý dữ liệu tại Hoa Kỳ. Google LLC được chứng nhận theo EU-U.S. Data Privacy Framework, khuôn khổ được Ủy ban ra quyết định công nhận mức bảo vệ thỏa đáng."
+        ]
+      },
+      {
+        "h": "Dữ liệu được lưu bao lâu",
+        "p": [
+          "Dữ liệu trên thiết bị của bạn được giữ cho đến khi bạn xóa ứng dụng. Unity quyết định dữ liệu quảng cáo được lưu bao lâu; theo Unity, mã nhận dạng thiết bị và địa chỉ IP có thể được giữ đến 24 tháng để thanh toán và ngăn gian lận. Với Google, xem [cách Google lưu giữ dữ liệu](retention). RevenueCat giữ dữ liệu mua hàng chừng nào còn cần để nhận ra và khôi phục giao dịch mua."
+        ]
+      },
+      {
+        "h": "Tải xuống qua App Store",
+        "p": [
+          "Apple chịu trách nhiệm về việc xử lý dữ liệu khi bạn tải trò chơi; áp dụng [chính sách quyền riêng tư của Apple](apple). Apple cung cấp cho chúng tôi số liệu tổng hợp về lượt tải và sử dụng. Nếu bạn đã đồng ý trên thiết bị chia sẻ dữ liệu phân tích với nhà phát triển ứng dụng, chúng tôi cũng có thể nhận báo cáo sự cố. Các báo cáo này không cho chúng tôi biết bạn là ai."
+        ]
+      },
+      {
+        "h": "Trẻ em",
+        "p": [
+          "Trò chơi không được cung cấp trong danh mục trẻ em của App Store. Người chơi dưới 16 tuổi được bảo vệ như mô tả trong mục “Tuổi của bạn”. Cha mẹ và người giám hộ có thể viết cho chúng tôi bất cứ lúc nào."
+        ]
+      }
+    ],
+    "rightsNote": "Chúng tôi không có quyền truy cập dữ liệu trên thiết bị của bạn và không thể gắn dữ liệu quảng cáo do Unity và Google xử lý với bạn. Với dữ liệu này, hãy liên hệ trực tiếp cả các công ty đó; có thể liên hệ Unity tại DPO@unity3d.com.",
+    "changes": {
+      "h": "Thay đổi",
+      "p": [
+        "Chúng tôi cập nhật chính sách này khi chức năng trò chơi hoặc yêu cầu pháp luật thay đổi. Phiên bản công bố tại đây là phiên bản áp dụng."
+      ]
+    }
+  }
+}
