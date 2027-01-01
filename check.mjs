@@ -70,6 +70,7 @@ for (const a of apps) if (a.appStoreUrl && !/^https:\/\/apps\.apple\.com\/.+\/id
 
 /* Files for crawlers */
 if (read('app-ads.txt') !== C.appAds.join('\n') + '\n') fail('app-ads.txt', 'differs from src/config.json');
+if (new Set(C.appAds.map((x) => x.toLowerCase())).size !== C.appAds.length) fail('app-ads.txt', 'same line twice');
 for (const x of C.appAds) if (!/^[\w.-]+, [\w.-]+, (DIRECT|RESELLER)(, [0-9a-zA-Z]+)?$|^(OWNER|MANAGER)DOMAIN=[\w.-]+$/i.test(x)) fail('app-ads.txt', `malformed: ${x}`);
 if ((read('sitemap.xml').match(/<loc>/g) || []).length !== L.length * paths.length) fail('sitemap.xml', 'incomplete');
 for (const p of readdirSync('.', { recursive: true })) if (!p.startsWith('.git') && p.endsWith('.html') && !pages.some(([, x]) => x === p)) fail(p, 'left over from an earlier build');
