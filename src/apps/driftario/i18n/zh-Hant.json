@@ -155,7 +155,7 @@
       {
         "h": "透過 Unity 投放的廣告",
         "p": [
-          "廣告是您為獲得獎勵而自行播放的影片。遊戲使用 Unity LevelPlay（ironSource）選擇廣告，使用 Unity Ads 顯示廣告。為了隨時可用，影片會提前載入。供應商是 Unity Technologies SF（116 New Montgomery Street, Suite 200, San Francisco, CA 94105，美國）。歐盟聯絡方為 Unity Technologies ApS（Niels Hemmingsens Gade 24, 1153 Copenhagen，丹麥）。",
+          "廣告是您為獲得獎勵而自行播放的影片。遊戲使用 Unity LevelPlay（ironSource, Unity Ad Quality）選擇廣告，使用 Unity Ads 顯示廣告。為了隨時可用，影片會提前載入。供應商是 Unity Technologies SF（116 New Montgomery Street, Suite 200, San Francisco, CA 94105，美國）。歐盟聯絡方為 Unity Technologies ApS（Niels Hemmingsens Gade 24, 1153 Copenhagen，丹麥）。",
           "載入和顯示廣告時，Unity 可能會處理以下資料：",
           [
             "IP 位址以及由此推斷的大致位置",

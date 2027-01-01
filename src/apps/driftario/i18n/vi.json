@@ -155,7 +155,7 @@
       {
         "h": "Quảng cáo qua Unity",
         "p": [
-          "Quảng cáo là các video bạn tự phát để nhận thưởng. Trò chơi dùng Unity LevelPlay (ironSource) để chọn và Unity Ads để hiển thị. Để sẵn sàng, video được tải trước. Nhà cung cấp là Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, Hoa Kỳ. Đầu mối liên hệ tại EU là Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, Đan Mạch.",
+          "Quảng cáo là các video bạn tự phát để nhận thưởng. Trò chơi dùng Unity LevelPlay (ironSource, Unity Ad Quality) để chọn và Unity Ads để hiển thị. Để sẵn sàng, video được tải trước. Nhà cung cấp là Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, Hoa Kỳ. Đầu mối liên hệ tại EU là Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, Đan Mạch.",
           "Khi tải và hiển thị quảng cáo, Unity có thể xử lý các dữ liệu sau:",
           [
             "Địa chỉ IP và vị trí gần đúng suy ra từ đó",

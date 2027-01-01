@@ -155,7 +155,7 @@
       {
         "h": "Unity üzerinden reklamlar",
         "p": [
-          "Reklamlar, bir ödül karşılığında kendiniz başlattığınız videolardır. Oyun bunları seçmek için Unity LevelPlay (ironSource), sunmak için Unity Ads kullanır. Bir videonun hazır olması için önceden yüklenir. Sağlayıcı Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, ABD’dir. AB’deki iletişim noktası Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kopenhag, Danimarka’dır.",
+          "Reklamlar, bir ödül karşılığında kendiniz başlattığınız videolardır. Oyun bunları seçmek için Unity LevelPlay (ironSource, Unity Ad Quality), sunmak için Unity Ads kullanır. Bir videonun hazır olması için önceden yüklenir. Sağlayıcı Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, ABD’dir. AB’deki iletişim noktası Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kopenhag, Danimarka’dır.",
           "Reklamlar yüklenip gösterilirken Unity şu verileri işleyebilir:",
           [
             "IP adresi ve bundan elde edilen yaklaşık konum",

@@ -155,7 +155,7 @@
       {
         "h": "الإعلانات عبر Unity",
         "p": [
-          "الإعلانات هي فيديوهات تشغّلها بنفسك مقابل مكافأة. تستخدم اللعبة Unity LevelPlay (ironSource) لاختيارها وUnity Ads لعرضها. ولكي يكون الفيديو جاهزًا يُحمَّل مسبقًا. مقدّم الخدمة هو Unity Technologies SF، 116 New Montgomery Street, Suite 200, San Francisco, CA 94105، الولايات المتحدة. وجهة الاتصال في الاتحاد الأوروبي هي Unity Technologies ApS، Niels Hemmingsens Gade 24, 1153 Copenhagen، الدنمارك.",
+          "الإعلانات هي فيديوهات تشغّلها بنفسك مقابل مكافأة. تستخدم اللعبة Unity LevelPlay (ironSource, Unity Ad Quality) لاختيارها وUnity Ads لعرضها. ولكي يكون الفيديو جاهزًا يُحمَّل مسبقًا. مقدّم الخدمة هو Unity Technologies SF، 116 New Montgomery Street, Suite 200, San Francisco, CA 94105، الولايات المتحدة. وجهة الاتصال في الاتحاد الأوروبي هي Unity Technologies ApS، Niels Hemmingsens Gade 24, 1153 Copenhagen، الدنمارك.",
           "عند تحميل الإعلانات وعرضها قد تعالج Unity البيانات التالية:",
           [
             "عنوان IP والموقع التقريبي المستنتج منه",

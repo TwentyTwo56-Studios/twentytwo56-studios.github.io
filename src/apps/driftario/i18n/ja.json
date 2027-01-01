@@ -155,7 +155,7 @@
       {
         "h": "Unityによる広告",
         "p": [
-          "広告は、報酬のために自分で再生する動画です。ゲームは、広告の選択にUnity LevelPlay（ironSource）、表示にUnity Adsを使用します。すぐに再生できるよう、動画は事前に読み込まれます。提供者はUnity Technologies SF（116 New Montgomery Street, Suite 200, San Francisco, CA 94105、米国）です。EUでの窓口はUnity Technologies ApS（Niels Hemmingsens Gade 24, 1153 Copenhagen、デンマーク）です。",
+          "広告は、報酬のために自分で再生する動画です。ゲームは、広告の選択にUnity LevelPlay（ironSource, Unity Ad Quality）、表示にUnity Adsを使用します。すぐに再生できるよう、動画は事前に読み込まれます。提供者はUnity Technologies SF（116 New Montgomery Street, Suite 200, San Francisco, CA 94105、米国）です。EUでの窓口はUnity Technologies ApS（Niels Hemmingsens Gade 24, 1153 Copenhagen、デンマーク）です。",
           "広告の読み込みと表示の際、Unityは次のデータを処理する場合があります：",
           [
             "IPアドレスと、そこから推定されるおおよその位置情報",

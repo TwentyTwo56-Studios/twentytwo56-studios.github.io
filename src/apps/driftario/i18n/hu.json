@@ -155,7 +155,7 @@
       {
         "h": "Hirdetések a Unityn keresztül",
         "p": [
-          "A hirdetések videók, amelyeket te indítasz el jutalomért cserébe. A játék a Unity LevelPlay (ironSource) segítségével választja ki, és a Unity Ads segítségével jeleníti meg őket. Hogy egy videó készen álljon, előre betöltődik. A szolgáltató a Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. EU-s kapcsolattartója a Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Koppenhága, Dánia.",
+          "A hirdetések videók, amelyeket te indítasz el jutalomért cserébe. A játék a Unity LevelPlay (ironSource, Unity Ad Quality) segítségével választja ki, és a Unity Ads segítségével jeleníti meg őket. Hogy egy videó készen álljon, előre betöltődik. A szolgáltató a Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. EU-s kapcsolattartója a Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Koppenhága, Dánia.",
           "A hirdetések betöltésekor és megjelenítésekor a Unity a következő adatokat kezelheti:",
           [
             "IP-cím és az abból levezetett hozzávetőleges hely",

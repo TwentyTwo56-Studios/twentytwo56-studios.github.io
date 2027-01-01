@@ -155,7 +155,7 @@
       {
         "h": "Reclame prin Unity",
         "p": [
-          "Reclamele sunt videoclipuri pe care le pornești tu în schimbul unei recompense. Jocul folosește Unity LevelPlay (ironSource) pentru a le selecta și Unity Ads pentru a le livra. Pentru ca un videoclip să fie pregătit, acesta este încărcat în avans. Furnizorul este Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, SUA. Contactul în UE este Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhaga, Danemarca.",
+          "Reclamele sunt videoclipuri pe care le pornești tu în schimbul unei recompense. Jocul folosește Unity LevelPlay (ironSource, Unity Ad Quality) pentru a le selecta și Unity Ads pentru a le livra. Pentru ca un videoclip să fie pregătit, acesta este încărcat în avans. Furnizorul este Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, SUA. Contactul în UE este Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhaga, Danemarca.",
           "La încărcarea și afișarea reclamelor, Unity poate prelucra următoarele date:",
           [
             "adresa IP și locația aproximativă dedusă din aceasta",

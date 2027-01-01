@@ -155,7 +155,7 @@
       {
         "h": "Ads through Unity",
         "p": [
-          "Ads are videos that you start yourself in return for a reward. The game uses Unity LevelPlay (ironSource) to select them and Unity Ads to deliver them. So that a video is ready, it is loaded in advance. The provider is Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. Its contact in the EU is Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, Denmark.",
+          "Ads are videos that you start yourself in return for a reward. The game uses Unity LevelPlay (ironSource, Unity Ad Quality) to select them and Unity Ads to deliver them. So that a video is ready, it is loaded in advance. The provider is Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. Its contact in the EU is Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, Denmark.",
           "When ads are loaded and shown, Unity may process the following data:",
           [
             "IP address and the approximate location derived from it",

@@ -155,7 +155,7 @@
       {
         "h": "Реклами чрез Unity",
         "p": [
-          "Рекламите са видеа, които вие пускате срещу награда. Играта използва Unity LevelPlay (ironSource), за да ги избира, и Unity Ads, за да ги доставя. За да има готово видео, то се зарежда предварително. Доставчикът е Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, САЩ. Контактът в ЕС е Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Копенхаген, Дания.",
+          "Рекламите са видеа, които вие пускате срещу награда. Играта използва Unity LevelPlay (ironSource, Unity Ad Quality), за да ги избира, и Unity Ads, за да ги доставя. За да има готово видео, то се зарежда предварително. Доставчикът е Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, САЩ. Контактът в ЕС е Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Копенхаген, Дания.",
           "При зареждане и показване на реклами Unity може да обработва следните данни:",
           [
             "IP адрес и изведеното от него приблизително местоположение",

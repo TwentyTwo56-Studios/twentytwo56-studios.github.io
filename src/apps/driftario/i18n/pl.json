@@ -155,7 +155,7 @@
       {
         "h": "Reklamy za pośrednictwem Unity",
         "p": [
-          "Reklamy to filmy, które sam uruchamiasz w zamian za nagrodę. Gra używa Unity LevelPlay (ironSource) do ich wyboru i Unity Ads do ich dostarczania. Aby film był gotowy, jest wczytywany z wyprzedzeniem. Dostawcą jest Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. Kontaktem w UE jest Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kopenhaga, Dania.",
+          "Reklamy to filmy, które sam uruchamiasz w zamian za nagrodę. Gra używa Unity LevelPlay (ironSource, Unity Ad Quality) do ich wyboru i Unity Ads do ich dostarczania. Aby film był gotowy, jest wczytywany z wyprzedzeniem. Dostawcą jest Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. Kontaktem w UE jest Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kopenhaga, Dania.",
           "Podczas wczytywania i wyświetlania reklam Unity może przetwarzać następujące dane:",
           [
             "adres IP i ustalona na jego podstawie przybliżona lokalizacja",

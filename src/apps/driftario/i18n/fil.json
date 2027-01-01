@@ -155,7 +155,7 @@
       {
         "h": "Mga ad sa pamamagitan ng Unity",
         "p": [
-          "Ang mga ad ay mga video na ikaw mismo ang nagpapatakbo para sa gantimpala. Ginagamit ng laro ang Unity LevelPlay (ironSource) para pumili ng mga ito at ang Unity Ads para ipakita ang mga ito. Para handa na, maagang nilo-load ang video. Ang provider ay Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, Estados Unidos. Ang contact sa EU ay Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, Denmark.",
+          "Ang mga ad ay mga video na ikaw mismo ang nagpapatakbo para sa gantimpala. Ginagamit ng laro ang Unity LevelPlay (ironSource, Unity Ad Quality) para pumili ng mga ito at ang Unity Ads para ipakita ang mga ito. Para handa na, maagang nilo-load ang video. Ang provider ay Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, Estados Unidos. Ang contact sa EU ay Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, Denmark.",
           "Kapag nilo-load at ipinapakita ang mga ad, maaaring iproseso ng Unity ang sumusunod na data:",
           [
             "IP address at ang tinatayang lokasyong nakuha mula rito",

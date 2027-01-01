@@ -155,7 +155,7 @@
       {
         "h": "Unity-র মাধ্যমে বিজ্ঞাপন",
         "p": [
-          "বিজ্ঞাপন হলো এমন ভিডিও যা আপনি পুরস্কারের জন্য নিজে চালান। গেম সেগুলো বাছাই করতে Unity LevelPlay (ironSource) এবং দেখাতে Unity Ads ব্যবহার করে। ভিডিও যেন প্রস্তুত থাকে, তাই আগে থেকে লোড হয়। প্রদানকারী Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, যুক্তরাষ্ট্র। EU-তে যোগাযোগ Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, ডেনমার্ক।",
+          "বিজ্ঞাপন হলো এমন ভিডিও যা আপনি পুরস্কারের জন্য নিজে চালান। গেম সেগুলো বাছাই করতে Unity LevelPlay (ironSource, Unity Ad Quality) এবং দেখাতে Unity Ads ব্যবহার করে। ভিডিও যেন প্রস্তুত থাকে, তাই আগে থেকে লোড হয়। প্রদানকারী Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, যুক্তরাষ্ট্র। EU-তে যোগাযোগ Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, ডেনমার্ক।",
           "বিজ্ঞাপন লোড ও দেখানোর সময় Unity এই ডেটা প্রক্রিয়া করতে পারে:",
           [
             "IP ঠিকানা ও তা থেকে পাওয়া আনুমানিক অবস্থান",

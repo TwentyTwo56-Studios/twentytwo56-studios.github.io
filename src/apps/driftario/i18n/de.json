@@ -155,7 +155,7 @@
       {
         "h": "Werbung über Unity",
         "p": [
-          "Werbung besteht aus Videos, die du selbst gegen eine Belohnung startest. Das Spiel nutzt Unity LevelPlay (ironSource), um sie auszuwählen, und Unity Ads, um sie auszuliefern. Damit ein Video bereitsteht, wird es im Voraus geladen. Anbieterin ist Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. Kontakt in der EU ist Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kopenhagen, Dänemark.",
+          "Werbung besteht aus Videos, die du selbst gegen eine Belohnung startest. Das Spiel nutzt Unity LevelPlay (ironSource, Unity Ad Quality), um sie auszuwählen, und Unity Ads, um sie auszuliefern. Damit ein Video bereitsteht, wird es im Voraus geladen. Anbieterin ist Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. Kontakt in der EU ist Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kopenhagen, Dänemark.",
           "Beim Laden und Anzeigen von Werbung kann Unity folgende Daten verarbeiten:",
           [
             "IP-Adresse und den daraus abgeleiteten ungefähren Standort",

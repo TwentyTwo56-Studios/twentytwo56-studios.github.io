@@ -155,7 +155,7 @@
       {
         "h": "Reklamy prostřednictvím Unity",
         "p": [
-          "Reklamy jsou videa, která sami spouštíte výměnou za odměnu. Hra používá Unity LevelPlay (ironSource) k jejich výběru a Unity Ads k jejich doručení. Aby bylo video připravené, načítá se předem. Poskytovatelem je Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. Kontaktem v EU je Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kodaň, Dánsko.",
+          "Reklamy jsou videa, která sami spouštíte výměnou za odměnu. Hra používá Unity LevelPlay (ironSource, Unity Ad Quality) k jejich výběru a Unity Ads k jejich doručení. Aby bylo video připravené, načítá se předem. Poskytovatelem je Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. Kontaktem v EU je Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kodaň, Dánsko.",
           "Při načítání a zobrazování reklam může Unity zpracovávat tyto údaje:",
           [
             "IP adresu a z ní odvozenou přibližnou polohu",

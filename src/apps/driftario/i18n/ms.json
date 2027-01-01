@@ -155,7 +155,7 @@
       {
         "h": "Iklan melalui Unity",
         "p": [
-          "Iklan ialah video yang anda mainkan sendiri untuk mendapat ganjaran. Permainan menggunakan Unity LevelPlay (ironSource) untuk memilihnya dan Unity Ads untuk memaparkannya. Supaya sedia, video dimuatkan lebih awal. Penyedianya ialah Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, Amerika Syarikat. Hubungan di EU ialah Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, Denmark.",
+          "Iklan ialah video yang anda mainkan sendiri untuk mendapat ganjaran. Permainan menggunakan Unity LevelPlay (ironSource, Unity Ad Quality) untuk memilihnya dan Unity Ads untuk memaparkannya. Supaya sedia, video dimuatkan lebih awal. Penyedianya ialah Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, Amerika Syarikat. Hubungan di EU ialah Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, Denmark.",
           "Semasa memuatkan dan memaparkan iklan, Unity mungkin memproses data berikut:",
           [
             "Alamat IP dan anggaran lokasi yang diperoleh daripadanya",

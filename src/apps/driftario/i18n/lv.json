@@ -155,7 +155,7 @@
       {
         "h": "Reklāmas ar Unity starpniecību",
         "p": [
-          "Reklāmas ir video, kurus pats palaižat apmaiņā pret balvu. Spēle izmanto Unity LevelPlay (ironSource), lai tos atlasītu, un Unity Ads, lai tos piegādātu. Lai video būtu gatavs, tas tiek ielādēts iepriekš. Pakalpojumu sniedzējs ir Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, ASV. Saziņa ES: Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kopenhāgena, Dānija.",
+          "Reklāmas ir video, kurus pats palaižat apmaiņā pret balvu. Spēle izmanto Unity LevelPlay (ironSource, Unity Ad Quality), lai tos atlasītu, un Unity Ads, lai tos piegādātu. Lai video būtu gatavs, tas tiek ielādēts iepriekš. Pakalpojumu sniedzējs ir Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, ASV. Saziņa ES: Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kopenhāgena, Dānija.",
           "Ielādējot un rādot reklāmas, Unity var apstrādāt šādus datus:",
           [
             "IP adresi un no tās noteikto aptuveno atrašanās vietu",

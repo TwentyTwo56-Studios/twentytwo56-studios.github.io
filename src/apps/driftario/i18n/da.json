@@ -155,7 +155,7 @@
       {
         "h": "Reklamer via Unity",
         "p": [
-          "Reklamer er videoer, som du selv starter mod en belønning. Spillet bruger Unity LevelPlay (ironSource) til at udvælge dem og Unity Ads til at levere dem. For at en video er klar, indlæses den på forhånd. Udbyderen er Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. Kontakten i EU er Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 København, Danmark.",
+          "Reklamer er videoer, som du selv starter mod en belønning. Spillet bruger Unity LevelPlay (ironSource, Unity Ad Quality) til at udvælge dem og Unity Ads til at levere dem. For at en video er klar, indlæses den på forhånd. Udbyderen er Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA. Kontakten i EU er Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 København, Danmark.",
           "Når reklamer indlæses og vises, kan Unity behandle følgende data:",
           [
             "IP-adresse og den omtrentlige placering, der udledes af den",

@@ -155,7 +155,7 @@
       {
         "h": "Oglasi putem tvrtke Unity",
         "p": [
-          "Oglasi su videozapisi koje sami pokrećete u zamjenu za nagradu. Igra koristi Unity LevelPlay (ironSource) za njihov odabir i Unity Ads za isporuku. Kako bi video bio spreman, učitava se unaprijed. Pružatelj je Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, SAD. Kontakt u EU-u je Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kopenhagen, Danska.",
+          "Oglasi su videozapisi koje sami pokrećete u zamjenu za nagradu. Igra koristi Unity LevelPlay (ironSource, Unity Ad Quality) za njihov odabir i Unity Ads za isporuku. Kako bi video bio spreman, učitava se unaprijed. Pružatelj je Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, SAD. Kontakt u EU-u je Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kopenhagen, Danska.",
           "Kada se oglasi učitavaju i prikazuju, Unity može obrađivati sljedeće podatke:",
           [
             "IP adresu i iz nje izvedenu približnu lokaciju",

@@ -155,7 +155,7 @@
       {
         "h": "Unity के विज्ञापन",
         "p": [
-          "विज्ञापन ऐसे वीडियो हैं जिन्हें आप इनाम के लिए खुद चलाते हैं। गेम उन्हें चुनने के लिए Unity LevelPlay (ironSource) और दिखाने के लिए Unity Ads का इस्तेमाल करता है। वीडियो तैयार रहे, इसके लिए वह पहले से लोड होता है। प्रदाता Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, अमेरिका है। EU में संपर्क Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, डेनमार्क है।",
+          "विज्ञापन ऐसे वीडियो हैं जिन्हें आप इनाम के लिए खुद चलाते हैं। गेम उन्हें चुनने के लिए Unity LevelPlay (ironSource, Unity Ad Quality) और दिखाने के लिए Unity Ads का इस्तेमाल करता है। वीडियो तैयार रहे, इसके लिए वह पहले से लोड होता है। प्रदाता Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, अमेरिका है। EU में संपर्क Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, डेनमार्क है।",
           "विज्ञापन लोड करने और दिखाने पर Unity यह डेटा प्रोसेस कर सकता है:",
           [
             "IP पता और उससे निकली अनुमानित जगह",

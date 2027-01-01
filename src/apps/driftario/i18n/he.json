@@ -155,7 +155,7 @@
       {
         "h": "פרסומות דרך Unity",
         "p": [
-          "הפרסומות הן סרטונים שאתם מפעילים בעצמכם תמורת פרס. המשחק משתמש ב-Unity LevelPlay (ironSource) כדי לבחור אותן וב-Unity Ads כדי להציג אותן. כדי שסרטון יהיה מוכן, הוא נטען מראש. הספקית היא Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, ארצות הברית. איש הקשר באיחוד האירופי הוא Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, דנמרק.",
+          "הפרסומות הן סרטונים שאתם מפעילים בעצמכם תמורת פרס. המשחק משתמש ב-Unity LevelPlay (ironSource, Unity Ad Quality) כדי לבחור אותן וב-Unity Ads כדי להציג אותן. כדי שסרטון יהיה מוכן, הוא נטען מראש. הספקית היא Unity Technologies SF, 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, ארצות הברית. איש הקשר באיחוד האירופי הוא Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, דנמרק.",
           "בעת טעינת פרסומות והצגתן, Unity עשויה לעבד את הנתונים הבאים:",
           [
             "כתובת IP והמיקום המשוער הנגזר ממנה",
