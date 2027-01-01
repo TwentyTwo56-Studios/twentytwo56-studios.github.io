@@ -80,7 +80,8 @@
       {
         "h": "De ce nu este disponibil niciun videoclip?",
         "p": [
-          "Uneori nu există o reclamă potrivită sau conexiunea este prea slabă. Încearcă din nou puțin mai târziu. Diamantele și mașinile deblocate nu sunt afectate."
+          "Uneori nu există o reclamă potrivită sau conexiunea este prea slabă. Încearcă din nou puțin mai târziu. Diamantele și mașinile deblocate nu sunt afectate.",
+          "Dacă la tine nu există deloc reclame, nu ai nevoie de videoclipuri pentru mașini și vopsele. Scorurile necesare și prețurile în diamante rămân aceleași."
         ]
       },
       {
@@ -92,7 +93,7 @@
       {
         "h": "Ce primesc cu „{adFree}”?",
         "p": [
-          "Plătești o singură dată, fără abonament. După aceea nu mai ai nevoie de videoclipuri pentru mașinile Ronin, Scoops și Interceptor și nici pentru vopselele auriu și obsidian, iar reclamele automate nu le-ai vedea dacă ar fi introduse vreodată. Scorurile necesare și prețurile în diamante rămân aceleași. După un accident poți alege în continuare un videoclip pentru a continua cursa."
+          "Plătești o singură dată, fără abonament. După aceea nu mai ai nevoie de videoclipuri pentru mașinile Ronin, Scoops și Patrolio și nici pentru vopselele auriu și obsidian, iar reclamele automate nu le-ai vedea dacă ar fi introduse vreodată. Scorurile necesare și prețurile în diamante rămân aceleași. După un accident poți alege în continuare un videoclip pentru a continua cursa."
         ]
       },
       {

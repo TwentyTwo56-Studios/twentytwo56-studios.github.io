@@ -80,7 +80,8 @@
       {
         "h": "Pourquoi aucune vidéo n’est-elle disponible ?",
         "p": [
-          "Il arrive qu’aucune publicité adaptée ne soit disponible ou que la connexion soit trop faible. Réessayez un peu plus tard. Vos diamants et vos voitures débloquées ne sont pas concernés."
+          "Il arrive qu’aucune publicité adaptée ne soit disponible ou que la connexion soit trop faible. Réessayez un peu plus tard. Vos diamants et vos voitures débloquées ne sont pas concernés.",
+          "Si aucune publicité n’est proposée chez vous, vous n’avez pas besoin de vidéos pour les voitures et les peintures. Les scores requis et les prix en diamants restent les mêmes."
         ]
       },
       {
@@ -92,7 +93,7 @@
       {
         "h": "Que m’apporte « {adFree} » ?",
         "p": [
-          "Vous payez une seule fois, sans abonnement. Vous n’avez alors plus besoin de vidéos pour les voitures Ronin, Scoops et Interceptor ni pour les peintures or et obsidienne, et vous ne verriez pas de publicités automatiques si elles étaient un jour introduites. Les scores requis et les prix en diamants restent les mêmes. Après un accident, vous pouvez toujours choisir une vidéo pour continuer la partie."
+          "Vous payez une seule fois, sans abonnement. Vous n’avez alors plus besoin de vidéos pour les voitures Ronin, Scoops et Patrolio ni pour les peintures or et obsidienne, et vous ne verriez pas de publicités automatiques si elles étaient un jour introduites. Les scores requis et les prix en diamants restent les mêmes. Après un accident, vous pouvez toujours choisir une vidéo pour continuer la partie."
         ]
       },
       {

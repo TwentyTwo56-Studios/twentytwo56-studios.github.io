@@ -80,7 +80,8 @@
       {
         "h": "Hvorfor er der ingen video tilgængelig?",
         "p": [
-          "Nogle gange er der ingen passende reklame, eller forbindelsen er for svag. Prøv igen lidt senere. Dine diamanter og oplåste biler påvirkes ikke."
+          "Nogle gange er der ingen passende reklame, eller forbindelsen er for svag. Prøv igen lidt senere. Dine diamanter og oplåste biler påvirkes ikke.",
+          "Hvis der slet ikke er reklamer hos dig, behøver du ikke videoer til biler og lakker. Krævede pointtal og diamantpriser er de samme."
         ]
       },
       {
@@ -92,7 +93,7 @@
       {
         "h": "Hvad får jeg med “{adFree}”?",
         "p": [
-          "Du betaler én gang, og der er intet abonnement. Derefter behøver du ikke videoer til bilerne Ronin, Scoops og Interceptor eller til lakkerne guld og obsidian, og du ville ikke se automatiske reklamer, hvis de en dag blev indført. Krævede pointtal og diamantpriser er de samme. Efter et uheld kan du stadig vælge en video for at fortsætte turen."
+          "Du betaler én gang, og der er intet abonnement. Derefter behøver du ikke videoer til bilerne Ronin, Scoops og Patrolio eller til lakkerne guld og obsidian, og du ville ikke se automatiske reklamer, hvis de en dag blev indført. Krævede pointtal og diamantpriser er de samme. Efter et uheld kan du stadig vælge en video for at fortsætte turen."
         ]
       },
       {

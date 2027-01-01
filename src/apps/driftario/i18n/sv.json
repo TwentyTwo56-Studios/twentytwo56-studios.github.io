@@ -80,7 +80,8 @@
       {
         "h": "Varför finns det ingen video?",
         "p": [
-          "Ibland finns ingen lämplig reklam eller så är anslutningen för svag. Försök igen lite senare. Dina diamanter och upplåsta bilar påverkas inte."
+          "Ibland finns ingen lämplig reklam eller så är anslutningen för svag. Försök igen lite senare. Dina diamanter och upplåsta bilar påverkas inte.",
+          "Om det inte finns någon reklam alls hos dig behöver du inga videor för bilar och lacker. Poängkrav och diamantpriser är desamma."
         ]
       },
       {
@@ -92,7 +93,7 @@
       {
         "h": "Vad får jag med ”{adFree}”?",
         "p": [
-          "Du betalar en gång, utan prenumeration. Därefter behöver du inga videor för bilarna Ronin, Scoops och Interceptor eller för lackerna guld och obsidian, och du skulle inte se automatisk reklam om den någon gång infördes. Poängkrav och diamantpriser är desamma. Efter en krasch kan du fortfarande välja en video för att fortsätta körningen."
+          "Du betalar en gång, utan prenumeration. Därefter behöver du inga videor för bilarna Ronin, Scoops och Patrolio eller för lackerna guld och obsidian, och du skulle inte se automatisk reklam om den någon gång infördes. Poängkrav och diamantpriser är desamma. Efter en krasch kan du fortfarande välja en video för att fortsätta körningen."
         ]
       },
       {

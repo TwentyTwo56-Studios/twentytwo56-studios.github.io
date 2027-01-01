@@ -80,7 +80,8 @@
       {
         "h": "¿Por qué no hay ningún video disponible?",
         "p": [
-          "A veces no hay publicidad adecuada o la conexión es demasiado débil. Inténtalo de nuevo un poco más tarde. Tus diamantes y autos desbloqueados no se ven afectados."
+          "A veces no hay publicidad adecuada o la conexión es demasiado débil. Inténtalo de nuevo un poco más tarde. Tus diamantes y autos desbloqueados no se ven afectados.",
+          "Si en tu caso no hay ningún tipo de publicidad, no necesitas videos para los autos ni las pinturas. Las puntuaciones necesarias y los precios en diamantes no cambian."
         ]
       },
       {
@@ -92,7 +93,7 @@
       {
         "h": "¿Qué obtengo con «{adFree}»?",
         "p": [
-          "Pagas una sola vez y no hay suscripción. Después ya no necesitas videos para los autos Ronin, Scoops e Interceptor ni para las pinturas oro y obsidiana, y no verías anuncios automáticos si algún día se introdujeran. Las puntuaciones necesarias y los precios en diamantes no cambian. Tras un choque puedes seguir eligiendo un video para continuar la carrera."
+          "Pagas una sola vez y no hay suscripción. Después ya no necesitas videos para los autos Ronin, Scoops y Patrolio ni para las pinturas oro y obsidiana, y no verías anuncios automáticos si algún día se introdujeran. Las puntuaciones necesarias y los precios en diamantes no cambian. Tras un choque puedes seguir eligiendo un video para continuar la carrera."
         ]
       },
       {

@@ -80,7 +80,8 @@
       {
         "h": "Por que não há vídeo disponível?",
         "p": [
-          "Às vezes não há um anúncio adequado ou a conexão está fraca demais. Tente de novo um pouco mais tarde. Seus diamantes e carros desbloqueados não são afetados."
+          "Às vezes não há um anúncio adequado ou a conexão está fraca demais. Tente de novo um pouco mais tarde. Seus diamantes e carros desbloqueados não são afetados.",
+          "Se não houver nenhum tipo de anúncio para você, não são necessários vídeos para carros e pinturas. As pontuações exigidas e os preços em diamantes continuam iguais."
         ]
       },
       {
@@ -92,7 +93,7 @@
       {
         "h": "O que recebo com “{adFree}”?",
         "p": [
-          "Você paga uma vez, sem assinatura. Depois disso, não precisa mais de vídeos para os carros Ronin, Scoops e Interceptor nem para as pinturas ouro e obsidiana, e não veria anúncios automáticos caso um dia fossem introduzidos. As pontuações exigidas e os preços em diamantes continuam iguais. Depois de uma batida, você ainda pode escolher um vídeo para continuar a corrida."
+          "Você paga uma vez, sem assinatura. Depois disso, não precisa mais de vídeos para os carros Ronin, Scoops e Patrolio nem para as pinturas ouro e obsidiana, e não veria anúncios automáticos caso um dia fossem introduzidos. As pontuações exigidas e os preços em diamantes continuam iguais. Depois de uma batida, você ainda pode escolher um vídeo para continuar a corrida."
         ]
       },
       {

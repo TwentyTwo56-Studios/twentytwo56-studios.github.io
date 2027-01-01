@@ -80,7 +80,8 @@
       {
         "h": "Neden video yok?",
         "p": [
-          "Bazen uygun reklam bulunmaz veya bağlantı çok zayıftır. Biraz sonra tekrar deneyin. Elmaslarınız ve kilidi açılmış arabalarınız bundan etkilenmez."
+          "Bazen uygun reklam bulunmaz veya bağlantı çok zayıftır. Biraz sonra tekrar deneyin. Elmaslarınız ve kilidi açılmış arabalarınız bundan etkilenmez.",
+          "Sizin için hiç reklam sunulmuyorsa arabalar ve boyalar için videoya gerek yoktur. Gerekli puanlar ve elmas fiyatları aynı kalır."
         ]
       },
       {
@@ -92,7 +93,7 @@
       {
         "h": "“{adFree}” ile ne elde ederim?",
         "p": [
-          "Bir kez ödersiniz, abonelik yoktur. Ardından Ronin, Scoops ve Interceptor arabaları ile altın ve obsidyen boyalar için videoya gerek kalmaz; bir gün otomatik reklamlar eklenirse onları da görmezsiniz. Gerekli puanlar ve elmas fiyatları aynı kalır. Bir kazadan sonra sürüşe devam etmek için yine de video seçebilirsiniz."
+          "Bir kez ödersiniz, abonelik yoktur. Ardından Ronin, Scoops ve Patrolio arabaları ile altın ve obsidyen boyalar için videoya gerek kalmaz; bir gün otomatik reklamlar eklenirse onları da görmezsiniz. Gerekli puanlar ve elmas fiyatları aynı kalır. Bir kazadan sonra sürüşe devam etmek için yine de video seçebilirsiniz."
         ]
       },
       {

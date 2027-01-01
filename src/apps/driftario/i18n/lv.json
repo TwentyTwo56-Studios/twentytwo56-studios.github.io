@@ -80,7 +80,8 @@
       {
         "h": "Kāpēc nav pieejams neviens video?",
         "p": [
-          "Dažkārt nav piemērotas reklāmas vai savienojums ir pārāk vājš. Mēģiniet vēlreiz nedaudz vēlāk. Jūsu dimantus un atbloķētos auto tas neietekmē."
+          "Dažkārt nav piemērotas reklāmas vai savienojums ir pārāk vājš. Mēģiniet vēlreiz nedaudz vēlāk. Jūsu dimantus un atbloķētos auto tas neietekmē.",
+          "Ja jums reklāmas vispār nav pieejamas, auto un krāsojumiem video nav vajadzīgi. Vajadzīgie rezultāti un cenas dimantos nemainās."
         ]
       },
       {
@@ -92,7 +93,7 @@
       {
         "h": "Ko es iegūstu ar „{adFree}”?",
         "p": [
-          "Jūs maksājat vienreiz, bez abonementa. Pēc tam jums vairs nevajag video auto Ronin, Scoops un Interceptor un zelta un obsidiāna krāsojumam, un jūs neredzētu automātiskas reklāmas, ja tās kādreiz ieviestu. Vajadzīgie rezultāti un cenas dimantos nemainās. Pēc avārijas joprojām varat izvēlēties video, lai turpinātu braucienu."
+          "Jūs maksājat vienreiz, bez abonementa. Pēc tam jums vairs nevajag video auto Ronin, Scoops un Patrolio un zelta un obsidiāna krāsojumam, un jūs neredzētu automātiskas reklāmas, ja tās kādreiz ieviestu. Vajadzīgie rezultāti un cenas dimantos nemainās. Pēc avārijas joprojām varat izvēlēties video, lai turpinātu braucienu."
         ]
       },
       {

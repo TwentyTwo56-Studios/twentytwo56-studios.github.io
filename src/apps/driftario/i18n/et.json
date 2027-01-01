@@ -80,7 +80,8 @@
       {
         "h": "Miks pole ühtegi videot saadaval?",
         "p": [
-          "Mõnikord pole sobivat reklaami või on ühendus liiga nõrk. Proovi veidi hiljem uuesti. Sinu teemante ja avatud autosid see ei mõjuta."
+          "Mõnikord pole sobivat reklaami või on ühendus liiga nõrk. Proovi veidi hiljem uuesti. Sinu teemante ja avatud autosid see ei mõjuta.",
+          "Kui sinu jaoks reklaame üldse ei ole, ei vaja sa autode ja värvide jaoks videoid. Nõutavad punktid ja teemandihinnad jäävad samaks."
         ]
       },
       {
@@ -92,7 +93,7 @@
       {
         "h": "Mida annab „{adFree}“?",
         "p": [
-          "Maksad üks kord, tellimust pole. Seejärel ei vaja sa enam videoid autode Ronin, Scoops ja Interceptor ega kuld- ja obsidiaanvärvi jaoks ning ei näeks automaatseid reklaame ka siis, kui need kunagi kasutusele võetaks. Nõutavad punktid ja teemandihinnad jäävad samaks. Pärast avariid võid endiselt valida video, et sõitu jätkata."
+          "Maksad üks kord, tellimust pole. Seejärel ei vaja sa enam videoid autode Ronin, Scoops ja Patrolio ega kuld- ja obsidiaanvärvi jaoks ning ei näeks automaatseid reklaame ka siis, kui need kunagi kasutusele võetaks. Nõutavad punktid ja teemandihinnad jäävad samaks. Pärast avariid võid endiselt valida video, et sõitu jätkata."
         ]
       },
       {
