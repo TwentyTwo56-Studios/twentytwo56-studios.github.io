@@ -93,8 +93,8 @@
       {
         "h": "Uygunsuz bir reklamı nasıl bildiririm?",
         "p": [
-          "Bize e-posta gönderin. Reklamı ne zaman gördüğünüzü ve neyi tanıttığını yazın, mümkünse bir ekran görüntüsü ekleyin. Her bildirimi inceler ve Unity’ye iletiriz.",
-          "Reklamı doğrudan Unity’ye de bildirebilirsiniz: reklamdaki küçük gizlilik veya bilgi simgesine dokunun."
+          "Bize e-posta ile ulaşın; reklamı ve yaklaşık zamanı açıklayın. Mümkünse kişisel veri içermeyen bir ekran görüntüsü ekleyin. Bildiriminizi inceler ve gerekirse sorumlu reklam ağına iletiriz.",
+          "Reklamın kendi bildirme işlevi varsa onu da kullanabilirsiniz."
         ],
         "mail": true
       },

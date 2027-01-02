@@ -93,8 +93,8 @@
       {
         "h": "Miten ilmoitan sopimattomasta mainoksesta?",
         "p": [
-          "Lähetä meille sähköpostia. Kerro, milloin näit mainoksen ja mitä siinä mainostettiin, ja liitä mukaan kuvakaappaus, jos voit. Tarkistamme jokaisen ilmoituksen ja välitämme sen Unitylle.",
-          "Voit ilmoittaa mainoksesta myös suoraan Unitylle: napauta mainoksen pientä tietosuoja- tai tietokuvaketta."
+          "Ota meihin yhteyttä sähköpostitse ja kuvaile mainos ja likimääräinen ajankohta. Liitä mahdollisuuksien mukaan kuvakaappaus ilman henkilötietoja. Tarkistamme ilmoituksesi ja välitämme sen tarvittaessa vastuussa olevalle mainosverkostolle.",
+          "Jos mainoksessa on oma ilmoitustoiminto, voit käyttää myös sitä."
         ],
         "mail": true
       },

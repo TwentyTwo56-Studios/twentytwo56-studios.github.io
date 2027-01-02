@@ -93,8 +93,8 @@
       {
         "h": "Kako prijavim neprimeren oglas?",
         "p": [
-          "Pišite nam po e-pošti. Navedite, kdaj ste videli oglas in kaj je oglaševal, ter po možnosti priložite posnetek zaslona. Vsako prijavo pregledamo in jo posredujemo podjetju Unity.",
-          "Oglas lahko prijavite tudi neposredno podjetju Unity: v oglasu se dotaknite male ikone za zasebnost ali informacije."
+          "Pišite nam po e-pošti ter opišite oglas in približen čas. Če je mogoče, priložite posnetek zaslona brez osebnih podatkov. Vašo prijavo pregledamo in jo po potrebi posredujemo odgovornemu oglaševalskemu omrežju.",
+          "Če oglas ponuja lastno možnost prijave, lahko uporabite tudi to."
         ],
         "mail": true
       },

@@ -93,8 +93,8 @@
       {
         "h": "How do I report an inappropriate ad?",
         "p": [
-          "Send us an e-mail. Tell us when you saw the ad and what it advertised, and attach a screenshot if you can. We review every report and pass it on to Unity.",
-          "You can also report the ad directly to Unity: tap the small privacy or information icon in the ad."
+          "Contact us by e-mail and describe the ad and roughly when you saw it. If possible, attach a screenshot without personal data. We review your report and, if necessary, pass it on to the ad network responsible.",
+          "If the ad offers its own reporting function, you can use that as well."
         ],
         "mail": true
       },
