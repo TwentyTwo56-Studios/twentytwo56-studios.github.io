@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Kā ziņot par nepiemērotu reklāmu?",
+        "p": [
+          "Uzrakstiet mums e-pastu. Norādiet, kad redzējāt reklāmu un ko tā reklamēja, un, ja iespējams, pievienojiet ekrānuzņēmumu. Mēs pārbaudām katru ziņojumu un nododam to Unity.",
+          "Par reklāmu varat ziņot arī tieši Unity: pieskarieties mazajai privātuma vai informācijas ikonai reklāmā."
+        ],
+        "mail": true
+      },
+      {
         "h": "Ko es iegūstu ar „{adFree}”?",
         "p": [
           "Jūs maksājat vienreiz, bez abonementa. Pēc tam jums vairs nevajag video auto Ronin, Scoops un Patrolio un zelta un obsidiāna krāsojumam, un jūs neredzētu automātiskas reklāmas, ja tās kādreiz ieviestu. Vajadzīgie rezultāti un cenas dimantos nemainās. Pēc avārijas joprojām varat izvēlēties video, lai turpinātu braucienu."

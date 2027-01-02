@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Bagaimanakah saya melaporkan iklan yang tidak sesuai?",
+        "p": [
+          "Hantar e-mel kepada kami. Nyatakan bila anda melihat iklan itu dan apa yang diiklankan, dan lampirkan tangkapan skrin jika boleh. Kami menyemak setiap laporan dan memajukannya kepada Unity.",
+          "Anda juga boleh melaporkan iklan terus kepada Unity: ketik ikon privasi atau maklumat yang kecil dalam iklan."
+        ],
+        "mail": true
+      },
+      {
         "h": "Apakah yang saya dapat dengan “{adFree}”?",
         "p": [
           "Anda membayar sekali sahaja, tanpa langganan. Selepas itu anda tidak perlu menonton video untuk kereta Ronin, Scoops dan Patrolio serta cat Emas dan Obsidian, dan tidak akan melihat iklan automatik jika ia ditambah suatu hari nanti. Skor yang diperlukan dan harga berlian kekal sama. Selepas perlanggaran anda masih boleh memilih video untuk meneruskan pemanduan."

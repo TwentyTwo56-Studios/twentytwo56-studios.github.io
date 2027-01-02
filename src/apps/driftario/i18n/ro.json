@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Cum raportez o reclamă nepotrivită?",
+        "p": [
+          "Trimite-ne un e-mail. Spune când ai văzut reclama și ce promova și, dacă poți, atașează o captură de ecran. Verificăm fiecare sesizare și o transmitem către Unity.",
+          "Poți raporta reclama și direct la Unity: atinge în reclamă pictograma mică de confidențialitate sau de informații."
+        ],
+        "mail": true
+      },
+      {
         "h": "Ce primesc cu „{adFree}”?",
         "p": [
           "Plătești o singură dată, fără abonament. După aceea nu mai ai nevoie de videoclipuri pentru mașinile Ronin, Scoops și Patrolio și nici pentru vopselele auriu și obsidian, iar reclamele automate nu le-ai vedea dacă ar fi introduse vreodată. Scorurile necesare și prețurile în diamante rămân aceleași. După un accident poți alege în continuare un videoclip pentru a continua cursa."

@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Miten ilmoitan sopimattomasta mainoksesta?",
+        "p": [
+          "Lähetä meille sähköpostia. Kerro, milloin näit mainoksen ja mitä siinä mainostettiin, ja liitä mukaan kuvakaappaus, jos voit. Tarkistamme jokaisen ilmoituksen ja välitämme sen Unitylle.",
+          "Voit ilmoittaa mainoksesta myös suoraan Unitylle: napauta mainoksen pientä tietosuoja- tai tietokuvaketta."
+        ],
+        "mail": true
+      },
+      {
         "h": "Mitä saan ostamalla ”{adFree}”-version?",
         "p": [
           "Maksat kerran, eikä tilausta ole. Sen jälkeen et enää tarvitse videoita autoihin Ronin, Scoops ja Patrolio etkä kulta- ja obsidiaanimaaleihin, etkä näkisi automaattisia mainoksia, jos niitä joskus otettaisiin käyttöön. Pistevaatimukset ja timanttihinnat pysyvät samoina. Kolarin jälkeen voit yhä valita videon jatkaaksesi ajoa."

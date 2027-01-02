@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Kuidas teatada sobimatust reklaamist?",
+        "p": [
+          "Kirjuta meile e-kiri. Märgi, millal sa reklaami nägid ja mida see reklaamis, ning lisa võimalusel kuvatõmmis. Vaatame iga teate läbi ja edastame selle Unityle.",
+          "Võid reklaamist teatada ka otse Unityle: puuduta reklaamis väikest privaatsuse või teabe ikooni."
+        ],
+        "mail": true
+      },
+      {
         "h": "Mida annab „{adFree}“?",
         "p": [
           "Maksad üks kord, tellimust pole. Seejärel ei vaja sa enam videoid autode Ronin, Scoops ja Patrolio ega kuld- ja obsidiaanvärvi jaoks ning ei näeks automaatseid reklaame ka siis, kui need kunagi kasutusele võetaks. Nõutavad punktid ja teemandihinnad jäävad samaks. Pärast avariid võid endiselt valida video, et sõitu jätkata."

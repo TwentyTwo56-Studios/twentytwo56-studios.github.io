@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Kako mogu prijaviti neprimjeren oglas?",
+        "p": [
+          "Pošaljite nam e-poruku. Navedite kada ste vidjeli oglas i što je oglašavao te po mogućnosti priložite snimku zaslona. Pregledavamo svaku prijavu i prosljeđujemo je Unityju.",
+          "Oglas možete prijaviti i izravno Unityju: dodirnite malu ikonu privatnosti ili informacija u oglasu."
+        ],
+        "mail": true
+      },
+      {
         "h": "Što dobivam kupnjom „{adFree}”?",
         "p": [
           "Plaćate jednom, bez pretplate. Nakon toga više ne trebate videozapise za automobile Ronin, Scoops i Patrolio ni za lakove zlatna i opsidijan, a automatske oglase ne biste vidjeli ni da se jednom uvedu. Potrebni rezultati i cijene u dijamantima ostaju isti. Nakon sudara i dalje možete odabrati video kako biste nastavili vožnju."

@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "How do I report an inappropriate ad?",
+        "p": [
+          "Send us an e-mail. Tell us when you saw the ad and what it advertised, and attach a screenshot if you can. We review every report and pass it on to Unity.",
+          "You can also report the ad directly to Unity: tap the small privacy or information icon in the ad."
+        ],
+        "mail": true
+      },
+      {
         "h": "What do I get with “{adFree}”?",
         "p": [
           "You pay once; there is no subscription. You then no longer need videos for the cars Ronin, Scoops and Patrolio or for the Gold and Obsidian paints, and you would not see automatic ads if they were ever introduced. Required scores and diamond prices stay the same. After a crash you can still choose a video to continue the run."

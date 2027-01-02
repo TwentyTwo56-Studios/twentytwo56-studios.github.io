@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Hvordan rapporterer jeg upassende reklame?",
+        "p": [
+          "Send oss en e-post. Fortell når du så reklamen og hva den reklamerte for, og legg gjerne ved et skjermbilde. Vi går gjennom alle rapporter og sender dem videre til Unity.",
+          "Du kan også rapportere reklamen direkte til Unity: Trykk på det lille ikonet for personvern eller informasjon i reklamen."
+        ],
+        "mail": true
+      },
+      {
         "h": "Hva får jeg med «{adFree}»?",
         "p": [
           "Du betaler én gang, uten abonnement. Etterpå trenger du ikke videoer for bilene Ronin, Scoops og Patrolio eller for lakkene gull og obsidian, og du ville ikke sett automatisk reklame om den en dag ble innført. Poengkrav og diamantpriser er de samme. Etter en krasj kan du fortsatt velge en video for å fortsette kjøreturen."

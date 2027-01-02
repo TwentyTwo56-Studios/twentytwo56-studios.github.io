@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Kaip pranešti apie netinkamą reklamą?",
+        "p": [
+          "Parašykite mums el. laišką. Nurodykite, kada matėte reklamą ir ką ji reklamavo, ir, jei galite, pridėkite ekrano kopiją. Peržiūrime kiekvieną pranešimą ir perduodame jį „Unity“.",
+          "Apie reklamą galite pranešti ir tiesiogiai „Unity“: reklamoje palieskite mažą privatumo arba informacijos piktogramą."
+        ],
+        "mail": true
+      },
+      {
         "h": "Ką gaunu su „{adFree}“?",
         "p": [
           "Mokate vieną kartą, be prenumeratos. Tada nebereikia vaizdo įrašų automobiliams „Ronin“, „Scoops“ ir „Patrolio“ bei aukso ir obsidiano dažams, o automatinių reklamų nematytumėte, jei jos kada nors būtų įdiegtos. Reikalingi rezultatai ir kainos deimantais nesikeičia. Po avarijos vis tiek galite pasirinkti vaizdo įrašą, kad tęstumėte važiavimą."

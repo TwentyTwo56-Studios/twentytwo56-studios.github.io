@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Uygunsuz bir reklamı nasıl bildiririm?",
+        "p": [
+          "Bize e-posta gönderin. Reklamı ne zaman gördüğünüzü ve neyi tanıttığını yazın, mümkünse bir ekran görüntüsü ekleyin. Her bildirimi inceler ve Unity’ye iletiriz.",
+          "Reklamı doğrudan Unity’ye de bildirebilirsiniz: reklamdaki küçük gizlilik veya bilgi simgesine dokunun."
+        ],
+        "mail": true
+      },
+      {
         "h": "“{adFree}” ile ne elde ederim?",
         "p": [
           "Bir kez ödersiniz, abonelik yoktur. Ardından Ronin, Scoops ve Patrolio arabaları ile altın ve obsidyen boyalar için videoya gerek kalmaz; bir gün otomatik reklamlar eklenirse onları da görmezsiniz. Gerekli puanlar ve elmas fiyatları aynı kalır. Bir kazadan sonra sürüşe devam etmek için yine de video seçebilirsiniz."

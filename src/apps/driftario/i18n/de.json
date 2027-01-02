@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Wie melde ich unangemessene Werbung?",
+        "p": [
+          "Schreib uns eine E-Mail. Nenne uns, wann du die Werbung gesehen hast und wofür sie warb, und füge möglichst ein Bildschirmfoto bei. Wir prüfen jede Meldung und geben sie an Unity weiter.",
+          "Du kannst die Werbung auch direkt bei Unity melden: Tippe in der Werbung auf das kleine Datenschutz- oder Info-Symbol."
+        ],
+        "mail": true
+      },
+      {
         "h": "Was bekomme ich mit „{adFree}“?",
         "p": [
           "Du zahlst einmal, es gibt kein Abo. Danach brauchst du keine Videos mehr für die Autos Ronin, Scoops und Patrolio und für die Lacke Gold und Obsidian. Automatische Werbung würdest du auch dann nicht sehen, wenn sie eines Tages eingeführt wird. Nötige Punktzahlen und Diamantpreise bleiben gleich. Nach einem Unfall kannst du weiterhin ein Video wählen, um die Fahrt fortzusetzen."

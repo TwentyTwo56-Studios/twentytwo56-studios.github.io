@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Jak zgłosić nieodpowiednią reklamę?",
+        "p": [
+          "Napisz do nas e-mail. Podaj, kiedy reklama się pojawiła i co promowała, a jeśli to możliwe, dołącz zrzut ekranu. Sprawdzamy każde zgłoszenie i przekazujemy je firmie Unity.",
+          "Możesz też zgłosić reklamę bezpośrednio firmie Unity: dotknij w reklamie małej ikony prywatności lub informacji."
+        ],
+        "mail": true
+      },
+      {
         "h": "Co daje „{adFree}”?",
         "p": [
           "Płacisz raz, bez abonamentu. Potem nie potrzebujesz już filmów do samochodów Ronin, Scoops i Patrolio ani do lakierów złotego i obsydianowego, a reklam automatycznych nie zobaczysz nawet wtedy, gdyby kiedyś zostały wprowadzone. Wymagane wyniki i ceny w diamentach pozostają bez zmian. Po wypadku nadal możesz wybrać film, aby kontynuować przejazd."

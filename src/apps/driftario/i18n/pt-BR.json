@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Como denuncio um anúncio impróprio?",
+        "p": [
+          "Envie um e-mail para nós. Diga quando você viu o anúncio e o que ele divulgava e, se puder, anexe uma captura de tela. Analisamos cada denúncia e a repassamos à Unity.",
+          "Você também pode denunciar o anúncio diretamente à Unity: toque no pequeno ícone de privacidade ou de informações no anúncio."
+        ],
+        "mail": true
+      },
+      {
         "h": "O que recebo com “{adFree}”?",
         "p": [
           "Você paga uma vez, sem assinatura. Depois disso, não precisa mais de vídeos para os carros Ronin, Scoops e Patrolio nem para as pinturas ouro e obsidiana, e não veria anúncios automáticos caso um dia fossem introduzidos. As pontuações exigidas e os preços em diamantes continuam iguais. Depois de uma batida, você ainda pode escolher um vídeo para continuar a corrida."

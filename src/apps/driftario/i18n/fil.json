@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Paano ako mag-uulat ng hindi naaangkop na ad?",
+        "p": [
+          "Mag-email sa amin. Sabihin kung kailan mo nakita ang ad at kung ano ang ina-advertise nito, at maglakip ng screenshot kung maaari. Sinusuri namin ang bawat ulat at ipinapasa ito sa Unity.",
+          "Puwede mo ring iulat ang ad nang direkta sa Unity: i-tap ang maliit na icon ng privacy o impormasyon sa ad."
+        ],
+        "mail": true
+      },
+      {
         "h": "Ano ang makukuha ko sa “{adFree}”?",
         "p": [
           "Isang beses kang magbabayad, walang subscription. Pagkatapos nito, hindi mo na kailangan ng mga video para sa mga kotseng Ronin, Scoops at Patrolio at sa mga pinturang Ginto at Obsidian, at hindi ka makakakita ng mga awtomatikong ad kung sakaling idagdag ang mga ito. Hindi nagbabago ang mga kinakailangang iskor at presyo sa diyamante. Pagkatapos ng banggaan, maaari ka pa ring pumili ng video para ituloy ang biyahe."

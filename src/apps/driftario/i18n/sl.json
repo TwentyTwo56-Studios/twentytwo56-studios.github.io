@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Kako prijavim neprimeren oglas?",
+        "p": [
+          "Pišite nam po e-pošti. Navedite, kdaj ste videli oglas in kaj je oglaševal, ter po možnosti priložite posnetek zaslona. Vsako prijavo pregledamo in jo posredujemo podjetju Unity.",
+          "Oglas lahko prijavite tudi neposredno podjetju Unity: v oglasu se dotaknite male ikone za zasebnost ali informacije."
+        ],
+        "mail": true
+      },
+      {
         "h": "Kaj dobim z nakupom »{adFree}«?",
         "p": [
           "Plačate enkrat, brez naročnine. Potem ne potrebujete več videoposnetkov za avtomobile Ronin, Scoops in Patrolio ter za laka zlata in obsidian, samodejnih oglasov pa ne bi videli, če bi jih kdaj uvedli. Zahtevani rezultati in cene v diamantih ostanejo enaki. Po trku lahko še vedno izberete videoposnetek in nadaljujete vožnjo."

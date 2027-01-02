@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Hoe meld ik ongepaste reclame?",
+        "p": [
+          "Stuur ons een e-mail. Vertel wanneer je de reclame zag en waarvoor die was, en voeg zo mogelijk een schermafbeelding toe. We bekijken elke melding en geven die door aan Unity.",
+          "Je kunt de reclame ook rechtstreeks bij Unity melden: tik in de reclame op het kleine privacy- of informatiepictogram."
+        ],
+        "mail": true
+      },
+      {
         "h": "Wat krijg ik met “{adFree}”?",
         "p": [
           "Je betaalt één keer, er is geen abonnement. Daarna heb je geen video’s meer nodig voor de auto’s Ronin, Scoops en Patrolio en voor de lakken goud en obsidiaan, en zou je geen automatische reclame zien als die ooit wordt ingevoerd. Vereiste scores en diamantprijzen blijven gelijk. Na een crash kun je nog steeds een video kiezen om de rit voort te zetten."

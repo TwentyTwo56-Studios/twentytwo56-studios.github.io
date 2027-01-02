@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Ako nahlásim nevhodnú reklamu?",
+        "p": [
+          "Napíšte nám e-mail. Uveďte, kedy ste reklamu videli a čo propagovala, a ak je to možné, priložte snímku obrazovky. Každé hlásenie preveríme a postúpime spoločnosti Unity.",
+          "Reklamu môžete nahlásiť aj priamo spoločnosti Unity: klepnite v reklame na malú ikonu súkromia alebo informácií."
+        ],
+        "mail": true
+      },
+      {
         "h": "Čo získam s nákupom „{adFree}“?",
         "p": [
           "Zaplatíte raz, bez predplatného. Potom už nepotrebujete videá pre autá Ronin, Scoops a Patrolio ani pre laky zlatá a obsidián a nevideli by ste automatické reklamy, ak by sa niekedy zaviedli. Potrebné skóre a ceny v diamantoch zostávajú rovnaké. Po havárii si naďalej môžete zvoliť video a pokračovať v jazde."

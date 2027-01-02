@@ -10,7 +10,7 @@ const json = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const C = json('src/config.json'), S = C.studio, L = C.languages;
 const T = Object.fromEntries(L.map((l) => [l, json(`src/i18n/${l}.json`)]));
 // {name} in an app's texts stands for a label the reader sees in the app or in iOS: src/apps/<app>/labels.json.
-const filled = (x, labels) => (typeof x === 'string' ? x.replace(/\{(\w+)\}/g, (_, k) => { if (!labels[k]) throw new Error('unknown label ' + k); return labels[k]; }) : Array.isArray(x) ? x.map((y) => filled(y, labels)) : Object.fromEntries(Object.entries(x).map(([k, y]) => [k, filled(y, labels)])));
+const filled = (x, labels) => (typeof x === 'string' ? x.replace(/\{(\w+)\}/g, (_, k) => { if (!labels[k]) throw new Error('unknown label ' + k); return labels[k]; }) : Array.isArray(x) ? x.map((y) => filled(y, labels)) : typeof x !== 'object' ? x : Object.fromEntries(Object.entries(x).map(([k, y]) => [k, filled(y, labels)])));
 const apps = C.apps.map((id) => { const labels = json(`src/apps/${id}/labels.json`); return { ...json(`src/apps/${id}/app.json`), t: Object.fromEntries(L.map((l) => [l, filled(json(`src/apps/${id}/i18n/${l}.json`), labels[l])])) }; }).filter((a) => a.published);
 const hash = (p) => createHash('sha256').update(readFileSync(p)).digest('hex').slice(0, 8);
 const V = { css: hash('assets/site.css'), js: hash('assets/site.js') };
@@ -123,7 +123,7 @@ ${S.vatId ? `<section><h2>${t.imprint.vat}</h2><p>${S.vatId}</p></section>` : ''
 
     page(l, p + 'support.html', { title: `${t.ui.support}: ${a.name}`, description: x.support.description, cls: 'text', image: share, body: ({ to }) => `${appNav(l, a, to, 'support')}
 <article class="doc"><h1>${t.ui.support}: ${a.short}</h1>
-<section><h2>${t.support.faq}</h2><div class="faq">${x.support.faq.map((q) => `<details><summary>${q.h}</summary>${paras(l, q.p, { ...C.links, privacy: 'privacy.html' })}</details>`).join('')}</div></section>
+<section><h2>${t.support.faq}</h2><div class="faq">${x.support.faq.map((q) => `<details><summary>${q.h}</summary>${paras(l, q.p, { ...C.links, privacy: 'privacy.html' }).replace('</p>', q.mail ? `</p>\n<p><a href="mailto:${S.email}?subject=${encodeURIComponent(`${a.short}: ${q.h}`)}">${S.email}</a></p>` : '</p>')}</details>`).join('')}</div></section>
 <section><h2>${t.support.writeTitle}</h2><p>${t.support.write}</p><ul>${x.support.details.map((d) => `<li>${d}</li>`).join('')}</ul><p><a class="mail" href="mailto:${S.email}?subject=${encodeURIComponent(a.short)}">${S.email}</a></p></section></article>` });
 
     const q = x.privacy, sec = q.sections.map((s) => section(l, s, C.links));

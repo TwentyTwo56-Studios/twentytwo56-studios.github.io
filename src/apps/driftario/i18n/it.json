@@ -91,6 +91,14 @@
         ]
       },
       {
+        "h": "Come segnalo una pubblicità inappropriata?",
+        "p": [
+          "Scrivici un’e-mail. Indica quando hai visto la pubblicità e che cosa promuoveva e, se puoi, allega uno screenshot. Esaminiamo ogni segnalazione e la inoltriamo a Unity.",
+          "Puoi anche segnalare la pubblicità direttamente a Unity: tocca la piccola icona della privacy o delle informazioni nell’annuncio."
+        ],
+        "mail": true
+      },
+      {
         "h": "Cosa ottengo con “{adFree}”?",
         "p": [
           "Paghi una sola volta, senza abbonamento. Dopo non ti servono più video per le auto Ronin, Scoops e Patrolio né per le vernici oro e ossidiana, e non vedresti annunci automatici se un giorno venissero introdotti. I punteggi richiesti e i prezzi in diamanti restano uguali. Dopo un incidente puoi ancora scegliere un video per continuare la corsa."
